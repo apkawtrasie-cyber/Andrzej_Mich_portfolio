@@ -87,6 +87,24 @@ export const translations = {
       keyFeatures: 'Kluczowe Funkcjonalności',
       techStack: 'Stack Technologiczny',
       aboutProject: 'O Projekcie',
+      cards: {
+        portfolioPwa: {
+          title: 'Portfolio PWA',
+          description: 'Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.',
+        },
+        roomsti: {
+          title: 'Roomsti – Platforma Edukacyjna',
+          description: 'Kompleksowa platforma do nauki języków obcych z interaktywnym systemem quizów, zarządzaniem postępami i zaawansowaną gamifikacją.',
+        },
+        coiffeur: {
+          title: 'Coiffeur – Salon Fryzjerski',
+          description: 'Elegancka strona dla salonu fryzjerskiego z zaawansowanym systemem rezerwacji opartym na bazie danych Supabase, stworzonym na specjalne zamówienie.',
+        },
+        sanabalance: {
+          title: 'SanaBalance.ch – Platforma Masażu',
+          description: 'Nowoczesna platforma rezerwacyjna dla praktyki masażu terapeutycznego z architekturą monorepo, panelem administracyjnym i zaawansowanym systemem kalendarza.',
+        },
+      },
     },
     testimonials: {
       label: 'Referencje',
@@ -213,6 +231,24 @@ export const translations = {
       keyFeatures: 'Hauptfunktionen',
       techStack: 'Technologie-Stack',
       aboutProject: 'Über das Projekt',
+      cards: {
+        portfolioPwa: {
+          title: 'Portfolio PWA',
+          description: 'Moderne Progressive Web App mit vollständiger Offline-Unterstützung, responsivem Design und fortgeschrittenen Animationen.',
+        },
+        roomsti: {
+          title: 'Roomsti – Bildungsplattform',
+          description: 'Umfassende Plattform zum Erlernen von Fremdsprachen mit interaktivem Quiz-System, Fortschrittsverwaltung und fortgeschrittener Gamification.',
+        },
+        coiffeur: {
+          title: 'Coiffeur – Friseursalon',
+          description: 'Elegante Website für einen Friseursalon mit fortgeschrittenem Buchungssystem basierend auf Supabase-Datenbank, maßgeschneidert erstellt.',
+        },
+        sanabalance: {
+          title: 'SanaBalance.ch – Massage-Plattform',
+          description: 'Moderne Buchungsplattform für therapeutische Massagepraxis mit Monorepo-Architektur, Admin-Panel und fortgeschrittenem Kalendersystem.',
+        },
+      },
     },
     testimonials: {
       label: 'Referenzen',
@@ -339,6 +375,24 @@ export const translations = {
       keyFeatures: 'Key Features',
       techStack: 'Tech Stack',
       aboutProject: 'About the Project',
+      cards: {
+        portfolioPwa: {
+          title: 'Portfolio PWA',
+          description: 'Modern Progressive Web App with full offline support, responsive design and advanced animations.',
+        },
+        roomsti: {
+          title: 'Roomsti – Educational Platform',
+          description: 'Comprehensive platform for learning foreign languages with interactive quiz system, progress management and advanced gamification.',
+        },
+        coiffeur: {
+          title: 'Coiffeur – Hair Salon',
+          description: 'Elegant website for a hair salon with advanced booking system based on Supabase database, custom-built.',
+        },
+        sanabalance: {
+          title: 'SanaBalance.ch – Massage Platform',
+          description: 'Modern booking platform for therapeutic massage practice with monorepo architecture, admin panel and advanced calendar system.',
+        },
+      },
     },
     testimonials: {
       label: 'References',
@@ -465,6 +519,24 @@ export const translations = {
       keyFeatures: 'Caratteristiche Principali',
       techStack: 'Stack Tecnologico',
       aboutProject: 'Sul Progetto',
+      cards: {
+        portfolioPwa: {
+          title: 'Portfolio PWA',
+          description: 'Applicazione Progressive Web App moderna con supporto offline completo, design responsive e animazioni avanzate.',
+        },
+        roomsti: {
+          title: 'Roomsti – Piattaforma Educativa',
+          description: 'Piattaforma completa per l\'apprendimento delle lingue straniere con sistema di quiz interattivo, gestione dei progressi e gamification avanzata.',
+        },
+        coiffeur: {
+          title: 'Coiffeur – Salone di Parrucchiere',
+          description: 'Sito web elegante per un salone di parrucchiere con sistema di prenotazione avanzato basato su database Supabase, creato su misura.',
+        },
+        sanabalance: {
+          title: 'SanaBalance.ch – Piattaforma Massaggi',
+          description: 'Piattaforma di prenotazione moderna per pratica di massaggio terapeutico con architettura monorepo, pannello admin e sistema calendario avanzato.',
+        },
+      },
     },
     testimonials: {
       label: 'Referenze',
@@ -591,6 +663,24 @@ export const translations = {
       keyFeatures: 'Fonctionnalités Clés',
       techStack: 'Stack Technologique',
       aboutProject: 'À Propos du Projet',
+      cards: {
+        portfolioPwa: {
+          title: 'Portfolio PWA',
+          description: 'Application Progressive Web App moderne avec support hors ligne complet, design responsive et animations avancées.',
+        },
+        roomsti: {
+          title: 'Roomsti – Plateforme Éducative',
+          description: 'Plateforme complète pour l\'apprentissage des langues étrangères avec système de quiz interactif, gestion des progrès et gamification avancée.',
+        },
+        coiffeur: {
+          title: 'Coiffeur – Salon de Coiffure',
+          description: 'Site web élégant pour un salon de coiffure avec système de réservation avancé basé sur la base de données Supabase, créé sur mesure.',
+        },
+        sanabalance: {
+          title: 'SanaBalance.ch – Plateforme de Massage',
+          description: 'Plateforme de réservation moderne pour pratique de massage thérapeutique avec architecture monorepo, panneau admin et système de calendrier avancé.',
+        },
+      },
     },
     testimonials: {
       label: 'Références',
