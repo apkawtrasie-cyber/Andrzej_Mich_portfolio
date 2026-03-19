@@ -22,9 +22,7 @@ const technologies = [
   "Supabase",
   "TanStack Query",
   "Tailwind CSS",
-  "Radix UI",
-  "Zod Validation",
-  "date-fns"
+  "Radix UI"
 ];
 
 const features = [
@@ -46,7 +44,7 @@ const features = [
   {
     icon: Users,
     title: "Zarządzanie Użytkownikami",
-    description: "Supabase Auth z Row Level Security i systemem uprawnień administratora"
+    description: "System autentykacji użytkowników z bezpiecznym zarządzaniem dostępem"
   },
   {
     icon: Smartphone,
@@ -197,8 +195,7 @@ export default function SanaBalancePage() {
                 <strong className="text-foreground"> Aplikacja kliencka (web)</strong> oferuje publiczną stronę 
                 z prezentacją usług i pełnym systemem rezerwacji. <strong className="text-foreground">Panel 
                 administracyjny (admin)</strong> umożliwia zarządzanie terminami, dostępnością czasową, usługami 
-                i profilami użytkowników. Współdzielone pakiety zawierają bibliotekę komponentów UI, logikę biznesową, 
-                typy TypeScript i schematy walidacji Zod.
+                i profilami użytkowników. Współdzielone pakiety zawierają bibliotekę komponentów UI i logikę biznesową.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">System Rezerwacji</h3>
@@ -212,50 +209,40 @@ export default function SanaBalancePage() {
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Panel Administracyjny</h3>
               <p>
-                Panel administracyjny jest chroniony przez system autentykacji Supabase z flagą 
-                <code className="text-mint bg-mint/10 px-2 py-1 rounded mx-1">is_admin</code> w profilu użytkownika. 
-                Administratorzy mają dostęp do dashboardu z przeglądem nadchodzących terminów, mogą zarządzać 
-                wszystkimi rezerwacjami (potwierdzanie, anulowanie), definiować dostępność czasową dla poszczególnych 
-                usług, edytować katalog usług (nazwa, opis, czas trwania, cena) oraz przeglądać profile użytkowników.
+                Panel administracyjny jest chroniony systemem autentykacji. Administratorzy mają dostęp do dashboardu 
+                z przeglądem nadchodzących terminów, mogą zarządzać wszystkimi rezerwacjami, definiować dostępność 
+                czasową dla poszczególnych usług, edytować katalog usług oraz przeglądać profile użytkowników.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Baza Danych i Bezpieczeństwo</h3>
               <p>
-                Projekt wykorzystuje PostgreSQL przez Supabase z pełnym Row Level Security (RLS). Struktura bazy 
-                obejmuje tabele: <code className="text-mint bg-mint/10 px-2 py-1 rounded">profiles</code> (profile 
-                użytkowników z flagą admin), <code className="text-mint bg-mint/10 px-2 py-1 rounded">services</code> 
-                (usługi masażu), <code className="text-mint bg-mint/10 px-2 py-1 rounded">availability_slots</code> 
-                (dostępne sloty czasowe) oraz <code className="text-mint bg-mint/10 px-2 py-1 rounded">appointments</code> 
-                (potwierdzone rezerwacje). RLS zapewnia, że użytkownicy widzą tylko swoje rezerwacje, podczas gdy 
-                administratorzy mają pełny dostęp do wszystkich danych.
+                Projekt wykorzystuje bazę danych Supabase z zaawansowanym systemem bezpieczeństwa. Struktura bazy 
+                została zaprojektowana do przechowywania profili użytkowników, usług masażu, dostępnych terminów 
+                oraz potwierdzonych rezerwacji. System zapewnia, że użytkownicy widzą tylko swoje rezerwacje, 
+                podczas gdy administratorzy mają pełny dostęp do zarządzania platformą.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Design System</h3>
               <p>
-                Platforma wykorzystuje dedykowany design system Sana Balance z elegancką paletą kolorów: Cream 
-                (#F5F1ED) jako główny kolor tła, Beige (#E8DDD3) dla sekundárnych elementów, Brown (#8B7355) dla 
-                tekstów i akcentów oraz Gold (#C9A87C) dla call-to-action. Typografia łączy czcionkę Georgia dla 
-                nagłówków z Inter dla treści, tworząc profesjonalny i przystępny wygląd. Wszystkie komponenty 
-                wykorzystują zaokrąglone rogi (2rem) i miękkie cienie dla spójnego, nowoczesnego designu.
+                Platforma wykorzystuje dedykowany design system Sana Balance z elegancką paletą kolorów w tonach 
+                kremowych, beżowych i złotych. Typografia łączy czcionki serif dla nagłówków z sans-serif dla treści, 
+                tworząc profesjonalny i przystępny wygląd. Wszystkie komponenty wykorzystują zaokrąglone rogi 
+                i miękkie cienie dla spójnego, nowoczesnego designu.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Technologie i Narzędzia</h3>
               <p>
                 Frontend został zbudowany w React 18+ z Next.js 16 wykorzystującym App Router i Server-Side Rendering. 
-                TypeScript w trybie strict zapewnia bezpieczeństwo typów w całym projekcie. TanStack Query zarządza 
-                stanem serwera i cache'owaniem danych. Tailwind CSS z customowym theme'em odpowiada za stylizację, 
-                a Radix UI dostarcza dostępne, headless komponenty UI. Walidacja danych odbywa się przez schematy Zod, 
-                a manipulacja datami przez bibliotekę date-fns.
+                TypeScript zapewnia bezpieczeństwo typów w całym projekcie. TanStack Query zarządza stanem serwera 
+                i cache'owaniem danych. Tailwind CSS z customowym theme'em odpowiada za stylizację, a Radix UI 
+                dostarcza dostępne komponenty UI.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Współdzielone Pakiety</h3>
               <p>
-                Architektura monorepo pozwala na efektywne współdzielenie kodu. Pakiet 
-                <code className="text-mint bg-mint/10 px-2 py-1 rounded mx-1">@sana/ui</code> zawiera bibliotekę 
-                komponentów UI (Button, Input, Card, Calendar, ServiceCard) wykorzystywanych w obu aplikacjach. 
-                Pakiet <code className="text-mint bg-mint/10 px-2 py-1 rounded mx-1">@sana/core</code> dostarcza 
-                typy TypeScript generowane z Supabase, schematy walidacji Zod, funkcje pomocnicze oraz konfigurację 
-                klienta Supabase. Dodatkowo projekt zawiera współdzielone konfiguracje ESLint i TypeScript.
+                Architektura monorepo pozwala na efektywne współdzielenie kodu między aplikacjami. Projekt zawiera 
+                współdzielone pakiety z komponentami UI, logiką biznesową oraz konfiguracjami TypeScript, co zapewnia 
+                spójność i łatwość utrzymania całej platformy.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Internacjonalizacja</h3>
