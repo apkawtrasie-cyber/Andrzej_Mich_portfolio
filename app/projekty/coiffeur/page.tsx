@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { ArrowLeft, ExternalLink, Scissors, Calendar, Users, Palette, Smartphone, Globe } from "lucide-react";
 
 const fadeUp = {
@@ -60,6 +61,8 @@ const features = [
 ];
 
 export default function CoiffeurPage() {
+  const { t } = useLanguage();
+  
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -74,7 +77,7 @@ export default function CoiffeurPage() {
             className="inline-flex items-center gap-2 text-mint hover:text-mint/80 transition-colors mb-8"
           >
             <ArrowLeft size={20} />
-            <span>Powrót do projektów</span>
+            <span>{t.projects.backToProjects}</span>
           </Link>
         </motion.div>
 
@@ -105,7 +108,7 @@ export default function CoiffeurPage() {
             className="flex flex-col justify-center"
           >
             <p className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-2">
-              Strona Biznesowa
+              {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
               Coiffeur
