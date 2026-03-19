@@ -122,6 +122,41 @@ export const translations = {
         roomsti: {
           title: 'Roomsti – Platforma Edukacyjna',
           description: 'Kompleksowa platforma do nauki języków obcych z interaktywnym systemem quizów, zarządzaniem postępami i zaawansowaną gamifikacją.',
+          detailPage: {
+            fullDescription: 'Kompleksowa platforma edukacyjna do nauki języków obcych, oferująca interaktywny system quizów, zaawansowane zarządzanie postępami i motywującą gamifikację. Projekt łączy nowoczesne technologie webowe z intuicyjnym interfejsem użytkownika.',
+            features: [
+              {
+                title: 'Interaktywne Quizy',
+                description: 'System quizów z różnymi typami pytań, natychmiastowym feedbackiem i szczegółowymi wyjaśnieniami'
+              },
+              {
+                title: 'Gamifikacja',
+                description: 'System punktów, osiągnięć i rankingów motywujący do regularnej nauki'
+              },
+              {
+                title: 'Śledzenie Postępów',
+                description: 'Zaawansowane statystyki i wykresy pokazujące postępy w nauce'
+              },
+              {
+                title: 'Zarządzanie Użytkownikami',
+                description: 'Pełny system autentykacji i zarządzania profilami użytkowników'
+              },
+              {
+                title: 'Progressive Web App',
+                description: 'Możliwość instalacji jako aplikacja mobilna z pełnym wsparciem offline'
+              },
+              {
+                title: 'Wielojęzyczność',
+                description: 'Wsparcie dla nauki różnych języków obcych z elastycznym systemem kategorii'
+              }
+            ],
+            aboutProject: [
+              'Roomsti to zaawansowana platforma edukacyjna zaprojektowana specjalnie do nauki języków obcych. Aplikacja wykorzystuje nowoczesne podejście do edukacji, łącząc interaktywne quizy z elementami gamifikacji, co znacząco zwiększa motywację i efektywność nauki.',
+              'Platforma została zbudowana w oparciu o React i Firebase, co zapewnia responsywny interfejs użytkownika i niezawodne przechowywanie danych w czasie rzeczywistym. Material-UI dostarcza spójny i profesjonalny design system, a Firebase Authentication zapewnia bezpieczne zarządzanie użytkownikami.',
+              'System quizów oferuje różnorodne typy pytań, natychmiastowy feedback i szczegółowe wyjaśnienia błędnych odpowiedzi. Zaawansowane statystyki pozwalają użytkownikom śledzić swoje postępy, identyfikować obszary wymagające poprawy i mierzyć efektywność nauki.',
+              'Jako Progressive Web App, Roomsti może być zainstalowana na urządzeniach mobilnych i desktopowych, oferując natywne doświadczenie z pełnym wsparciem offline. Projekt jest hostowany na Firebase Hosting, co gwarantuje wysoką dostępność i szybkie ładowanie na całym świecie.'
+            ]
+          }
         },
         coiffeur: {
           title: 'Coiffeur – Salon Fryzjerski',
@@ -352,6 +387,23 @@ export const translations = {
         roomsti: {
           title: 'Roomsti – Bildungsplattform',
           description: 'Umfassende Plattform zum Erlernen von Fremdsprachen mit interaktivem Quiz-System, Fortschrittsverwaltung und fortgeschrittener Gamification.',
+          detailPage: {
+            fullDescription: 'Umfassende Bildungsplattform zum Erlernen von Fremdsprachen, die ein interaktives Quiz-System, fortgeschrittene Fortschrittsverwaltung und motivierende Gamification bietet. Das Projekt kombiniert moderne Webtechnologien mit einer intuitiven Benutzeroberfläche.',
+            features: [
+              { title: 'Interaktive Quizze', description: 'Quiz-System mit verschiedenen Fragetypen, sofortigem Feedback und detaillierten Erklärungen' },
+              { title: 'Gamification', description: 'Punktesystem, Erfolge und Ranglisten, die zu regelmäßigem Lernen motivieren' },
+              { title: 'Fortschrittsverfolgung', description: 'Erweiterte Statistiken und Diagramme, die Lernfortschritte zeigen' },
+              { title: 'Benutzerverwaltung', description: 'Vollständiges Authentifizierungs- und Benutzerprofilverwaltungssystem' },
+              { title: 'Progressive Web App', description: 'Installationsmöglichkeit als mobile App mit vollständiger Offline-Unterstützung' },
+              { title: 'Mehrsprachigkeit', description: 'Unterstützung für das Lernen verschiedener Fremdsprachen mit flexiblem Kategoriesystem' }
+            ],
+            aboutProject: [
+              'Roomsti ist eine fortgeschrittene Bildungsplattform, die speziell für das Erlernen von Fremdsprachen entwickelt wurde. Die Anwendung nutzt einen modernen Bildungsansatz, der interaktive Quizze mit Gamification-Elementen kombiniert, was die Motivation und Lerneffizienz erheblich steigert.',
+              'Die Plattform wurde auf Basis von React und Firebase erstellt, was eine responsive Benutzeroberfläche und zuverlässige Echtzeit-Datenspeicherung gewährleistet. Material-UI bietet ein konsistentes und professionelles Design-System, und Firebase Authentication sorgt für sichere Benutzerverwaltung.',
+              'Das Quiz-System bietet verschiedene Fragetypen, sofortiges Feedback und detaillierte Erklärungen falscher Antworten. Erweiterte Statistiken ermöglichen es Benutzern, ihre Fortschritte zu verfolgen, Verbesserungsbereiche zu identifizieren und die Lerneffizienz zu messen.',
+              'Als Progressive Web App kann Roomsti auf mobilen und Desktop-Geräten installiert werden und bietet ein natives Erlebnis mit vollständiger Offline-Unterstützung. Das Projekt wird auf Firebase Hosting gehostet, was hohe Verfügbarkeit und schnelles Laden weltweit garantiert.'
+            ]
+          }
         },
         coiffeur: {
           title: 'Coiffeur – Friseursalon',
@@ -582,6 +634,23 @@ export const translations = {
         roomsti: {
           title: 'Roomsti – Educational Platform',
           description: 'Comprehensive platform for learning foreign languages with interactive quiz system, progress management and advanced gamification.',
+          detailPage: {
+            fullDescription: 'Comprehensive educational platform for learning foreign languages, offering an interactive quiz system, advanced progress management, and motivating gamification. The project combines modern web technologies with an intuitive user interface.',
+            features: [
+              { title: 'Interactive Quizzes', description: 'Quiz system with various question types, instant feedback, and detailed explanations' },
+              { title: 'Gamification', description: 'Points system, achievements, and leaderboards motivating regular learning' },
+              { title: 'Progress Tracking', description: 'Advanced statistics and charts showing learning progress' },
+              { title: 'User Management', description: 'Complete authentication and user profile management system' },
+              { title: 'Progressive Web App', description: 'Installation capability as mobile app with full offline support' },
+              { title: 'Multilingual', description: 'Support for learning various foreign languages with flexible category system' }
+            ],
+            aboutProject: [
+              'Roomsti is an advanced educational platform designed specifically for learning foreign languages. The application uses a modern approach to education, combining interactive quizzes with gamification elements, which significantly increases motivation and learning efficiency.',
+              'The platform was built using React and Firebase, ensuring a responsive user interface and reliable real-time data storage. Material-UI provides a consistent and professional design system, and Firebase Authentication ensures secure user management.',
+              'The quiz system offers various question types, instant feedback, and detailed explanations of incorrect answers. Advanced statistics allow users to track their progress, identify areas for improvement, and measure learning effectiveness.',
+              'As a Progressive Web App, Roomsti can be installed on mobile and desktop devices, offering a native experience with full offline support. The project is hosted on Firebase Hosting, guaranteeing high availability and fast loading worldwide.'
+            ]
+          }
         },
         coiffeur: {
           title: 'Coiffeur – Hair Salon',
@@ -812,6 +881,23 @@ export const translations = {
         roomsti: {
           title: 'Roomsti – Piattaforma Educativa',
           description: 'Piattaforma completa per l\'apprendimento delle lingue straniere con sistema di quiz interattivo, gestione dei progressi e gamification avanzata.',
+          detailPage: {
+            fullDescription: 'Piattaforma educativa completa per l\'apprendimento delle lingue straniere, che offre un sistema di quiz interattivo, gestione avanzata dei progressi e gamification motivante. Il progetto combina tecnologie web moderne con un\'interfaccia utente intuitiva.',
+            features: [
+              { title: 'Quiz Interattivi', description: 'Sistema di quiz con vari tipi di domande, feedback immediato e spiegazioni dettagliate' },
+              { title: 'Gamification', description: 'Sistema di punti, achievement e classifiche che motivano l\'apprendimento regolare' },
+              { title: 'Monitoraggio Progressi', description: 'Statistiche avanzate e grafici che mostrano i progressi nell\'apprendimento' },
+              { title: 'Gestione Utenti', description: 'Sistema completo di autenticazione e gestione dei profili utente' },
+              { title: 'Progressive Web App', description: 'Possibilità di installazione come app mobile con supporto offline completo' },
+              { title: 'Multilingue', description: 'Supporto per l\'apprendimento di varie lingue straniere con sistema di categorie flessibile' }
+            ],
+            aboutProject: [
+              'Roomsti è una piattaforma educativa avanzata progettata specificamente per l\'apprendimento delle lingue straniere. L\'applicazione utilizza un approccio moderno all\'educazione, combinando quiz interattivi con elementi di gamification, che aumenta significativamente la motivazione e l\'efficienza dell\'apprendimento.',
+              'La piattaforma è stata costruita utilizzando React e Firebase, garantendo un\'interfaccia utente responsive e un\'archiviazione dati affidabile in tempo reale. Material-UI fornisce un sistema di design coerente e professionale, e Firebase Authentication garantisce una gestione sicura degli utenti.',
+              'Il sistema di quiz offre vari tipi di domande, feedback immediato e spiegazioni dettagliate delle risposte errate. Le statistiche avanzate consentono agli utenti di monitorare i propri progressi, identificare aree di miglioramento e misurare l\'efficacia dell\'apprendimento.',
+              'Come Progressive Web App, Roomsti può essere installata su dispositivi mobili e desktop, offrendo un\'esperienza nativa con supporto offline completo. Il progetto è ospitato su Firebase Hosting, garantendo alta disponibilità e caricamento veloce in tutto il mondo.'
+            ]
+          }
         },
         coiffeur: {
           title: 'Coiffeur – Salone di Parrucchiere',
@@ -1042,6 +1128,23 @@ export const translations = {
         roomsti: {
           title: 'Roomsti – Plateforme Éducative',
           description: 'Plateforme complète pour l\'apprentissage des langues étrangères avec système de quiz interactif, gestion des progrès et gamification avancée.',
+          detailPage: {
+            fullDescription: 'Plateforme éducative complète pour l\'apprentissage des langues étrangères, offrant un système de quiz interactif, une gestion avancée des progrès et une gamification motivante. Le projet combine des technologies web modernes avec une interface utilisateur intuitive.',
+            features: [
+              { title: 'Quiz Interactifs', description: 'Système de quiz avec différents types de questions, feedback immédiat et explications détaillées' },
+              { title: 'Gamification', description: 'Système de points, de réalisations et de classements motivant l\'apprentissage régulier' },
+              { title: 'Suivi des Progrès', description: 'Statistiques avancées et graphiques montrant les progrès d\'apprentissage' },
+              { title: 'Gestion des Utilisateurs', description: 'Système complet d\'authentification et de gestion des profils utilisateurs' },
+              { title: 'Progressive Web App', description: 'Possibilité d\'installation comme application mobile avec support hors ligne complet' },
+              { title: 'Multilingue', description: 'Support pour l\'apprentissage de diverses langues étrangères avec système de catégories flexible' }
+            ],
+            aboutProject: [
+              'Roomsti est une plateforme éducative avancée conçue spécifiquement pour l\'apprentissage des langues étrangères. L\'application utilise une approche moderne de l\'enseignement, combinant des quiz interactifs avec des éléments de gamification, ce qui augmente considérablement la motivation et l\'efficacité de l\'apprentissage.',
+              'La plateforme a été construite en utilisant React et Firebase, garantissant une interface utilisateur responsive et un stockage de données fiable en temps réel. Material-UI fournit un système de design cohérent et professionnel, et Firebase Authentication assure une gestion sécurisée des utilisateurs.',
+              'Le système de quiz offre différents types de questions, un feedback immédiat et des explications détaillées des réponses incorrectes. Les statistiques avancées permettent aux utilisateurs de suivre leurs progrès, d\'identifier les domaines à améliorer et de mesurer l\'efficacité de l\'apprentissage.',
+              'En tant que Progressive Web App, Roomsti peut être installée sur des appareils mobiles et de bureau, offrant une expérience native avec support hors ligne complet. Le projet est hébergé sur Firebase Hosting, garantissant une haute disponibilité et un chargement rapide dans le monde entier.'
+            ]
+          }
         },
         coiffeur: {
           title: 'Coiffeur – Salon de Coiffure',

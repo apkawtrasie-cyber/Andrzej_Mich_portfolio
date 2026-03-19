@@ -28,42 +28,42 @@ const technologies = [
   "Responsive Design"
 ];
 
-const features = [
-  {
-    icon: BookOpen,
-    title: "Interaktywne Quizy",
-    description: "System quizów z różnymi typami pytań, natychmiastowym feedbackiem i szczegółowymi wyjaśnieniami"
-  },
-  {
-    icon: Trophy,
-    title: "Gamifikacja",
-    description: "System punktów, osiągnięć i rankingów motywujący do regularnej nauki"
-  },
-  {
-    icon: BarChart3,
-    title: "Śledzenie Postępów",
-    description: "Zaawansowane statystyki i wykresy pokazujące postępy w nauce"
-  },
-  {
-    icon: Users,
-    title: "Zarządzanie Użytkownikami",
-    description: "Pełny system autentykacji i zarządzania profilami użytkowników"
-  },
-  {
-    icon: Smartphone,
-    title: "Progressive Web App",
-    description: "Możliwość instalacji jako aplikacja mobilna z pełnym wsparciem offline"
-  },
-  {
-    icon: Globe,
-    title: "Wielojęzyczność",
-    description: "Wsparcie dla nauki różnych języków obcych z elastycznym systemem kategorii"
-  }
-];
-
 export default function RoomstiPage() {
   const { t } = useLanguage();
   
+  const features = [
+    {
+      icon: BookOpen,
+      title: t.projects.cards.roomsti.detailPage?.features[0]?.title || "Interaktywne Quizy",
+      description: t.projects.cards.roomsti.detailPage?.features[0]?.description || "System quizów"
+    },
+    {
+      icon: Trophy,
+      title: t.projects.cards.roomsti.detailPage?.features[1]?.title || "Gamifikacja",
+      description: t.projects.cards.roomsti.detailPage?.features[1]?.description || "System punktów"
+    },
+    {
+      icon: BarChart3,
+      title: t.projects.cards.roomsti.detailPage?.features[2]?.title || "Śledzenie Postępów",
+      description: t.projects.cards.roomsti.detailPage?.features[2]?.description || "Statystyki"
+    },
+    {
+      icon: Users,
+      title: t.projects.cards.roomsti.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
+      description: t.projects.cards.roomsti.detailPage?.features[3]?.description || "System autentykacji"
+    },
+    {
+      icon: Smartphone,
+      title: t.projects.cards.roomsti.detailPage?.features[4]?.title || "Progressive Web App",
+      description: t.projects.cards.roomsti.detailPage?.features[4]?.description || "Instalacja mobilna"
+    },
+    {
+      icon: Globe,
+      title: t.projects.cards.roomsti.detailPage?.features[5]?.title || "Wielojęzyczność",
+      description: t.projects.cards.roomsti.detailPage?.features[5]?.description || "Wsparcie języków"
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -112,12 +112,10 @@ export default function RoomstiPage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              Roomsti
+              {t.projects.cards.roomsti.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              Kompleksowa platforma edukacyjna do nauki języków obcych, oferująca interaktywny system quizów, 
-              zaawansowane zarządzanie postępami i motywującą gamifikację. Projekt łączy nowoczesne technologie 
-              webowe z intuicyjnym interfejsem użytkownika.
+              {t.projects.cards.roomsti.detailPage?.fullDescription || t.projects.cards.roomsti.description}
             </p>
             <a
               href="https://roomsti.web.app/"
@@ -125,7 +123,7 @@ export default function RoomstiPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
             >
-              <span>Zobacz Live Demo</span>
+              <span>{t.projects.viewDemo}</span>
               <ExternalLink size={18} />
             </a>
           </motion.div>
@@ -138,7 +136,7 @@ export default function RoomstiPage() {
           custom={3}
           className="mb-16"
         >
-          <h2 className="font-heading font-bold text-3xl mb-8">Kluczowe Funkcjonalności</h2>
+          <h2 className="font-heading font-bold text-3xl mb-8">{t.projects.keyFeatures}</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, i) => (
               <motion.div
@@ -165,7 +163,7 @@ export default function RoomstiPage() {
           animate="visible"
           custom={10}
         >
-          <h2 className="font-heading font-bold text-3xl mb-6">Stack Technologiczny</h2>
+          <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.techStack}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="flex flex-wrap gap-3">
               {technologies.map((tech) => (
@@ -184,58 +182,12 @@ export default function RoomstiPage() {
           custom={11}
           className="mt-16"
         >
-          <h2 className="font-heading font-bold text-3xl mb-6">O Platformie</h2>
+          <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              <p>
-                <strong className="text-foreground">Roomsti</strong> to zaawansowana platforma edukacyjna zaprojektowana 
-                z myślą o efektywnej nauce języków obcych. System oferuje kompleksowe narzędzia do tworzenia, 
-                zarządzania i rozwiązywania interaktywnych quizów, które wspierają proces uczenia się.
-              </p>
-              
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">System Quizów</h3>
-              <p>
-                Platforma oferuje różnorodne typy pytań, w tym pytania wielokrotnego wyboru, prawda/fałsz, 
-                dopasowywanie i pytania otwarte. Każde pytanie może zawierać obrazy, szczegółowe wyjaśnienia 
-                i wskazówki, co znacząco poprawia efektywność nauki.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Zarządzanie Postępami</h3>
-              <p>
-                Użytkownicy mają dostęp do szczegółowych statystyk pokazujących ich postępy w nauce. System 
-                śledzi wyniki quizów, czas spędzony na nauce, najczęściej popełniane błędy i obszary wymagające 
-                dodatkowej uwagi. Wszystkie dane są prezentowane w formie przejrzystych wykresów i raportów.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Gamifikacja</h3>
-              <p>
-                Aby zmotywować użytkowników do regularnej nauki, platforma wykorzystuje elementy gamifikacji. 
-                System punktów, osiągnięć, odznak i rankingów sprawia, że nauka staje się bardziej angażująca 
-                i satysfakcjonująca. Użytkownicy mogą rywalizować ze sobą i śledzić swoje miejsce w globalnym 
-                rankingu.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Technologia</h3>
-              <p>
-                Projekt został zbudowany w oparciu o React, co zapewnia szybki i responsywny interfejs użytkownika. 
-                Firebase służy jako backend, oferując autentykację użytkowników, bazę danych w czasie rzeczywistym 
-                (Firestore) oraz hosting. Material-UI zapewnia spójny i profesjonalny design zgodny z wytycznymi 
-                Material Design.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Progressive Web App</h3>
-              <p>
-                Roomsti jest w pełni funkcjonalną Progressive Web App, co oznacza, że użytkownicy mogą zainstalować 
-                ją na swoich urządzeniach mobilnych i desktopowych. Aplikacja działa offline, synchronizując dane 
-                po przywróceniu połączenia z internetem, co pozwala na naukę w dowolnym miejscu i czasie.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Panel Administracyjny</h3>
-              <p>
-                Platforma zawiera zaawansowany panel administracyjny umożliwiający zarządzanie użytkownikami, 
-                tworzenie i edycję quizów, moderację treści oraz przeglądanie szczegółowych statystyk platformy. 
-                Administratorzy mają pełną kontrolę nad wszystkimi aspektami systemu.
-              </p>
+              {t.projects.cards.roomsti.detailPage?.aboutProject?.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
             </div>
           </div>
         </motion.div>
