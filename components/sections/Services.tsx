@@ -52,7 +52,7 @@ export function Services() {
   ];
 
   return (
-    <section id="uslugi" ref={ref} className="py-24 lg:py-32 bg-surface/30">
+    <section id="umiejetnosci" ref={ref} className="py-24 lg:py-32 bg-surface/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.p
           custom={0}
