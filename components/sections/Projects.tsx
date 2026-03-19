@@ -2,42 +2,29 @@
 
 import { motion } from "framer-motion";
 import Image from "next/image";
+import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { ExternalLink } from "lucide-react";
 
 const projects = [
   {
-    title: "HealthPort – Platforma Medyczna",
-    desc: "System zarządzania wizytami i dokumentacją medyczną dla klinik. Pełna integracja z FHIR API.",
+    title: "Portfolio PWA",
+    desc: "Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.",
     image:
-      "https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?w=800&h=500&fit=crop&auto=format",
-    tags: ["Next.js", "TypeScript", "PostgreSQL"],
-    color: "from-teal-900/40",
-  },
-  {
-    title: "NutriFlow App",
-    desc: "Aplikacja mobilna do śledzenia nawyków żywieniowych. Ponad 50k aktywnych użytkowników.",
-    image:
-      "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=800&h=500&fit=crop&auto=format",
-    tags: ["Flutter", "Firebase", "Dart"],
-    color: "from-green-900/40",
-  },
-  {
-    title: "RetailFlow – E-commerce B2B",
-    desc: "Platforma sprzedażowa B2B obsługująca ponad 200 klientów hurtowych. Integracja z ERP.",
-    image:
-      "https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?w=800&h=500&fit=crop&auto=format",
-    tags: ["React", "Node.js", "Redis"],
+      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop&auto=format",
+    tags: ["Next.js", "TypeScript", "PWA", "Tailwind CSS"],
     color: "from-blue-900/40",
+    link: "/projekty/portfolio-pwa",
   },
   {
-    title: "DataVision Analytics",
-    desc: "Dashboard analityczny w czasie rzeczywistym dla działu marketingu korporacji Fortune 500.",
+    title: "Roomsti – Platforma Edukacyjna",
+    desc: "Kompleksowa platforma do nauki języków obcych z interaktywnym systemem quizów, zarządzaniem postępami i zaawansowaną gamifikacją.",
     image:
-      "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&h=500&fit=crop&auto=format",
-    tags: ["React Native", "GraphQL", "AWS"],
-    color: "from-purple-900/40",
+      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=500&fit=crop&auto=format",
+    tags: ["React", "Firebase", "Material-UI", "PWA"],
+    color: "from-teal-900/40",
+    link: "/projekty/roomsti",
   },
 ];
 
@@ -87,14 +74,14 @@ export function Projects() {
 
         <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project, i) => (
-            <motion.div
-              key={project.title}
-              custom={i + 3}
-              variants={fadeUp}
-              initial="hidden"
-              animate={isInView ? "visible" : "hidden"}
-              className="group bg-surface border border-border rounded-2xl overflow-hidden hover:border-mint/30 transition-all duration-300 hover:-translate-y-1"
-            >
+            <Link key={project.title} href={project.link}>
+              <motion.div
+                custom={i + 3}
+                variants={fadeUp}
+                initial="hidden"
+                animate={isInView ? "visible" : "hidden"}
+                className="group bg-surface border border-border rounded-2xl overflow-hidden hover:border-mint/30 transition-all duration-300 hover:-translate-y-1 cursor-pointer"
+              >
               <div className="relative h-52 overflow-hidden">
                 <Image
                   src={project.image}
@@ -129,7 +116,8 @@ export function Projects() {
                   ))}
                 </div>
               </div>
-            </motion.div>
+              </motion.div>
+            </Link>
           ))}
         </div>
       </div>
