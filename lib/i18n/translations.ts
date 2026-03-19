@@ -33,20 +33,24 @@ export const translations = {
     },
     about: {
       label: 'O mnie',
-      title: 'Kim jestem.',
-      description: 'Jestem pasjonatem technologii z ponad 5-letnim doświadczeniem w tworzeniu aplikacji webowych i mobilnych. Specjalizuję się w React, Next.js i Node.js, tworząc rozwiązania, które nie tylko wyglądają świetnie, ale również działają perfekcyjnie.',
+      title: 'Doświadczenie budowane przez dekadę.',
+      description: 'Specjalizuję się w tworzeniu zaawansowanych ekosystemów cyfrowych. Moje podejście łączy rygor inżynierski z elastycznością nowoczesnych frameworków. Każdy projekt traktuję jako unikalną architekturę, która musi być skalowalna, szybka i przede wszystkim użyteczna.',
       features: {
-        passion: {
-          title: 'Pasja do kodu',
-          description: 'Uwielbiam tworzyć eleganckie rozwiązania dla skomplikowanych problemów.',
+        timeliness: {
+          title: 'Terminowość',
+          description: 'Pracuję w oparciu o jasne kamienie milowe, gwarantując dostarczenie produktu na czas.',
         },
-        innovation: {
-          title: 'Innowacyjność',
-          description: 'Zawsze na bieżąco z najnowszymi technologiami i trendami w branży.',
+        professionalism: {
+          title: 'Profesjonalizm',
+          description: 'Czysty kod i dokumentacja to standard, nie opcja. Twoja aplikacja będzie łatwa w utrzymaniu.',
         },
-        quality: {
-          title: 'Jakość',
-          description: 'Dbam o każdy szczegół, aby dostarczyć produkt najwyższej jakości.',
+        communication: {
+          title: 'Komunikacja',
+          description: 'Regularne raporty i szybki kontakt przez cały czas trwania projektu.',
+        },
+        scalability: {
+          title: 'Skalowalność',
+          description: 'Architektury gotowe na wzrost. Twój produkt będzie działać na każdą skalę.',
         },
       },
     },
@@ -129,20 +133,24 @@ export const translations = {
     },
     about: {
       label: 'Über mich',
-      title: 'Wer ich bin.',
-      description: 'Ich bin ein Technologie-Enthusiast mit über 5 Jahren Erfahrung in der Entwicklung von Web- und Mobile-Anwendungen. Ich spezialisiere mich auf React, Next.js und Node.js und erstelle Lösungen, die nicht nur großartig aussehen, sondern auch perfekt funktionieren.',
+      title: 'Erfahrung über ein Jahrzehnt aufgebaut.',
+      description: 'Ich spezialisiere mich auf die Entwicklung fortschrittlicher digitaler Ökosysteme. Mein Ansatz verbindet technische Präzision mit der Flexibilität moderner Frameworks. Jedes Projekt behandle ich als einzigartige Architektur, die skalierbar, schnell und vor allem nützlich sein muss.',
       features: {
-        passion: {
-          title: 'Leidenschaft für Code',
-          description: 'Ich liebe es, elegante Lösungen für komplexe Probleme zu entwickeln.',
+        timeliness: {
+          title: 'Pünktlichkeit',
+          description: 'Ich arbeite mit klaren Meilensteinen und garantiere die termingerechte Lieferung des Produkts.',
         },
-        innovation: {
-          title: 'Innovation',
-          description: 'Immer auf dem neuesten Stand der Technologien und Trends in der Branche.',
+        professionalism: {
+          title: 'Professionalität',
+          description: 'Sauberer Code und Dokumentation sind Standard, keine Option. Ihre Anwendung wird leicht zu warten sein.',
         },
-        quality: {
-          title: 'Qualität',
-          description: 'Ich achte auf jedes Detail, um ein Produkt höchster Qualität zu liefern.',
+        communication: {
+          title: 'Kommunikation',
+          description: 'Regelmäßige Berichte und schneller Kontakt während der gesamten Projektdauer.',
+        },
+        scalability: {
+          title: 'Skalierbarkeit',
+          description: 'Architekturen bereit für Wachstum. Ihr Produkt wird in jeder Größenordnung funktionieren.',
         },
       },
     },
