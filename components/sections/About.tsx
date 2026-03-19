@@ -4,6 +4,7 @@ import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useLanguage } from "@/contexts/LanguageContext";
 import {
   Code2,
   Smartphone,
@@ -23,28 +24,6 @@ const techItems = [
   { label: "PWA", icon: Globe },
 ];
 
-const advantages = [
-  {
-    icon: Clock,
-    title: "Terminowość",
-    desc: "Pracuję w oparciu o jasne kamienie milowe, gwarantując dostarczenie produktu na czas.",
-  },
-  {
-    icon: ShieldCheck,
-    title: "Profesjonalizm",
-    desc: "Czysty kod i dokumentacja to standard, nie opcja. Twoja aplikacja będzie łatwa w utrzymaniu.",
-  },
-  {
-    icon: MessageSquare,
-    title: "Komunikacja",
-    desc: "Regularne raporty i szybki kontakt przez cały czas trwania projektu.",
-  },
-  {
-    icon: TrendingUp,
-    title: "Skalowalność",
-    desc: "Architektury gotowe na wzrost. Twój produkt będzie działać na każdą skalę.",
-  },
-];
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -56,8 +35,32 @@ const fadeUp = {
 };
 
 export function About() {
+  const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
   const [imgError, setImgError] = useState(false);
+
+  const advantages = [
+    {
+      icon: Clock,
+      title: t.about.features.timeliness.title,
+      desc: t.about.features.timeliness.description,
+    },
+    {
+      icon: ShieldCheck,
+      title: t.about.features.professionalism.title,
+      desc: t.about.features.professionalism.description,
+    },
+    {
+      icon: MessageSquare,
+      title: t.about.features.communication.title,
+      desc: t.about.features.communication.description,
+    },
+    {
+      icon: TrendingUp,
+      title: t.about.features.scalability.title,
+      desc: t.about.features.scalability.description,
+    },
+  ];
 
   return (
     <section id="o-mnie" ref={ref} className="py-24 lg:py-32 overflow-hidden">
@@ -107,7 +110,7 @@ export function About() {
               animate={isInView ? "visible" : "hidden"}
               className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-3"
             >
-              O mnie
+              {t.about.label}
             </motion.p>
 
             <motion.h2
@@ -117,7 +120,7 @@ export function About() {
               animate={isInView ? "visible" : "hidden"}
               className="font-heading font-bold text-3xl sm:text-4xl leading-tight mb-5"
             >
-              Doświadczenie budowane przez dekadę.
+              {t.about.title}
             </motion.h2>
 
             <motion.p
@@ -127,11 +130,7 @@ export function About() {
               animate={isInView ? "visible" : "hidden"}
               className="text-muted text-base leading-relaxed mb-8"
             >
-              Specjalizuję się w tworzeniu zaawansowanych ekosystemów
-              cyfrowych. Moje podejście łączy rygor inżynierski z
-              elastycznością nowoczesnych frameworków. Każdy projekt traktuję
-              jako unikalną architekturę, która musi być skalowalna, szybka
-              i przede wszystkim użyteczna.
+              {t.about.description}
             </motion.p>
 
             {/* Tech grid – 4 columns */}

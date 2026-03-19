@@ -3,38 +3,9 @@
 import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { Globe, Smartphone, MonitorSmartphone, TabletSmartphone } from "lucide-react";
 
-const services = [
-  {
-    icon: Globe,
-    title: "Strony Internetowe",
-    desc: "Od landing page po rozbudowane portale korporacyjne. Optymalizacja SEO i szybkość ładowania to mój priorytet.",
-    tags: ["NEXT.JS", "TAILWIND"],
-    large: true,
-  },
-  {
-    icon: Smartphone,
-    title: "PWA",
-    desc: "Rozwiązania Progressive Web Apps, które działają offline i dają uczucie natywnej aplikacji w przeglądarce.",
-    tags: ["PWA", "SERVICE WORKER"],
-    large: false,
-  },
-  {
-    icon: MonitorSmartphone,
-    title: "Aplikacje Hybrydowe",
-    desc: "Jeden kod dla iOS i Android przy użyciu Flutter lub React Native. Oszczędność czasu i budżetu.",
-    tags: ["FLUTTER", "REACT NATIVE"],
-    large: false,
-  },
-  {
-    icon: TabletSmartphone,
-    title: "Aplikacje Natywne",
-    desc: "Najwyższa wydajność i pełne wykorzystanie możliwości sprzętowych urządzenia. Android (Kotlin) & iOS (Swift).",
-    tags: ["ANDROID STUDIO", "SWIFT"],
-    large: false,
-  },
-];
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -46,7 +17,39 @@ const fadeUp = {
 };
 
 export function Services() {
+  const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
+
+  const services = [
+    {
+      icon: Globe,
+      title: t.skills.services.websites.title,
+      desc: t.skills.services.websites.description,
+      tags: ["NEXT.JS", "TAILWIND"],
+      large: true,
+    },
+    {
+      icon: Smartphone,
+      title: t.skills.services.pwa.title,
+      desc: t.skills.services.pwa.description,
+      tags: ["PWA", "SERVICE WORKER"],
+      large: false,
+    },
+    {
+      icon: MonitorSmartphone,
+      title: t.skills.services.hybrid.title,
+      desc: t.skills.services.hybrid.description,
+      tags: ["FLUTTER", "REACT NATIVE"],
+      large: false,
+    },
+    {
+      icon: TabletSmartphone,
+      title: t.skills.services.native.title,
+      desc: t.skills.services.native.description,
+      tags: ["ANDROID STUDIO", "SWIFT"],
+      large: false,
+    },
+  ];
 
   return (
     <section id="uslugi" ref={ref} className="py-24 lg:py-32 bg-surface/30">
@@ -58,7 +61,7 @@ export function Services() {
           animate={isInView ? "visible" : "hidden"}
           className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-2"
         >
-          Co oferuję
+          {t.skills.label}
         </motion.p>
         <motion.h2
           custom={1}
@@ -67,7 +70,7 @@ export function Services() {
           animate={isInView ? "visible" : "hidden"}
           className="font-heading font-bold text-4xl sm:text-5xl mb-4"
         >
-          Możliwości.
+          {t.skills.title}
         </motion.h2>
         <motion.p
           custom={2}
@@ -76,7 +79,7 @@ export function Services() {
           animate={isInView ? "visible" : "hidden"}
           className="text-muted text-lg max-w-2xl mb-16"
         >
-          Kompleksowe wsparcie od koncepcji po wdrożenie na rynki globalne.
+          {t.skills.description}
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-4">

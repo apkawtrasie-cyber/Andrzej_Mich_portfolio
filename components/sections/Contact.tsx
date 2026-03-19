@@ -6,6 +6,7 @@ import { Input } from "@/components/ui/input";
 import { Textarea } from "@/components/ui/textarea";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useContactForm } from "@/hooks/useContactForm";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { Mail, MapPin, Send, CheckCircle, AlertCircle } from "lucide-react";
 
 const fadeUp = {
@@ -18,6 +19,7 @@ const fadeUp = {
 };
 
 export function Contact() {
+  const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
   const { formData, state, handleChange, handleSubmit } = useContactForm();
 
@@ -31,7 +33,7 @@ export function Contact() {
           animate={isInView ? "visible" : "hidden"}
           className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-2"
         >
-          Kontakt
+          {t.contact.label}
         </motion.p>
         <motion.h2
           custom={1}
@@ -40,7 +42,7 @@ export function Contact() {
           animate={isInView ? "visible" : "hidden"}
           className="font-heading font-bold text-4xl sm:text-5xl mb-16"
         >
-          Zacznijmy projekt.
+          {t.contact.title}
         </motion.h2>
 
         <div className="grid lg:grid-cols-2 gap-16 items-start">
@@ -52,8 +54,7 @@ export function Contact() {
             className="space-y-8"
           >
             <p className="text-muted text-lg leading-relaxed">
-              Masz pomysł na produkt cyfrowy? Chętnie pogadam. Opisz swój
-              projekt, a odpiszę w ciągu 24 godzin z propozycją współpracy.
+              {t.contact.description}
             </p>
 
             <div className="space-y-5">
@@ -63,13 +64,13 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-muted text-xs uppercase tracking-widest font-heading mb-0.5">
-                    Email
+                    {t.contact.info.email}
                   </p>
                   <a
-                    href="mailto:andrzejmich2@gmail.com"
+                    href={`mailto:${t.contact.emailValue}`}
                     className="text-foreground font-heading font-medium hover:text-mint transition-colors"
                   >
-                    andrzejmich2@gmail.com
+                    {t.contact.emailValue}
                   </a>
                 </div>
               </div>
@@ -80,10 +81,10 @@ export function Contact() {
                 </div>
                 <div>
                   <p className="text-muted text-xs uppercase tracking-widest font-heading mb-0.5">
-                    Lokalizacja
+                    {t.contact.info.location}
                   </p>
                   <p className="text-foreground font-heading font-medium">
-                    Rüti, Szwajcaria
+                    {t.contact.locationValue}
                   </p>
                 </div>
               </div>
@@ -91,10 +92,10 @@ export function Contact() {
 
             <div className="p-5 rounded-2xl border border-mint/20 bg-mint/5">
               <p className="text-mint font-heading font-semibold text-sm mb-1">
-                Dostępny do nowych projektów
+                {t.contact.availability}
               </p>
               <p className="text-muted text-sm">
-                Aktualnie przyjmuję zlecenia. Czas odpowiedzi: do 24h.
+                {t.contact.availabilityDesc}
               </p>
             </div>
           </motion.div>

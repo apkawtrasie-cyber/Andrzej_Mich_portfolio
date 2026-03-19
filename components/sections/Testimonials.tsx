@@ -2,6 +2,7 @@
 
 import { motion } from "framer-motion";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { Star } from "lucide-react";
 
 const testimonials = [
@@ -35,6 +36,7 @@ const fadeUp = {
 };
 
 export function Testimonials() {
+  const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
 
   return (
@@ -47,7 +49,7 @@ export function Testimonials() {
           animate={isInView ? "visible" : "hidden"}
           className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-2 text-center"
         >
-          Referencje
+          {t.testimonials.label}
         </motion.p>
         <motion.h2
           custom={1}
@@ -56,7 +58,7 @@ export function Testimonials() {
           animate={isInView ? "visible" : "hidden"}
           className="font-heading font-bold text-4xl sm:text-5xl mb-16 text-center"
         >
-          Głosy zaufania.
+          {t.testimonials.title}
         </motion.h2>
 
         <div className="grid md:grid-cols-3 gap-6">
