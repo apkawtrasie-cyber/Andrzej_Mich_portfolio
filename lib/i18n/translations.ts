@@ -182,6 +182,23 @@ export const translations = {
         sanabalance: {
           title: 'SanaBalance.ch – Platforma Masażu',
           description: 'Nowoczesna platforma rezerwacyjna dla praktyki masażu terapeutycznego z architekturą monorepo, panelem administracyjnym i zaawansowanym systemem kalendarza.',
+          detailPage: {
+            fullDescription: 'Kompleksowa platforma rezerwacyjna stworzona dla praktyki masażu terapeutycznego SanaBalance.ch. Projekt wykorzystuje architekturę monorepo z Turborepo, oferując oddzielne aplikacje dla klientów i administratorów oraz zaawansowany system zarządzania rezerwacjami.',
+            features: [
+              { title: 'Zaawansowany System Rezerwacji', description: 'Pełny flow rezerwacji z wyborem usługi, daty, czasu i automatyczną autentykacją użytkownika' },
+              { title: 'Panel Administracyjny', description: 'Chroniony panel do zarządzania terminami, dostępnością, usługami i profilami użytkowników' },
+              { title: 'Architektura Monorepo', description: 'Turborepo z oddzielnymi aplikacjami (web, admin) i współdzielonymi pakietami (UI, core)' },
+              { title: 'Zarządzanie Użytkownikami', description: 'System autentykacji użytkowników z bezpiecznym zarządzaniem dostępem' },
+              { title: 'Responsywny Design', description: 'Elegancki design system z paletą Sana Balance (Cream, Beige, Brown, Gold)' },
+              { title: 'Wysoka Wydajność', description: 'Server-Side Rendering, optymalizacja obrazów i współdzielone komponenty UI' }
+            ],
+            aboutProject: [
+              'SanaBalance.ch to zaawansowana platforma rezerwacyjna zaprojektowana specjalnie dla praktyki masażu terapeutycznego. Projekt wykorzystuje nowoczesną architekturę monorepo z Turborepo, co pozwala na efektywne zarządzanie wieloma aplikacjami i współdzielonymi pakietami w jednym repozytorium.',
+              'Platforma składa się z dwóch głównych aplikacji: aplikacji webowej dla klientów oraz panelu administracyjnego dla właściciela praktyki. Obie aplikacje współdzielą wspólne komponenty UI i logikę biznesową, co zapewnia spójność i ułatwia rozwój. System rezerwacji został zintegrowany z Supabase, oferując zarządzanie terminami w czasie rzeczywistym.',
+              'Design platformy został starannie dopracowany z wykorzystaniem dedykowanej palety kolorów Sana Balance (Cream, Beige, Brown, Gold), tworząc elegancki i kojący wygląd odpowiadający charakterowi praktyki masażu. Wykorzystanie Tailwind CSS i Radix UI zapewnia responsywność i dostępność na wszystkich urządzeniach.',
+              'Projekt wykorzystuje najnowsze technologie: Next.js 16 z App Router, TypeScript dla bezpieczeństwa typów, TanStack Query dla zarządzania stanem serwera oraz Supabase jako backend. Architektura monorepo z Turborepo umożliwia szybkie buildy i efektywne współdzielenie kodu między aplikacjami.'
+            ]
+          }
         },
       },
     },
@@ -446,6 +463,23 @@ export const translations = {
         sanabalance: {
           title: 'SanaBalance.ch – Massage-Plattform',
           description: 'Moderne Buchungsplattform für therapeutische Massagepraxis mit Monorepo-Architektur, Admin-Panel und fortgeschrittenem Kalendersystem.',
+          detailPage: {
+            fullDescription: 'Umfassende Buchungsplattform für die therapeutische Massagepraxis SanaBalance.ch. Das Projekt nutzt Monorepo-Architektur mit Turborepo und bietet separate Anwendungen für Kunden und Administratoren sowie ein fortgeschrittenes Buchungsverwaltungssystem.',
+            features: [
+              { title: 'Fortgeschrittenes Buchungssystem', description: 'Vollständiger Buchungsablauf mit Auswahl von Service, Datum, Zeit und automatischer Benutzerauthentifizierung' },
+              { title: 'Admin-Panel', description: 'Geschütztes Panel zur Verwaltung von Terminen, Verfügbarkeit, Dienstleistungen und Benutzerprofilen' },
+              { title: 'Monorepo-Architektur', description: 'Turborepo mit separaten Anwendungen (Web, Admin) und gemeinsam genutzten Paketen (UI, Core)' },
+              { title: 'Benutzerverwaltung', description: 'Benutzerauthentifizierungssystem mit sicherer Zugriffsverwaltung' },
+              { title: 'Responsives Design', description: 'Elegantes Design-System mit Sana Balance-Palette (Cream, Beige, Brown, Gold)' },
+              { title: 'Hohe Leistung', description: 'Server-Side Rendering, Bildoptimierung und gemeinsam genutzte UI-Komponenten' }
+            ],
+            aboutProject: [
+              'SanaBalance.ch ist eine fortgeschrittene Buchungsplattform, die speziell für eine therapeutische Massagepraxis entwickelt wurde. Das Projekt nutzt moderne Monorepo-Architektur mit Turborepo, was effizientes Management mehrerer Anwendungen und gemeinsam genutzter Pakete in einem Repository ermöglicht.',
+              'Die Plattform besteht aus zwei Hauptanwendungen: einer Webanwendung für Kunden und einem Admin-Panel für den Praxisinhaber. Beide Anwendungen teilen gemeinsame UI-Komponenten und Geschäftslogik, was Konsistenz gewährleistet und die Entwicklung erleichtert. Das Buchungssystem wurde mit Supabase integriert und bietet Echtzeit-Terminverwaltung.',
+              'Das Design der Plattform wurde sorgfältig mit der dedizierten Sana Balance-Farbpalette (Cream, Beige, Brown, Gold) ausgearbeitet und schafft ein elegantes und beruhigendes Erscheinungsbild, das dem Charakter der Massagepraxis entspricht. Die Verwendung von Tailwind CSS und Radix UI gewährleistet Responsivität und Zugänglichkeit auf allen Geräten.',
+              'Das Projekt nutzt die neuesten Technologien: Next.js 16 mit App Router, TypeScript für Typsicherheit, TanStack Query für Server-State-Management und Supabase als Backend. Die Monorepo-Architektur mit Turborepo ermöglicht schnelle Builds und effizientes Code-Sharing zwischen Anwendungen.'
+            ]
+          }
         },
       },
     },
@@ -710,6 +744,23 @@ export const translations = {
         sanabalance: {
           title: 'SanaBalance.ch – Massage Platform',
           description: 'Modern booking platform for therapeutic massage practice with monorepo architecture, admin panel and advanced calendar system.',
+          detailPage: {
+            fullDescription: 'Comprehensive booking platform created for SanaBalance.ch therapeutic massage practice. The project uses monorepo architecture with Turborepo, offering separate applications for clients and administrators, and an advanced booking management system.',
+            features: [
+              { title: 'Advanced Booking System', description: 'Complete booking flow with service, date, time selection and automatic user authentication' },
+              { title: 'Admin Panel', description: 'Protected panel for managing appointments, availability, services and user profiles' },
+              { title: 'Monorepo Architecture', description: 'Turborepo with separate applications (web, admin) and shared packages (UI, core)' },
+              { title: 'User Management', description: 'User authentication system with secure access management' },
+              { title: 'Responsive Design', description: 'Elegant design system with Sana Balance palette (Cream, Beige, Brown, Gold)' },
+              { title: 'High Performance', description: 'Server-Side Rendering, image optimization and shared UI components' }
+            ],
+            aboutProject: [
+              'SanaBalance.ch is an advanced booking platform designed specifically for a therapeutic massage practice. The project uses modern monorepo architecture with Turborepo, enabling efficient management of multiple applications and shared packages in one repository.',
+              'The platform consists of two main applications: a web application for clients and an admin panel for the practice owner. Both applications share common UI components and business logic, ensuring consistency and facilitating development. The booking system was integrated with Supabase, offering real-time appointment management.',
+              'The platform design was carefully crafted using the dedicated Sana Balance color palette (Cream, Beige, Brown, Gold), creating an elegant and soothing look matching the massage practice character. Using Tailwind CSS and Radix UI ensures responsiveness and accessibility on all devices.',
+              'The project uses the latest technologies: Next.js 16 with App Router, TypeScript for type safety, TanStack Query for server state management, and Supabase as backend. Monorepo architecture with Turborepo enables fast builds and efficient code sharing between applications.'
+            ]
+          }
         },
       },
     },
@@ -974,6 +1025,23 @@ export const translations = {
         sanabalance: {
           title: 'SanaBalance.ch – Piattaforma Massaggi',
           description: 'Piattaforma di prenotazione moderna per pratica di massaggio terapeutico con architettura monorepo, pannello admin e sistema calendario avanzato.',
+          detailPage: {
+            fullDescription: 'Piattaforma di prenotazione completa creata per la pratica di massaggio terapeutico SanaBalance.ch. Il progetto utilizza architettura monorepo con Turborepo, offrendo applicazioni separate per clienti e amministratori e un sistema avanzato di gestione delle prenotazioni.',
+            features: [
+              { title: 'Sistema di Prenotazione Avanzato', description: 'Flusso di prenotazione completo con selezione di servizio, data, ora e autenticazione automatica dell\'utente' },
+              { title: 'Pannello Admin', description: 'Pannello protetto per gestire appuntamenti, disponibilità, servizi e profili utente' },
+              { title: 'Architettura Monorepo', description: 'Turborepo con applicazioni separate (web, admin) e pacchetti condivisi (UI, core)' },
+              { title: 'Gestione Utenti', description: 'Sistema di autenticazione utenti con gestione sicura degli accessi' },
+              { title: 'Design Responsivo', description: 'Sistema di design elegante con palette Sana Balance (Cream, Beige, Brown, Gold)' },
+              { title: 'Alte Prestazioni', description: 'Server-Side Rendering, ottimizzazione immagini e componenti UI condivisi' }
+            ],
+            aboutProject: [
+              'SanaBalance.ch è una piattaforma di prenotazione avanzata progettata specificamente per una pratica di massaggio terapeutico. Il progetto utilizza architettura monorepo moderna con Turborepo, consentendo una gestione efficiente di più applicazioni e pacchetti condivisi in un unico repository.',
+              'La piattaforma è composta da due applicazioni principali: un\'applicazione web per i clienti e un pannello admin per il proprietario della pratica. Entrambe le applicazioni condividono componenti UI comuni e logica di business, garantendo coerenza e facilitando lo sviluppo. Il sistema di prenotazione è stato integrato con Supabase, offrendo gestione degli appuntamenti in tempo reale.',
+              'Il design della piattaforma è stato accuratamente elaborato utilizzando la palette di colori dedicata Sana Balance (Cream, Beige, Brown, Gold), creando un aspetto elegante e rilassante che corrisponde al carattere della pratica di massaggio. L\'uso di Tailwind CSS e Radix UI garantisce responsività e accessibilità su tutti i dispositivi.',
+              'Il progetto utilizza le tecnologie più recenti: Next.js 16 con App Router, TypeScript per la sicurezza dei tipi, TanStack Query per la gestione dello stato del server e Supabase come backend. L\'architettura monorepo con Turborepo consente build veloci e condivisione efficiente del codice tra le applicazioni.'
+            ]
+          }
         },
       },
     },
@@ -1238,6 +1306,23 @@ export const translations = {
         sanabalance: {
           title: 'SanaBalance.ch – Plateforme de Massage',
           description: 'Plateforme de réservation moderne pour pratique de massage thérapeutique avec architecture monorepo, panneau admin et système de calendrier avancé.',
+          detailPage: {
+            fullDescription: 'Plateforme de réservation complète créée pour la pratique de massage thérapeutique SanaBalance.ch. Le projet utilise une architecture monorepo avec Turborepo, offrant des applications séparées pour les clients et les administrateurs, ainsi qu\'un système avancé de gestion des réservations.',
+            features: [
+              { title: 'Système de Réservation Avancé', description: 'Flux de réservation complet avec sélection de service, date, heure et authentification automatique de l\'utilisateur' },
+              { title: 'Panneau Admin', description: 'Panneau protégé pour gérer les rendez-vous, la disponibilité, les services et les profils utilisateurs' },
+              { title: 'Architecture Monorepo', description: 'Turborepo avec applications séparées (web, admin) et packages partagés (UI, core)' },
+              { title: 'Gestion des Utilisateurs', description: 'Système d\'authentification des utilisateurs avec gestion sécurisée des accès' },
+              { title: 'Design Responsive', description: 'Système de design élégant avec palette Sana Balance (Cream, Beige, Brown, Gold)' },
+              { title: 'Haute Performance', description: 'Server-Side Rendering, optimisation des images et composants UI partagés' }
+            ],
+            aboutProject: [
+              'SanaBalance.ch est une plateforme de réservation avancée conçue spécifiquement pour une pratique de massage thérapeutique. Le projet utilise une architecture monorepo moderne avec Turborepo, permettant une gestion efficace de plusieurs applications et packages partagés dans un seul dépôt.',
+              'La plateforme se compose de deux applications principales: une application web pour les clients et un panneau admin pour le propriétaire de la pratique. Les deux applications partagent des composants UI communs et une logique métier, garantissant la cohérence et facilitant le développement. Le système de réservation a été intégré avec Supabase, offrant une gestion des rendez-vous en temps réel.',
+              'Le design de la plateforme a été soigneusement élaboré en utilisant la palette de couleurs dédiée Sana Balance (Cream, Beige, Brown, Gold), créant un aspect élégant et apaisant correspondant au caractère de la pratique de massage. L\'utilisation de Tailwind CSS et Radix UI garantit la responsivité et l\'accessibilité sur tous les appareils.',
+              'Le projet utilise les dernières technologies: Next.js 16 avec App Router, TypeScript pour la sécurité des types, TanStack Query pour la gestion de l\'état du serveur et Supabase comme backend. L\'architecture monorepo avec Turborepo permet des builds rapides et un partage efficace du code entre les applications.'
+            ]
+          }
         },
       },
     },

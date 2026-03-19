@@ -26,42 +26,42 @@ const technologies = [
   "Radix UI"
 ];
 
-const features = [
-  {
-    icon: Calendar,
-    title: "Zaawansowany System Rezerwacji",
-    description: "Pełny flow rezerwacji z wyborem usługi, daty, czasu i automatyczną autentykacją użytkownika"
-  },
-  {
-    icon: Shield,
-    title: "Panel Administracyjny",
-    description: "Chroniony panel do zarządzania terminami, dostępnością, usługami i profilami użytkowników"
-  },
-  {
-    icon: Layers,
-    title: "Architektura Monorepo",
-    description: "Turborepo z oddzielnymi aplikacjami (web, admin) i współdzielonymi pakietami (UI, core)"
-  },
-  {
-    icon: Users,
-    title: "Zarządzanie Użytkownikami",
-    description: "System autentykacji użytkowników z bezpiecznym zarządzaniem dostępem"
-  },
-  {
-    icon: Smartphone,
-    title: "Responsywny Design",
-    description: "Elegancki design system z paletą Sana Balance (Cream, Beige, Brown, Gold)"
-  },
-  {
-    icon: Zap,
-    title: "Wysoka Wydajność",
-    description: "Server-Side Rendering, optymalizacja obrazów i współdzielone komponenty UI"
-  }
-];
-
 export default function SanaBalancePage() {
   const { t } = useLanguage();
   
+  const features = [
+    {
+      icon: Calendar,
+      title: t.projects.cards.sanabalance.detailPage?.features[0]?.title || "Zaawansowany System Rezerwacji",
+      description: t.projects.cards.sanabalance.detailPage?.features[0]?.description || "System rezerwacji"
+    },
+    {
+      icon: Shield,
+      title: t.projects.cards.sanabalance.detailPage?.features[1]?.title || "Panel Administracyjny",
+      description: t.projects.cards.sanabalance.detailPage?.features[1]?.description || "Panel admin"
+    },
+    {
+      icon: Layers,
+      title: t.projects.cards.sanabalance.detailPage?.features[2]?.title || "Architektura Monorepo",
+      description: t.projects.cards.sanabalance.detailPage?.features[2]?.description || "Turborepo"
+    },
+    {
+      icon: Users,
+      title: t.projects.cards.sanabalance.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
+      description: t.projects.cards.sanabalance.detailPage?.features[3]?.description || "System autentykacji"
+    },
+    {
+      icon: Smartphone,
+      title: t.projects.cards.sanabalance.detailPage?.features[4]?.title || "Responsywny Design",
+      description: t.projects.cards.sanabalance.detailPage?.features[4]?.description || "Design system"
+    },
+    {
+      icon: Zap,
+      title: t.projects.cards.sanabalance.detailPage?.features[5]?.title || "Wysoka Wydajność",
+      description: t.projects.cards.sanabalance.detailPage?.features[5]?.description || "Optymalizacja"
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
@@ -110,12 +110,10 @@ export default function SanaBalancePage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              SanaBalance.ch
+              {t.projects.cards.sanabalance.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              Nowoczesna, skalowalna platforma webowa dla praktyki masażu terapeutycznego z architekturą 
-              monorepo. Projekt obejmuje publiczną stronę z systemem rezerwacji oraz zaawansowany panel 
-              administracyjny do zarządzania terminami i dostępnością.
+              {t.projects.cards.sanabalance.detailPage?.fullDescription || t.projects.cards.sanabalance.description}
             </p>
             <a
               href="https://sanabalance.ch"
@@ -123,7 +121,7 @@ export default function SanaBalancePage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
             >
-              <span>Zobacz Live Demo</span>
+              <span>{t.projects.viewDemo}</span>
               <ExternalLink size={18} />
             </a>
           </motion.div>
@@ -136,7 +134,7 @@ export default function SanaBalancePage() {
           custom={3}
           className="mb-16"
         >
-          <h2 className="font-heading font-bold text-3xl mb-8">Kluczowe Funkcjonalności</h2>
+          <h2 className="font-heading font-bold text-3xl mb-8">{t.projects.keyFeatures}</h2>
           <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, i) => (
               <motion.div
@@ -163,7 +161,7 @@ export default function SanaBalancePage() {
           animate="visible"
           custom={10}
         >
-          <h2 className="font-heading font-bold text-3xl mb-6">Stack Technologiczny</h2>
+          <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.techStack}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="flex flex-wrap gap-3">
               {technologies.map((tech) => (
@@ -182,78 +180,12 @@ export default function SanaBalancePage() {
           custom={11}
           className="mt-16"
         >
-          <h2 className="font-heading font-bold text-3xl mb-6">O Platformie</h2>
+          <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              <p>
-                <strong className="text-foreground">SanaBalance.ch</strong> to kompleksowa platforma rezerwacyjna 
-                stworzona dla praktyki masażu terapeutycznego. Projekt wykorzystuje nowoczesną architekturę monorepo 
-                opartą na Turborepo, co zapewnia skalowalność, łatwość utrzymania i współdzielenie kodu między 
-                aplikacjami.
-              </p>
-              
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Architektura Monorepo</h3>
-              <p>
-                Platforma składa się z dwóch głównych aplikacji Next.js oraz zestawu współdzielonych pakietów. 
-                <strong className="text-foreground"> Aplikacja kliencka (web)</strong> oferuje publiczną stronę 
-                z prezentacją usług i pełnym systemem rezerwacji. <strong className="text-foreground">Panel 
-                administracyjny (admin)</strong> umożliwia zarządzanie terminami, dostępnością czasową, usługami 
-                i profilami użytkowników. Współdzielone pakiety zawierają bibliotekę komponentów UI i logikę biznesową.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">System Rezerwacji</h3>
-              <p>
-                Proces rezerwacji został zaprojektowany jako intuicyjny, czterostopniowy flow. Klient wybiera usługę 
-                z dostępnych opcji masażu, następnie wybiera datę i godzinę z kalendarza dostępności. System 
-                automatycznie weryfikuje wolne terminy i prezentuje tylko dostępne sloty czasowe. W trzecim kroku 
-                następuje autentykacja użytkownika (login lub rejestracja), a na końcu wyświetlane jest podsumowanie 
-                rezerwacji z możliwością jej potwierdzenia.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Panel Administracyjny</h3>
-              <p>
-                Panel administracyjny jest chroniony systemem autentykacji. Administratorzy mają dostęp do dashboardu 
-                z przeglądem nadchodzących terminów, mogą zarządzać wszystkimi rezerwacjami, definiować dostępność 
-                czasową dla poszczególnych usług, edytować katalog usług oraz przeglądać profile użytkowników.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Baza Danych i Bezpieczeństwo</h3>
-              <p>
-                Projekt wykorzystuje bazę danych Supabase z zaawansowanym systemem bezpieczeństwa. Struktura bazy 
-                została zaprojektowana do przechowywania profili użytkowników, usług masażu, dostępnych terminów 
-                oraz potwierdzonych rezerwacji. System zapewnia, że użytkownicy widzą tylko swoje rezerwacje, 
-                podczas gdy administratorzy mają pełny dostęp do zarządzania platformą.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Design System</h3>
-              <p>
-                Platforma wykorzystuje dedykowany design system Sana Balance z elegancką paletą kolorów w tonach 
-                kremowych, beżowych i złotych. Typografia łączy czcionki serif dla nagłówków z sans-serif dla treści, 
-                tworząc profesjonalny i przystępny wygląd. Wszystkie komponenty wykorzystują zaokrąglone rogi 
-                i miękkie cienie dla spójnego, nowoczesnego designu.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Technologie i Narzędzia</h3>
-              <p>
-                Frontend został zbudowany w React 18+ z Next.js 16 wykorzystującym App Router i Server-Side Rendering. 
-                TypeScript zapewnia bezpieczeństwo typów w całym projekcie. TanStack Query zarządza stanem serwera 
-                i cache'owaniem danych. Tailwind CSS z customowym theme'em odpowiada za stylizację, a Radix UI 
-                dostarcza dostępne komponenty UI.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Współdzielone Pakiety</h3>
-              <p>
-                Architektura monorepo pozwala na efektywne współdzielenie kodu między aplikacjami. Projekt zawiera 
-                współdzielone pakiety z komponentami UI, logiką biznesową oraz konfiguracjami TypeScript, co zapewnia 
-                spójność i łatwość utrzymania całej platformy.
-              </p>
-
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Internacjonalizacja</h3>
-              <p>
-                Platforma została zaprojektowana z myślą o wielojęzyczności. Podstawowym językiem jest niemiecki (DE), 
-                ale struktura projektu umożliwia łatwe dodanie tłumaczeń na angielski, włoski i francuski. System 
-                i18n jest przygotowany do szybkiej ekspansji na nowe rynki.
-              </p>
+              {t.projects.cards.sanabalance.detailPage?.aboutProject?.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
             </div>
           </div>
         </motion.div>
