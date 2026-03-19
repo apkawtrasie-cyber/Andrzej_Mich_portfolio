@@ -55,14 +55,26 @@ export const translations = {
       },
     },
     skills: {
-      label: 'Umiejętności',
-      title: 'Technologie.',
-      description: 'Specjalizuję się w nowoczesnych technologiach webowych i mobilnych.',
-      categories: {
-        frontend: 'Frontend',
-        backend: 'Backend',
-        mobile: 'Mobile',
-        tools: 'Narzędzia',
+      label: 'Co oferuję',
+      title: 'Możliwości.',
+      description: 'Kompleksowe wsparcie od koncepcji po wdrożenie na rynki globalne.',
+      services: {
+        websites: {
+          title: 'Strony Internetowe',
+          description: 'Od landing page po rozbudowane portale korporacyjne. Optymalizacja SEO i szybkość ładowania to mój priorytet.',
+        },
+        pwa: {
+          title: 'Progressive Web Apps',
+          description: 'Rozwiązania Progressive Web Apps, które działają offline i dają uczucie natywnej aplikacji w przeglądarce.',
+        },
+        hybrid: {
+          title: 'Aplikacje Hybrydowe',
+          description: 'Jeden kod dla iOS i Android przy użyciu Flutter lub React Native. Oszczędność czasu i budżetu.',
+        },
+        native: {
+          title: 'Aplikacje Natywne',
+          description: 'Najwyższa wydajność i pełne wykorzystanie możliwości sprzętowych urządzenia. Android (Kotlin) & iOS (Swift).',
+        },
       },
     },
     projects: {
@@ -77,8 +89,8 @@ export const translations = {
       aboutProject: 'O Projekcie',
     },
     testimonials: {
-      label: 'Opinie',
-      title: 'Co mówią klienci.',
+      label: 'Referencje',
+      title: 'Głosy zaufania.',
       description: 'Opinie zadowolonych klientów, z którymi miałem przyjemność współpracować.',
     },
     contact: {
@@ -155,14 +167,26 @@ export const translations = {
       },
     },
     skills: {
-      label: 'Fähigkeiten',
-      title: 'Technologien.',
-      description: 'Ich spezialisiere mich auf moderne Web- und Mobile-Technologien.',
-      categories: {
-        frontend: 'Frontend',
-        backend: 'Backend',
-        mobile: 'Mobile',
-        tools: 'Werkzeuge',
+      label: 'Was ich anbiete',
+      title: 'Möglichkeiten.',
+      description: 'Umfassende Unterstützung von der Konzeption bis zur Einführung auf globalen Märkten.',
+      services: {
+        websites: {
+          title: 'Webseiten',
+          description: 'Von Landing Pages bis zu umfangreichen Unternehmensportalen. SEO-Optimierung und Ladegeschwindigkeit sind meine Priorität.',
+        },
+        pwa: {
+          title: 'Progressive Web Apps',
+          description: 'Progressive Web Apps-Lösungen, die offline funktionieren und das Gefühl einer nativen App im Browser vermitteln.',
+        },
+        hybrid: {
+          title: 'Hybride Apps',
+          description: 'Ein Code für iOS und Android mit Flutter oder React Native. Zeit- und Budgetersparnis.',
+        },
+        native: {
+          title: 'Native Apps',
+          description: 'Höchste Leistung und volle Nutzung der Hardware-Möglichkeiten des Geräts. Android (Kotlin) & iOS (Swift).',
+        },
       },
     },
     projects: {
@@ -178,7 +202,7 @@ export const translations = {
     },
     testimonials: {
       label: 'Referenzen',
-      title: 'Was Kunden sagen.',
+      title: 'Stimmen des Vertrauens.',
       description: 'Meinungen zufriedener Kunden, mit denen ich zusammenarbeiten durfte.',
     },
     contact: {
@@ -233,32 +257,48 @@ export const translations = {
     },
     about: {
       label: 'About me',
-      title: 'Who I am.',
-      description: 'I am a technology enthusiast with over 5 years of experience in developing web and mobile applications. I specialize in React, Next.js, and Node.js, creating solutions that not only look great but also work perfectly.',
+      title: 'Experience built over a decade.',
+      description: 'I specialize in creating advanced digital ecosystems. My approach combines engineering rigor with the flexibility of modern frameworks. I treat each project as a unique architecture that must be scalable, fast, and above all useful.',
       features: {
-        passion: {
-          title: 'Passion for code',
-          description: 'I love creating elegant solutions for complex problems.',
+        timeliness: {
+          title: 'Timeliness',
+          description: 'I work based on clear milestones, guaranteeing on-time product delivery.',
         },
-        innovation: {
-          title: 'Innovation',
-          description: 'Always up to date with the latest technologies and industry trends.',
+        professionalism: {
+          title: 'Professionalism',
+          description: 'Clean code and documentation are standard, not optional. Your application will be easy to maintain.',
         },
-        quality: {
-          title: 'Quality',
-          description: 'I pay attention to every detail to deliver the highest quality product.',
+        communication: {
+          title: 'Communication',
+          description: 'Regular reports and quick contact throughout the entire project duration.',
+        },
+        scalability: {
+          title: 'Scalability',
+          description: 'Architectures ready for growth. Your product will work at any scale.',
         },
       },
     },
     skills: {
-      label: 'Skills',
-      title: 'Technologies.',
-      description: 'I specialize in modern web and mobile technologies.',
-      categories: {
-        frontend: 'Frontend',
-        backend: 'Backend',
-        mobile: 'Mobile',
-        tools: 'Tools',
+      label: 'What I offer',
+      title: 'Capabilities.',
+      description: 'Comprehensive support from concept to deployment in global markets.',
+      services: {
+        websites: {
+          title: 'Websites',
+          description: 'From landing pages to extensive corporate portals. SEO optimization and loading speed are my priority.',
+        },
+        pwa: {
+          title: 'Progressive Web Apps',
+          description: 'Progressive Web Apps solutions that work offline and provide the feel of a native app in the browser.',
+        },
+        hybrid: {
+          title: 'Hybrid Apps',
+          description: 'One code for iOS and Android using Flutter or React Native. Time and budget savings.',
+        },
+        native: {
+          title: 'Native Apps',
+          description: 'Highest performance and full utilization of device hardware capabilities. Android (Kotlin) & iOS (Swift).',
+        },
       },
     },
     projects: {
@@ -273,8 +313,8 @@ export const translations = {
       aboutProject: 'About the Project',
     },
     testimonials: {
-      label: 'Testimonials',
-      title: 'What clients say.',
+      label: 'References',
+      title: 'Voices of trust.',
       description: 'Opinions of satisfied clients I had the pleasure to work with.',
     },
     contact: {
@@ -329,32 +369,48 @@ export const translations = {
     },
     about: {
       label: 'Chi sono',
-      title: 'Chi sono.',
-      description: 'Sono un appassionato di tecnologia con oltre 5 anni di esperienza nello sviluppo di applicazioni web e mobile. Mi specializzo in React, Next.js e Node.js, creando soluzioni che non solo hanno un aspetto fantastico, ma funzionano anche perfettamente.',
+      title: 'Esperienza costruita in un decennio.',
+      description: 'Mi specializzo nella creazione di ecosistemi digitali avanzati. Il mio approccio combina rigore ingegneristico con la flessibilità dei framework moderni. Tratto ogni progetto come un\'architettura unica che deve essere scalabile, veloce e soprattutto utile.',
       features: {
-        passion: {
-          title: 'Passione per il codice',
-          description: 'Amo creare soluzioni eleganti per problemi complessi.',
+        timeliness: {
+          title: 'Puntualità',
+          description: 'Lavoro basandomi su traguardi chiari, garantendo la consegna del prodotto in tempo.',
         },
-        innovation: {
-          title: 'Innovazione',
-          description: 'Sempre aggiornato con le ultime tecnologie e tendenze del settore.',
+        professionalism: {
+          title: 'Professionalità',
+          description: 'Codice pulito e documentazione sono standard, non opzionali. La tua applicazione sarà facile da mantenere.',
         },
-        quality: {
-          title: 'Qualità',
-          description: 'Presto attenzione ad ogni dettaglio per fornire un prodotto di altissima qualità.',
+        communication: {
+          title: 'Comunicazione',
+          description: 'Report regolari e contatto rapido durante tutta la durata del progetto.',
+        },
+        scalability: {
+          title: 'Scalabilità',
+          description: 'Architetture pronte per la crescita. Il tuo prodotto funzionerà a qualsiasi scala.',
         },
       },
     },
     skills: {
-      label: 'Competenze',
-      title: 'Tecnologie.',
-      description: 'Mi specializzo in moderne tecnologie web e mobile.',
-      categories: {
-        frontend: 'Frontend',
-        backend: 'Backend',
-        mobile: 'Mobile',
-        tools: 'Strumenti',
+      label: 'Cosa offro',
+      title: 'Possibilità.',
+      description: 'Supporto completo dal concetto all\'implementazione nei mercati globali.',
+      services: {
+        websites: {
+          title: 'Siti Web',
+          description: 'Dalle landing page ai portali aziendali estesi. L\'ottimizzazione SEO e la velocità di caricamento sono la mia priorità.',
+        },
+        pwa: {
+          title: 'Progressive Web Apps',
+          description: 'Soluzioni Progressive Web Apps che funzionano offline e offrono la sensazione di un\'app nativa nel browser.',
+        },
+        hybrid: {
+          title: 'App Ibride',
+          description: 'Un codice per iOS e Android usando Flutter o React Native. Risparmio di tempo e budget.',
+        },
+        native: {
+          title: 'App Native',
+          description: 'Massime prestazioni e pieno utilizzo delle capacità hardware del dispositivo. Android (Kotlin) & iOS (Swift).',
+        },
       },
     },
     projects: {
@@ -369,8 +425,8 @@ export const translations = {
       aboutProject: 'Sul Progetto',
     },
     testimonials: {
-      label: 'Testimonianze',
-      title: 'Cosa dicono i clienti.',
+      label: 'Referenze',
+      title: 'Voci di fiducia.',
       description: 'Opinioni di clienti soddisfatti con cui ho avuto il piacere di lavorare.',
     },
     contact: {
@@ -425,32 +481,48 @@ export const translations = {
     },
     about: {
       label: 'À propos',
-      title: 'Qui je suis.',
-      description: 'Je suis un passionné de technologie avec plus de 5 ans d\'expérience dans le développement d\'applications web et mobiles. Je me spécialise dans React, Next.js et Node.js, créant des solutions qui non seulement ont fière allure, mais fonctionnent également parfaitement.',
+      title: 'Expérience construite sur une décennie.',
+      description: 'Je me spécialise dans la création d\'\u00e9cosystèmes numériques avancés. Mon approche combine rigueur d\'ingénierie avec la flexibilité des frameworks modernes. Je traite chaque projet comme une architecture unique qui doit être évolutive, rapide et surtout utile.',
       features: {
-        passion: {
-          title: 'Passion pour le code',
-          description: 'J\'adore créer des solutions élégantes pour des problèmes complexes.',
+        timeliness: {
+          title: 'Ponctualité',
+          description: 'Je travaille sur la base de jalons clairs, garantissant la livraison du produit à temps.',
         },
-        innovation: {
-          title: 'Innovation',
-          description: 'Toujours à jour avec les dernières technologies et tendances de l\'industrie.',
+        professionalism: {
+          title: 'Professionnalisme',
+          description: 'Code propre et documentation sont standard, pas optionnels. Votre application sera facile à maintenir.',
         },
-        quality: {
-          title: 'Qualité',
-          description: 'Je fais attention à chaque détail pour livrer un produit de la plus haute qualité.',
+        communication: {
+          title: 'Communication',
+          description: 'Rapports réguliers et contact rapide pendant toute la durée du projet.',
+        },
+        scalability: {
+          title: 'Évolutivité',
+          description: 'Architectures prêtes pour la croissance. Votre produit fonctionnera à n\'importe quelle échelle.',
         },
       },
     },
     skills: {
-      label: 'Compétences',
-      title: 'Technologies.',
-      description: 'Je me spécialise dans les technologies web et mobiles modernes.',
-      categories: {
-        frontend: 'Frontend',
-        backend: 'Backend',
-        mobile: 'Mobile',
-        tools: 'Outils',
+      label: 'Ce que j\'offre',
+      title: 'Possibilités.',
+      description: 'Support complet du concept au déploiement sur les marchés mondiaux.',
+      services: {
+        websites: {
+          title: 'Sites Web',
+          description: 'Des pages de destination aux portails d\'entreprise étendus. L\'optimisation SEO et la vitesse de chargement sont ma priorité.',
+        },
+        pwa: {
+          title: 'Progressive Web Apps',
+          description: 'Solutions Progressive Web Apps qui fonctionnent hors ligne et offrent la sensation d\'une application native dans le navigateur.',
+        },
+        hybrid: {
+          title: 'Applications Hybrides',
+          description: 'Un code pour iOS et Android en utilisant Flutter ou React Native. Économie de temps et de budget.',
+        },
+        native: {
+          title: 'Applications Natives',
+          description: 'Performances maximales et utilisation complète des capacités matérielles de l\'appareil. Android (Kotlin) & iOS (Swift).',
+        },
       },
     },
     projects: {
@@ -465,8 +537,8 @@ export const translations = {
       aboutProject: 'À Propos du Projet',
     },
     testimonials: {
-      label: 'Témoignages',
-      title: 'Ce que disent les clients.',
+      label: 'Références',
+      title: 'Voix de confiance.',
       description: 'Avis de clients satisfaits avec qui j\'ai eu le plaisir de travailler.',
     },
     contact: {
