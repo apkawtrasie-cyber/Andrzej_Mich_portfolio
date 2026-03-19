@@ -5,13 +5,8 @@ import { Button } from "@/components/ui/button";
 import { Progress } from "@/components/ui/progress";
 import { ArrowRight, ChevronDown } from "lucide-react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useLanguage } from "@/contexts/LanguageContext";
 
-const techBars = [
-  { label: "Web Apps", value: 92 },
-  { label: "Mobile Native", value: 85 },
-  { label: "UI/UX Design", value: 78 },
-  { label: "Backend API", value: 70 },
-];
 
 const fadeUp = {
   hidden: { opacity: 0, y: 32 },
@@ -23,7 +18,15 @@ const fadeUp = {
 };
 
 export function Hero() {
+  const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation(0.05);
+
+  const techBars = [
+    { label: t.hero.techBars.webApps, value: 92 },
+    { label: t.hero.techBars.mobileNative, value: 85 },
+    { label: t.hero.techBars.uiuxDesign, value: 78 },
+    { label: t.hero.techBars.backendApi, value: 70 },
+  ];
 
   const handleScrollDown = () => {
     const el = document.querySelector("#o-mnie");
@@ -58,7 +61,7 @@ export function Hero() {
               animate={isInView ? "visible" : "hidden"}
               className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-4"
             >
-              Full-Stack &amp; Mobile Developer
+              {t.hero.badge}
             </motion.p>
 
             <motion.h1
@@ -68,12 +71,12 @@ export function Hero() {
               animate={isInView ? "visible" : "hidden"}
               className="font-heading font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] mb-6"
             >
-              Nowoczesne
+              {t.hero.heading1}
               <br />
-              rozwiązania{" "}
-              <span className="text-mint">dla Twojego</span>
+              {t.hero.heading2}{" "}
+              <span className="text-mint">{t.hero.heading3}</span>
               <br />
-              biznesu.
+              {t.hero.heading4}
             </motion.h1>
 
             <motion.p
@@ -83,9 +86,7 @@ export function Hero() {
               animate={isInView ? "visible" : "hidden"}
               className="text-muted text-lg leading-relaxed max-w-lg mb-10"
             >
-              Projektuję i wdrażam aplikacje webowe oraz mobilne, które
-              realnie napędzają Twój biznes. Od startupu po enterprise –
-              zawsze na czas i zgodnie z budżetem.
+              {t.hero.description}
             </motion.p>
 
             <motion.div
@@ -104,7 +105,7 @@ export function Hero() {
                 }}
                 className="font-heading font-semibold group"
               >
-                Sprawdź moje projekty
+                {t.hero.cta}
                 <ArrowRight
                   size={18}
                   className="group-hover:translate-x-1 transition-transform"
@@ -120,7 +121,7 @@ export function Hero() {
                 }}
                 className="font-heading font-semibold"
               >
-                Więcej o mnie
+                {t.hero.ctaContact}
               </Button>
             </motion.div>
           </div>
@@ -136,17 +137,13 @@ export function Hero() {
               <div className="flex items-start justify-between mb-8">
                 <div>
                   <p className="text-muted text-xs uppercase tracking-widest font-heading mb-1">
-                    Doświadczenie
+                    {t.hero.stats.experience}
                   </p>
                   <div className="flex items-baseline gap-1">
                     <span className="text-mint font-heading font-bold text-5xl">
                       10
                     </span>
-                    <span className="text-muted text-sm">Lat</span>
                   </div>
-                  <p className="text-foreground font-heading font-semibold text-sm mt-1">
-                    na rynku
-                  </p>
                 </div>
                 <div className="w-12 h-12 rounded-xl bg-mint/10 flex items-center justify-center">
                   <svg
