@@ -88,7 +88,7 @@ export default function RoomstiPage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=1200&h=800&fit=crop&auto=format"
+                src="/roomsti.png"
                 alt="Roomsti Platform"
                 fill
                 className="object-cover"
@@ -117,7 +117,7 @@ export default function RoomstiPage() {
               webowe z intuicyjnym interfejsem użytkownika.
             </p>
             <a
-              href="https://andrzejmich-bcbee.web.app/"
+              href="https://roomsti.web.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"

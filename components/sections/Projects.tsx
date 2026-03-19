@@ -11,8 +11,7 @@ const projects = [
   {
     title: "Portfolio PWA",
     desc: "Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.",
-    image:
-      "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&h=500&fit=crop&auto=format",
+    image: "/andrzej_mich_v1.png",
     tags: ["Next.js", "TypeScript", "PWA", "Tailwind CSS"],
     color: "from-blue-900/40",
     link: "/projekty/portfolio-pwa",
@@ -20,8 +19,7 @@ const projects = [
   {
     title: "Roomsti – Platforma Edukacyjna",
     desc: "Kompleksowa platforma do nauki języków obcych z interaktywnym systemem quizów, zarządzaniem postępami i zaawansowaną gamifikacją.",
-    image:
-      "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=800&h=500&fit=crop&auto=format",
+    image: "/roomsti.png",
     tags: ["React", "Firebase", "Material-UI", "PWA"],
     color: "from-teal-900/40",
     link: "/projekty/roomsti",

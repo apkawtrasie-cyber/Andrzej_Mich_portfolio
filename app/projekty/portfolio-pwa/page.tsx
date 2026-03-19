@@ -77,7 +77,7 @@ export default function PortfolioPWAPage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=1200&h=800&fit=crop&auto=format"
+                src="/andrzej_mich_v1.png"
                 alt="Portfolio PWA"
                 fill
                 className="object-cover"
@@ -106,7 +106,7 @@ export default function PortfolioPWAPage() {
               urządzeń oraz zaawansowanymi animacjami zapewniającymi płynne doświadczenie użytkownika.
             </p>
             <a
-              href="https://andrzejmich.ch"
+              href="https://andrzejmich-bcbee.web.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
