@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = "https://twojadomena.pl"; // Zmień na swoją rzeczywistą domenę
+  const baseUrl = "https://andrzejmich.ch";
 
   return [
     {

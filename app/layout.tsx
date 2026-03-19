@@ -16,7 +16,7 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://twojadomena.pl"), // Zmień na swoją rzeczywistą domenę
+  metadataBase: new URL("https://andrzejmich.ch"),
   title: {
     default: "Andrzej Mich – Full-Stack & Mobile Developer",
     template: "%s | Andrzej Mich",
@@ -36,12 +36,12 @@ export const metadata: Metadata = {
     "PWA",
     "Polska",
   ],
-  authors: [{ name: "Andrzej Mich", url: "https://twojadomena.pl" }],
+  authors: [{ name: "Andrzej Mich", url: "https://andrzejmich.ch" }],
   creator: "Andrzej Mich",
   openGraph: {
     title: "Andrzej Mich – Full-Stack & Mobile Developer",
     description: "Nowoczesne rozwiązania dla Twojego biznesu. Projektuję i wdrażam aplikacje webowe oraz mobilne.",
-    url: "https://twojadomena.pl",
+    url: "https://andrzejmich.ch",
     siteName: "Andrzej Mich Portfolio",
     locale: "pl_PL",
     type: "website",

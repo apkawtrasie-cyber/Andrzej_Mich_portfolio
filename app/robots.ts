@@ -6,6 +6,6 @@ export default function robots(): MetadataRoute.Robots {
       userAgent: "*",
       disallow: "/",
     },
-    sitemap: "https://twojadomena.pl/sitemap.xml",
+    sitemap: "https://andrzejmich.ch/sitemap.xml",
   };
 }
