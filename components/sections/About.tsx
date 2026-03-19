@@ -73,7 +73,7 @@ export function About() {
           >
             {!imgError ? (
               <Image
-                src="/portrait.png"
+                src="/portrait-v2.png"
                 alt="Andrzej Mich – portret"
                 fill
                 className="object-cover object-top"
@@ -87,7 +87,7 @@ export function About() {
                   <User size={32} className="text-muted" />
                 </div>
                 <p className="text-muted text-xs text-center px-6 leading-relaxed">
-                  Wgraj <span className="text-mint font-mono">portrait.png</span> do{" "}
+                  Wgraj <span className="text-mint font-mono">portrait-v2.png</span> do{" "}
                   <span className="text-mint font-mono">/public</span>
                 </p>
               </div>
