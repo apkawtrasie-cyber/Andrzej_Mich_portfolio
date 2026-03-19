@@ -5,42 +5,9 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { useLanguage } from "@/contexts/LanguageContext";
 import { ExternalLink } from "lucide-react";
 
-const projects = [
-  {
-    title: "Portfolio PWA",
-    desc: "Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.",
-    image: "/andrzej_mich_v1.png",
-    tags: ["Next.js", "TypeScript", "PWA", "Tailwind CSS"],
-    color: "from-blue-900/40",
-    link: "/projekty/portfolio-pwa",
-  },
-  {
-    title: "Roomsti – Platforma Edukacyjna",
-    desc: "Kompleksowa platforma do nauki języków obcych z interaktywnym systemem quizów, zarządzaniem postępami i zaawansowaną gamifikacją.",
-    image: "/roomsti.png",
-    tags: ["React", "Firebase", "Material-UI", "PWA"],
-    color: "from-teal-900/40",
-    link: "/projekty/roomsti",
-  },
-  {
-    title: "Coiffeur – Salon Fryzjerski",
-    desc: "Elegancka strona dla salonu fryzjerskiego z zaawansowanym systemem rezerwacji opartym na bazie danych Supabase, stworzonym na specjalne zamówienie.",
-    image: "/coiffeur.png",
-    tags: ["Next.js", "React", "Supabase", "Node.js"],
-    color: "from-purple-900/40",
-    link: "/projekty/coiffeur",
-  },
-  {
-    title: "SanaBalance.ch – Platforma Masażu",
-    desc: "Nowoczesna platforma rezerwacyjna dla praktyki masażu terapeutycznego z architekturą monorepo, panelem administracyjnym i zaawansowanym systemem kalendarza.",
-    image: "/sanbalance.ch.png",
-    tags: ["Next.js", "Turborepo", "Supabase", "TypeScript"],
-    color: "from-amber-900/40",
-    link: "/projekty/sanabalance",
-  },
-];
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -52,7 +19,43 @@ const fadeUp = {
 };
 
 export function Projects() {
+  const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
+
+  const projects = [
+    {
+      title: "Portfolio PWA",
+      desc: "Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.",
+      image: "/andrzej_mich_v1.png",
+      tags: ["Next.js", "TypeScript", "PWA", "Tailwind CSS"],
+      color: "from-blue-900/40",
+      link: "/projekty/portfolio-pwa",
+    },
+    {
+      title: "Roomsti – Platforma Edukacyjna",
+      desc: "Kompleksowa platforma do nauki języków obcych z interaktywnym systemem quizów, zarządzaniem postępami i zaawansowaną gamifikacją.",
+      image: "/roomsti.png",
+      tags: ["React", "Firebase", "Material-UI", "PWA"],
+      color: "from-teal-900/40",
+      link: "/projekty/roomsti",
+    },
+    {
+      title: "Coiffeur – Salon Fryzjerski",
+      desc: "Elegancka strona dla salonu fryzjerskiego z zaawansowanym systemem rezerwacji opartym na bazie danych Supabase, stworzonym na specjalne zamówienie.",
+      image: "/coiffeur.png",
+      tags: ["Next.js", "React", "Supabase", "Node.js"],
+      color: "from-purple-900/40",
+      link: "/projekty/coiffeur",
+    },
+    {
+      title: "SanaBalance.ch – Platforma Masażu",
+      desc: "Nowoczesna platforma rezerwacyjna dla praktyki masażu terapeutycznego z architekturą monorepo, panelem administracyjnym i zaawansowanym systemem kalendarza.",
+      image: "/sanbalance.ch.png",
+      tags: ["Next.js", "Turborepo", "Supabase", "TypeScript"],
+      color: "from-amber-900/40",
+      link: "/projekty/sanabalance",
+    },
+  ];
 
   return (
     <section id="projekty" ref={ref} className="py-24 lg:py-32">
@@ -64,7 +67,7 @@ export function Projects() {
           animate={isInView ? "visible" : "hidden"}
           className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-2"
         >
-          Portfolio
+          {t.projects.label}
         </motion.p>
         <motion.h2
           custom={1}
@@ -73,7 +76,7 @@ export function Projects() {
           animate={isInView ? "visible" : "hidden"}
           className="font-heading font-bold text-4xl sm:text-5xl mb-4"
         >
-          Moje Projekty.
+          {t.projects.title}
         </motion.h2>
         <motion.p
           custom={2}
@@ -82,8 +85,7 @@ export function Projects() {
           animate={isInView ? "visible" : "hidden"}
           className="text-muted text-lg max-w-2xl mb-16"
         >
-          Wybrane realizacje, które przyniosły klientom wymierny wzrost
-          sprzedaży i efektywności operacyjnej.
+          {t.projects.description}
         </motion.p>
 
         <div className="grid md:grid-cols-2 gap-6">
