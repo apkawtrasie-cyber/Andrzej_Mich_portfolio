@@ -48,64 +48,56 @@ export default function PrivacyPolicy() {
               
               <section className="space-y-4">
                 <h2 className="font-heading font-semibold text-2xl text-foreground">
-                  I. Postanowienia ogólne i Administrator Danych
+                  {t.privacyPage.sections.general.title}
                 </h2>
                 <div className="text-muted leading-relaxed space-y-4">
-                  <p>Administratorem Państwa danych osobowych jest Andrzej Mich.</p>
+                  {t.privacyPage.sections.general.content.map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
                   <p className="font-medium text-mint">
-                    andrzejmich2@gmail.com &nbsp;&nbsp; +41 78 206 73 79
-                  </p>
-                  <p>
-                    Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych przekazanych przez użytkowników w związku z korzystaniem ze strony internetowej dostępnej pod adresem https://andrzejmich.ch.
-                  </p>
-                  <p>
-                    Administrator oświadcza, że przetwarza dane osobowe zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych, RODO).
+                    {t.contact.emailValue} &nbsp;&nbsp; {t.contact.phoneValue}
                   </p>
                 </div>
               </section>
 
               <section className="space-y-4">
                 <h2 className="font-heading font-semibold text-2xl text-foreground">
-                  II. Cel i zakres zbierania danych
+                  {t.privacyPage.sections.purpose.title}
                 </h2>
                 <div className="text-muted leading-relaxed space-y-4">
-                  <p>Dane osobowe użytkowników zbierane są wyłącznie w celu:</p>
+                  <p>{t.privacyPage.sections.purpose.intro}</p>
                   <ul className="list-disc pl-5 space-y-2">
-                    <li>odpowiedzi na zapytania przesłane za pośrednictwem formularza kontaktowego,</li>
-                    <li>przedstawienia oferty i ewentualnego zawarcia umowy o świadczenie usług,</li>
-                    <li>zapewnienia prawidłowego działania strony internetowej.</li>
+                    {t.privacyPage.sections.purpose.items.map((item, index) => (
+                      <li key={index}>{item}</li>
+                    ))}
                   </ul>
-                  <p>Zakres zbieranych danych może obejmować: imię i nazwisko, adres e-mail, numer telefonu oraz inne informacje dobrowolnie podane w treści wiadomości.</p>
+                  <p>{t.privacyPage.sections.purpose.outro}</p>
                 </div>
               </section>
 
               <section className="space-y-4">
                 <h2 className="font-heading font-semibold text-2xl text-foreground">
-                  III. Prawa użytkowników
+                  {t.privacyPage.sections.rights.title}
                 </h2>
                 <div className="text-muted leading-relaxed space-y-4">
-                  <p>Każdy użytkownik ma prawo do:</p>
+                  <p>{t.privacyPage.sections.rights.intro}</p>
                   <ul className="list-disc pl-5 space-y-2">
-                    <li>dostępu do treści swoich danych oraz ich sprostowania, usunięcia lub ograniczenia przetwarzania,</li>
-                    <li>wniesienia sprzeciwu wobec przetwarzania,</li>
-                    <li>przenoszenia danych,</li>
-                    <li>cofnięcia zgody na przetwarzanie w dowolnym momencie bez wpływu na zgodność z prawem przetwarzania.</li>
+                    {t.privacyPage.sections.rights.items.map((item, index) => (
+                      <li key={index}>{item}</li>
+                    ))}
                   </ul>
-                  <p>W celu realizacji swoich praw, prosimy o kontakt pod adresem: andrzejmich2@gmail.com.</p>
+                  <p>{t.privacyPage.sections.rights.outro}</p>
                 </div>
               </section>
 
               <section className="space-y-4">
                 <h2 className="font-heading font-semibold text-2xl text-foreground">
-                  IV. Pliki cookies (ciasteczka)
+                  {t.privacyPage.sections.cookies.title}
                 </h2>
                 <div className="text-muted leading-relaxed space-y-4">
-                  <p>
-                    Strona internetowa wykorzystuje pliki cookies do poprawnego działania, a także do celów analitycznych i statystycznych (np. określenie liczby odwiedzin strony).
-                  </p>
-                  <p>
-                    Użytkownik może samodzielnie i w każdym czasie zmienić ustawienia dotyczące plików cookies, określając warunki ich przechowywania i uzyskiwania dostępu przez pliki cookies do Urządzenia Użytkownika. Zmiany ustawień można dokonać za pomocą ustawień przeglądarki internetowej.
-                  </p>
+                  {t.privacyPage.sections.cookies.content.map((paragraph, index) => (
+                    <p key={index}>{paragraph}</p>
+                  ))}
                 </div>
               </section>
 

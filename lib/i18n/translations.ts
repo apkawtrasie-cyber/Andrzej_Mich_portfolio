@@ -138,11 +138,70 @@ export const translations = {
       backToHome: 'Wróć na stronę główną',
       title: 'Polityka Prywatności',
       lastUpdated: 'Ostatnia aktualizacja',
+      sections: {
+        general: {
+          title: 'I. Postanowienia ogólne i Administrator Danych',
+          content: [
+            'Administratorem Państwa danych osobowych jest Andrzej Mich.',
+            'Niniejsza Polityka Prywatności określa zasady przetwarzania i ochrony danych osobowych przekazanych przez użytkowników w związku z korzystaniem ze strony internetowej dostępnej pod adresem https://andrzejmich.ch.',
+            'Administrator oświadcza, że przetwarza dane osobowe zgodnie z Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. w sprawie ochrony osób fizycznych w związku z przetwarzaniem danych osobowych i w sprawie swobodnego przepływu takich danych oraz uchylenia dyrektywy 95/46/WE (ogólne rozporządzenie o ochronie danych, RODO).'
+          ]
+        },
+        purpose: {
+          title: 'II. Cel i zakres zbierania danych',
+          intro: 'Dane osobowe użytkowników zbierane są wyłącznie w celu:',
+          items: [
+            'odpowiedzi na zapytania przesłane za pośrednictwem formularza kontaktowego,',
+            'przedstawienia oferty i ewentualnego zawarcia umowy o świadczenie usług,',
+            'zapewnienia prawidłowego działania strony internetowej.'
+          ],
+          outro: 'Zakres zbieranych danych może obejmować: imię i nazwisko, adres e-mail, numer telefonu oraz inne informacje dobrowolnie podane w treści wiadomości.'
+        },
+        rights: {
+          title: 'III. Prawa użytkowników',
+          intro: 'Każdy użytkownik ma prawo do:',
+          items: [
+            'dostępu do treści swoich danych oraz ich sprostowania, usunięcia lub ograniczenia przetwarzania,',
+            'wniesienia sprzeciwu wobec przetwarzania,',
+            'przenoszenia danych,',
+            'cofnięcia zgody na przetwarzanie w dowolnym momencie bez wpływu na zgodność z prawem przetwarzania.'
+          ],
+          outro: 'W celu realizacji swoich praw, prosimy o kontakt pod adresem: andrzejmich2@gmail.com.'
+        },
+        cookies: {
+          title: 'IV. Pliki cookies (ciasteczka)',
+          content: [
+            'Strona internetowa wykorzystuje pliki cookies do poprawnego działania, a także do celów analitycznych i statystycznych (np. określenie liczby odwiedzin strony).',
+            'Użytkownik może samodzielnie i w każdym czasie zmienić ustawienia dotyczące plików cookies, określając warunki ich przechowywania i uzyskiwania dostępu przez pliki cookies do Urządzenia Użytkownika. Zmiany ustawień można dokonać za pomocą ustawień przeglądarki internetowej.'
+          ]
+        }
+      }
     },
     termsPage: {
       backToHome: 'Wróć na stronę główną',
       title: 'Regulamin',
       lastUpdated: 'Ostatnia aktualizacja',
+      sections: {
+        general: {
+          title: '1. Postanowienia ogólne',
+          content: 'Niniejszy regulamin określa zasady korzystania ze strony internetowej portfolio Andrzeja Micha. Korzystając z serwisu, akceptujesz wszystkie postanowienia regulaminu.'
+        },
+        definitions: {
+          title: '2. Definicje',
+          content: 'Serwis - strona internetowa portfolio dostępna pod adresem andrzejmich.ch.\nUżytkownik - osoba fizyczna korzystająca z serwisu.\nAdministrator - Andrzej Mich, właściciel serwisu.'
+        },
+        usage: {
+          title: '3. Zasady korzystania',
+          content: [
+            'Użytkownik zobowiązany jest do korzystania z Serwisu w sposób zgodny z obowiązującym prawem, zasadami wspóżycia społecznego oraz dobrymi obyczajami.',
+            'Zakazane jest dostarczanie przez Użytkownika treści o charakterze bezprawnym, w tym rozsylanie spamu przez formularz kontaktowy.'
+          ]
+        },
+        ip: {
+          title: '4. Własność intelektualna',
+          content: 'Wszystkie materiały udostępniane w Serwisie, w tym tekst, grafiki, logo i kod źródłowy, stanowią własność Administratora lub zostały użyte na podstawie odpowiednich licencji i podlegają ochronie prawnej.'
+        }
+      }
     },
   },
   de: {
@@ -282,11 +341,70 @@ export const translations = {
       backToHome: 'Zurück zur Startseite',
       title: 'Datenschutzerklärung',
       lastUpdated: 'Letzte Aktualisierung',
+      sections: {
+        general: {
+          title: 'I. Allgemeine Bestimmungen und Datenverantwortlicher',
+          content: [
+            'Der Verantwortliche für Ihre personenbezogenen Daten ist Andrzej Mich.',
+            'Diese Datenschutzerklärung legt die Grundlagen für die Verarbeitung und den Schutz personenbezogener Daten fest, die von Nutzern im Zusammenhang mit der Nutzung der unter https://andrzejmich.ch verfügbaren Website übermittelt werden.',
+            'Der Verantwortliche erklärt, dass er personenbezogene Daten gemäß der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 zum Schutz natürlicher Personen bei der Verarbeitung personenbezogener Daten und zum freien Datenverkehr (Datenschutz-Grundverordnung, DSGVO) verarbeitet.'
+          ]
+        },
+        purpose: {
+          title: 'II. Zweck und Umfang der Datenerhebung',
+          intro: 'Personenbezogene Daten der Nutzer werden ausschließlich zu folgenden Zwecken erhoben:',
+          items: [
+            'Beantwortung von über das Kontaktformular gesendeten Anfragen,',
+            'Unterbreitung von Angeboten und eventuellem Abschluss eines Dienstleistungsvertrags,',
+            'Gewährleistung des ordnungsgemäßen Betriebs der Website.'
+          ],
+          outro: 'Der Umfang der erhobenen Daten kann umfassen: Name, E-Mail-Adresse, Telefonnummer sowie weitere freiwillig im Nachrichtentext angegebene Informationen.'
+        },
+        rights: {
+          title: 'III. Nutzerrechte',
+          intro: 'Jeder Nutzer hat das Recht auf:',
+          items: [
+            'Zugang zu seinen Daten sowie deren Berichtigung, Löschung oder Einschränkung der Verarbeitung,',
+            'Widerspruch gegen die Verarbeitung,',
+            'Datenübertragbarkeit,',
+            'Widerruf der Einwilligung zur Verarbeitung jederzeit ohne Auswirkung auf die Rechtmäßigkeit der Verarbeitung.'
+          ],
+          outro: 'Zur Ausübung Ihrer Rechte kontaktieren Sie uns bitte unter: andrzejmich2@gmail.com.'
+        },
+        cookies: {
+          title: 'IV. Cookies',
+          content: [
+            'Die Website verwendet Cookies für den ordnungsgemäßen Betrieb sowie für analytische und statistische Zwecke (z.B. Ermittlung der Anzahl der Seitenbesuche).',
+            'Der Nutzer kann die Cookie-Einstellungen jederzeit selbstständig ändern und die Bedingungen für deren Speicherung und Zugriff auf das Gerät des Nutzers festlegen. Änderungen der Einstellungen können über die Browsereinstellungen vorgenommen werden.'
+          ]
+        }
+      }
     },
     termsPage: {
       backToHome: 'Zurück zur Startseite',
       title: 'Allgemeine Geschäftsbedingungen',
       lastUpdated: 'Letzte Aktualisierung',
+      sections: {
+        general: {
+          title: '1. Allgemeine Bestimmungen',
+          content: 'Diese Geschäftsbedingungen regeln die Nutzung der Portfolio-Website von Andrzej Mich. Durch die Nutzung der Website akzeptieren Sie alle Bestimmungen dieser Geschäftsbedingungen.'
+        },
+        definitions: {
+          title: '2. Definitionen',
+          content: 'Website - Portfolio-Website verfügbar unter andrzejmich.ch.\nNutzer - natürliche Person, die die Website nutzt.\nAdministrator - Andrzej Mich, Eigentümer der Website.'
+        },
+        usage: {
+          title: '3. Nutzungsbedingungen',
+          content: [
+            'Der Nutzer ist verpflichtet, die Website in Übereinstimmung mit geltendem Recht, gesellschaftlichen Normen und guten Sitten zu nutzen.',
+            'Es ist verboten, dass der Nutzer rechtswidrige Inhalte bereitstellt, einschließlich des Versendens von Spam über das Kontaktformular.'
+          ]
+        },
+        ip: {
+          title: '4. Geistiges Eigentum',
+          content: 'Alle auf der Website bereitgestellten Materialien, einschließlich Text, Grafiken, Logos und Quellcode, sind Eigentum des Administrators oder werden auf Grundlage entsprechender Lizenzen verwendet und unterliegen dem rechtlichen Schutz.'
+        }
+      }
     },
   },
   en: {
@@ -426,11 +544,70 @@ export const translations = {
       backToHome: 'Back to home',
       title: 'Privacy Policy',
       lastUpdated: 'Last updated',
+      sections: {
+        general: {
+          title: 'I. General Provisions and Data Controller',
+          content: [
+            'The controller of your personal data is Andrzej Mich.',
+            'This Privacy Policy sets out the principles for processing and protecting personal data provided by users in connection with the use of the website available at https://andrzejmich.ch.',
+            'The Controller declares that it processes personal data in accordance with Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 on the protection of natural persons with regard to the processing of personal data and on the free movement of such data (General Data Protection Regulation, GDPR).'
+          ]
+        },
+        purpose: {
+          title: 'II. Purpose and Scope of Data Collection',
+          intro: 'Users\' personal data is collected exclusively for the purpose of:',
+          items: [
+            'responding to inquiries sent via the contact form,',
+            'presenting an offer and possible conclusion of a service agreement,',
+            'ensuring the proper functioning of the website.'
+          ],
+          outro: 'The scope of collected data may include: name and surname, email address, phone number, and other information voluntarily provided in the message content.'
+        },
+        rights: {
+          title: 'III. User Rights',
+          intro: 'Each user has the right to:',
+          items: [
+            'access to the content of their data and their rectification, deletion or restriction of processing,',
+            'object to processing,',
+            'data portability,',
+            'withdraw consent to processing at any time without affecting the lawfulness of processing.'
+          ],
+          outro: 'To exercise your rights, please contact us at: andrzejmich2@gmail.com.'
+        },
+        cookies: {
+          title: 'IV. Cookies',
+          content: [
+            'The website uses cookies for proper operation, as well as for analytical and statistical purposes (e.g., determining the number of page visits).',
+            'The user can independently change cookie settings at any time, specifying the conditions for their storage and access to the User\'s Device. Settings can be changed through web browser settings.'
+          ]
+        }
+      }
     },
     termsPage: {
       backToHome: 'Back to home',
       title: 'Terms of Service',
       lastUpdated: 'Last updated',
+      sections: {
+        general: {
+          title: '1. General Provisions',
+          content: 'These terms and conditions govern the use of Andrzej Mich\'s portfolio website. By using the website, you accept all provisions of these terms and conditions.'
+        },
+        definitions: {
+          title: '2. Definitions',
+          content: 'Website - portfolio website available at andrzejmich.ch.\nUser - natural person using the website.\nAdministrator - Andrzej Mich, owner of the website.'
+        },
+        usage: {
+          title: '3. Terms of Use',
+          content: [
+            'The User is obliged to use the Website in accordance with applicable law, social norms and good practices.',
+            'It is forbidden for the User to provide unlawful content, including sending spam through the contact form.'
+          ]
+        },
+        ip: {
+          title: '4. Intellectual Property',
+          content: 'All materials provided on the Website, including text, graphics, logos and source code, are the property of the Administrator or are used under appropriate licenses and are subject to legal protection.'
+        }
+      }
     },
   },
   it: {
@@ -570,11 +747,70 @@ export const translations = {
       backToHome: 'Torna alla home',
       title: 'Informativa sulla Privacy',
       lastUpdated: 'Ultimo aggiornamento',
+      sections: {
+        general: {
+          title: 'I. Disposizioni Generali e Titolare del Trattamento',
+          content: [
+            'Il titolare del trattamento dei vostri dati personali è Andrzej Mich.',
+            'La presente Informativa sulla Privacy stabilisce i principi per il trattamento e la protezione dei dati personali forniti dagli utenti in relazione all\'utilizzo del sito web disponibile all\'indirizzo https://andrzejmich.ch.',
+            'Il Titolare dichiara di trattare i dati personali in conformità al Regolamento (UE) 2016/679 del Parlamento Europeo e del Consiglio del 27 aprile 2016 relativo alla protezione delle persone fisiche con riguardo al trattamento dei dati personali (Regolamento Generale sulla Protezione dei Dati, GDPR).'
+          ]
+        },
+        purpose: {
+          title: 'II. Finalità e Ambito della Raccolta Dati',
+          intro: 'I dati personali degli utenti vengono raccolti esclusivamente per:',
+          items: [
+            'rispondere alle richieste inviate tramite il modulo di contatto,',
+            'presentare un\'offerta ed eventuale conclusione di un contratto di servizio,',
+            'garantire il corretto funzionamento del sito web.'
+          ],
+          outro: 'L\'ambito dei dati raccolti può includere: nome e cognome, indirizzo email, numero di telefono e altre informazioni fornite volontariamente nel contenuto del messaggio.'
+        },
+        rights: {
+          title: 'III. Diritti degli Utenti',
+          intro: 'Ogni utente ha il diritto di:',
+          items: [
+            'accedere ai propri dati e alla loro rettifica, cancellazione o limitazione del trattamento,',
+            'opporsi al trattamento,',
+            'portabilità dei dati,',
+            'revocare il consenso al trattamento in qualsiasi momento senza pregiudicare la liceità del trattamento.'
+          ],
+          outro: 'Per esercitare i vostri diritti, contattateci all\'indirizzo: andrzejmich2@gmail.com.'
+        },
+        cookies: {
+          title: 'IV. Cookie',
+          content: [
+            'Il sito web utilizza cookie per il corretto funzionamento, nonché per scopi analitici e statistici (ad es. determinazione del numero di visite alla pagina).',
+            'L\'utente può modificare autonomamente le impostazioni dei cookie in qualsiasi momento, specificando le condizioni per la loro memorizzazione e accesso al dispositivo dell\'utente. Le impostazioni possono essere modificate tramite le impostazioni del browser web.'
+          ]
+        }
+      }
     },
     termsPage: {
       backToHome: 'Torna alla home',
       title: 'Termini e Condizioni',
       lastUpdated: 'Ultimo aggiornamento',
+      sections: {
+        general: {
+          title: '1. Disposizioni Generali',
+          content: 'Questi termini e condizioni regolano l\'uso del sito web portfolio di Andrzej Mich. Utilizzando il sito web, accetti tutte le disposizioni di questi termini e condizioni.'
+        },
+        definitions: {
+          title: '2. Definizioni',
+          content: 'Sito web - sito web portfolio disponibile su andrzejmich.ch.\nUtente - persona fisica che utilizza il sito web.\nAmministratore - Andrzej Mich, proprietario del sito web.'
+        },
+        usage: {
+          title: '3. Condizioni d\'Uso',
+          content: [
+            'L\'Utente è tenuto a utilizzare il Sito web in conformità con la legge applicabile, le norme sociali e le buone pratiche.',
+            'È vietato all\'Utente fornire contenuti illeciti, incluso l\'invio di spam tramite il modulo di contatto.'
+          ]
+        },
+        ip: {
+          title: '4. Proprietà Intellettuale',
+          content: 'Tutti i materiali forniti sul Sito web, inclusi testo, grafica, loghi e codice sorgente, sono di proprietà dell\'Amministratore o sono utilizzati in base a licenze appropriate e sono soggetti a protezione legale.'
+        }
+      }
     },
   },
   fr: {
@@ -714,11 +950,70 @@ export const translations = {
       backToHome: 'Retour à l\'accueil',
       title: 'Politique de Confidentialité',
       lastUpdated: 'Dernière mise à jour',
+      sections: {
+        general: {
+          title: 'I. Dispositions Générales et Responsable du Traitement',
+          content: [
+            'Le responsable du traitement de vos données personnelles est Andrzej Mich.',
+            'La présente Politique de Confidentialité établit les principes de traitement et de protection des données personnelles fournies par les utilisateurs dans le cadre de l\'utilisation du site web disponible à l\'adresse https://andrzejmich.ch.',
+            'Le Responsable déclare qu\'il traite les données personnelles conformément au Règlement (UE) 2016/679 du Parlement européen et du Conseil du 27 avril 2016 relatif à la protection des personnes physiques à l\'égard du traitement des données à caractère personnel (Règlement Général sur la Protection des Données, RGPD).'
+          ]
+        },
+        purpose: {
+          title: 'II. Finalité et Portée de la Collecte de Données',
+          intro: 'Les données personnelles des utilisateurs sont collectées exclusivement pour:',
+          items: [
+            'répondre aux demandes envoyées via le formulaire de contact,',
+            'présenter une offre et éventuelle conclusion d\'un contrat de service,',
+            'assurer le bon fonctionnement du site web.'
+          ],
+          outro: 'La portée des données collectées peut inclure: nom et prénom, adresse e-mail, numéro de téléphone et autres informations fournies volontairement dans le contenu du message.'
+        },
+        rights: {
+          title: 'III. Droits des Utilisateurs',
+          intro: 'Chaque utilisateur a le droit de:',
+          items: [
+            'accéder à ses données et à leur rectification, suppression ou limitation du traitement,',
+            's\'opposer au traitement,',
+            'portabilité des données,',
+            'retirer son consentement au traitement à tout moment sans affecter la légalité du traitement.'
+          ],
+          outro: 'Pour exercer vos droits, veuillez nous contacter à: andrzejmich2@gmail.com.'
+        },
+        cookies: {
+          title: 'IV. Cookies',
+          content: [
+            'Le site web utilise des cookies pour son bon fonctionnement, ainsi qu\'\u00e0 des fins analytiques et statistiques (par exemple, détermination du nombre de visites de la page).',
+            'L\'utilisateur peut modifier indépendamment les paramètres des cookies à tout moment, en spécifiant les conditions de leur stockage et d\'accès à l\'appareil de l\'utilisateur. Les paramètres peuvent être modifiés via les paramètres du navigateur web.'
+          ]
+        }
+      }
     },
     termsPage: {
       backToHome: 'Retour à l\'accueil',
       title: 'Conditions Générales',
       lastUpdated: 'Dernière mise à jour',
+      sections: {
+        general: {
+          title: '1. Dispositions Générales',
+          content: 'Ces conditions générales régissent l\'utilisation du site web portfolio d\'Andrzej Mich. En utilisant le site web, vous acceptez toutes les dispositions de ces conditions générales.'
+        },
+        definitions: {
+          title: '2. Définitions',
+          content: 'Site web - site web portfolio disponible sur andrzejmich.ch.\nUtilisateur - personne physique utilisant le site web.\nAdministrateur - Andrzej Mich, propriétaire du site web.'
+        },
+        usage: {
+          title: '3. Conditions d\'Utilisation',
+          content: [
+            'L\'Utilisateur est tenu d\'utiliser le Site web conformément à la loi applicable, aux normes sociales et aux bonnes pratiques.',
+            'Il est interdit à l\'Utilisateur de fournir du contenu illégal, y compris l\'envoi de spam via le formulaire de contact.'
+          ]
+        },
+        ip: {
+          title: '4. Propriété Intellectuelle',
+          content: 'Tous les matériaux fournis sur le Site web, y compris le texte, les graphiques, les logos et le code source, sont la propriété de l\'Administrateur ou sont utilisés sous des licences appropriées et sont soumis à une protection légale.'
+        }
+      }
     },
   },
 } as const;

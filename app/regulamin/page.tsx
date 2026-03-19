@@ -49,49 +49,46 @@ export default function TermsAndConditions() {
               {/* Sekcja 1 */}
               <div className="bg-surface border border-border rounded-3xl p-8 sm:p-10 shadow-lg">
                 <h2 className="font-heading font-semibold text-2xl text-foreground mb-4">
-                  1. Postanowienia ogólne
+                  {t.termsPage.sections.general.title}
                 </h2>
                 <div className="text-muted leading-relaxed">
-                  <p>
-                    Niniejszy regulamin określa zasady korzystania ze strony internetowej portfolio Andrzeja Micha. Korzystając z serwisu, akceptujesz wszystkie postanowienia regulaminu.
-                  </p>
+                  <p>{t.termsPage.sections.general.content}</p>
                 </div>
               </div>
 
               {/* Sekcja 2 */}
               <div className="bg-surface border border-border rounded-3xl p-8 sm:p-10 shadow-lg">
                 <h2 className="font-heading font-semibold text-2xl text-foreground mb-4">
-                  2. Definicje
+                  {t.termsPage.sections.definitions.title}
                 </h2>
                 <div className="text-muted leading-relaxed">
-                  <p>
-                    <strong>Serwis</strong> - strona internetowa portfolio dostępna pod adresem andrzejmich.ch.<br />
-                    <strong>Użytkownik</strong> - osoba fizyczna korzystająca z serwisu.<br />
-                    <strong>Administrator</strong> - Andrzej Mich, właściciel serwisu.
-                  </p>
+                  <p style={{ whiteSpace: 'pre-line' }}>{t.termsPage.sections.definitions.content}</p>
                 </div>
               </div>
 
               {/* Sekcja 3 */}
               <div className="bg-surface border border-border rounded-3xl p-8 sm:p-10 shadow-lg">
                 <h2 className="font-heading font-semibold text-2xl text-foreground mb-4">
-                  3. Zasady korzystania
+                  {t.termsPage.sections.usage.title}
                 </h2>
                 <div className="text-muted leading-relaxed space-y-4">
-                  <p>Użytkownik zobowiązany jest do korzystania z Serwisu w sposób zgodny z obowiązującym prawem, zasadami współżycia społecznego oraz dobrymi obyczajami.</p>
-                  <p>Zakazane jest dostarczanie przez Użytkownika treści o charakterze bezprawnym, w tym rozsyłanie spamu przez formularz kontaktowy.</p>
+                  {Array.isArray(t.termsPage.sections.usage.content) ? (
+                    t.termsPage.sections.usage.content.map((paragraph, index) => (
+                      <p key={index}>{paragraph}</p>
+                    ))
+                  ) : (
+                    <p>{t.termsPage.sections.usage.content}</p>
+                  )}
                 </div>
               </div>
 
               {/* Sekcja 4 */}
               <div className="bg-surface border border-border rounded-3xl p-8 sm:p-10 shadow-lg">
                 <h2 className="font-heading font-semibold text-2xl text-foreground mb-4">
-                  4. Własność intelektualna
+                  {t.termsPage.sections.ip.title}
                 </h2>
                 <div className="text-muted leading-relaxed">
-                  <p>
-                    Wszystkie materiały udostępniane w Serwisie, w tym tekst, grafiki, logo i kod źródłowy, stanowią własność Administratora lub zostały użyte na podstawie odpowiednich licencji i podlegają ochronie prawnej.
-                  </p>
+                  <p>{t.termsPage.sections.ip.content}</p>
                 </div>
               </div>
 
