@@ -116,6 +116,16 @@ export const translations = {
       privacy: 'Polityka Prywatności',
       terms: 'Regulamin',
     },
+    privacyPage: {
+      backToHome: 'Wróć na stronę główną',
+      title: 'Polityka Prywatności',
+      lastUpdated: 'Ostatnia aktualizacja',
+    },
+    termsPage: {
+      backToHome: 'Wróć na stronę główną',
+      title: 'Regulamin',
+      lastUpdated: 'Ostatnia aktualizacja',
+    },
   },
   de: {
     nav: {
@@ -231,6 +241,16 @@ export const translations = {
       rights: 'Alle Rechte vorbehalten.',
       privacy: 'Datenschutz',
       terms: 'AGB',
+    },
+    privacyPage: {
+      backToHome: 'Zurück zur Startseite',
+      title: 'Datenschutzerklärung',
+      lastUpdated: 'Letzte Aktualisierung',
+    },
+    termsPage: {
+      backToHome: 'Zurück zur Startseite',
+      title: 'Allgemeine Geschäftsbedingungen',
+      lastUpdated: 'Letzte Aktualisierung',
     },
   },
   en: {
@@ -348,6 +368,16 @@ export const translations = {
       privacy: 'Privacy Policy',
       terms: 'Terms of Service',
     },
+    privacyPage: {
+      backToHome: 'Back to home',
+      title: 'Privacy Policy',
+      lastUpdated: 'Last updated',
+    },
+    termsPage: {
+      backToHome: 'Back to home',
+      title: 'Terms of Service',
+      lastUpdated: 'Last updated',
+    },
   },
   it: {
     nav: {
@@ -464,6 +494,16 @@ export const translations = {
       privacy: 'Privacy Policy',
       terms: 'Termini di Servizio',
     },
+    privacyPage: {
+      backToHome: 'Torna alla home',
+      title: 'Informativa sulla Privacy',
+      lastUpdated: 'Ultimo aggiornamento',
+    },
+    termsPage: {
+      backToHome: 'Torna alla home',
+      title: 'Termini e Condizioni',
+      lastUpdated: 'Ultimo aggiornamento',
+    },
   },
   fr: {
     nav: {
@@ -579,6 +619,16 @@ export const translations = {
       rights: 'Tous droits réservés.',
       privacy: 'Politique de Confidentialité',
       terms: 'Conditions d\'Utilisation',
+    },
+    privacyPage: {
+      backToHome: 'Retour à l\'accueil',
+      title: 'Politique de Confidentialité',
+      lastUpdated: 'Dernière mise à jour',
+    },
+    termsPage: {
+      backToHome: 'Retour à l\'accueil',
+      title: 'Conditions Générales',
+      lastUpdated: 'Dernière mise à jour',
     },
   },
 } as const;

@@ -5,6 +5,7 @@ import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/common/Navbar";
 import { Footer } from "@/components/common/Footer";
+import { useLanguage } from "@/contexts/LanguageContext";
 
 const contentVariants = {
   hidden: { opacity: 0, y: 20 },
@@ -16,6 +17,8 @@ const contentVariants = {
 };
 
 export default function PrivacyPolicy() {
+  const { t } = useLanguage();
+  
   return (
     <>
       <Navbar />
@@ -26,7 +29,7 @@ export default function PrivacyPolicy() {
             className="inline-flex items-center gap-2 text-muted hover:text-mint transition-colors mb-12"
           >
             <ArrowLeft size={20} />
-            <span className="font-medium text-sm">Wróć na stronę główną</span>
+            <span className="font-medium text-sm">{t.privacyPage.backToHome}</span>
           </Link>
 
           <motion.div
@@ -35,10 +38,10 @@ export default function PrivacyPolicy() {
             animate="visible"
           >
             <h1 className="font-heading font-bold text-4xl sm:text-5xl text-center text-[#5E6AD2] mb-4">
-              Polityka Prywatności
+              {t.privacyPage.title}
             </h1>
             <p className="text-center text-muted mb-16">
-              Ostatnia aktualizacja: {new Date().toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" })}
+              {t.privacyPage.lastUpdated}: {new Date().toLocaleDateString("pl-PL", { day: "numeric", month: "long", year: "numeric" })}
             </p>
 
             <div className="bg-surface border border-border rounded-3xl p-8 sm:p-12 space-y-12 shadow-2xl">
