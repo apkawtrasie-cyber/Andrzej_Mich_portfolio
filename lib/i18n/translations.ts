@@ -161,6 +161,23 @@ export const translations = {
         coiffeur: {
           title: 'Coiffeur – Salon Fryzjerski',
           description: 'Elegancka strona dla salonu fryzjerskiego z zaawansowanym systemem rezerwacji opartym na bazie danych Supabase, stworzonym na specjalne zamówienie.',
+          detailPage: {
+            fullDescription: 'Elegancka i nowoczesna strona internetowa dla salonu fryzjerskiego obsługującego zarówno klientów damskich jak i męskich. Projekt łączy profesjonalny design z funkcjonalnością, oferując system rezerwacji online i pełną prezentację usług.',
+            features: [
+              { title: 'Prezentacja Usług', description: 'Profesjonalna galeria usług fryzjerskich dla klientów damskich i męskich z cenami i opisami' },
+              { title: 'System Rezerwacji', description: 'Intuicyjny system rezerwacji wizyt online z kalendarzem dostępności' },
+              { title: 'Obsługa Klientów', description: 'Dedykowane sekcje dla klientów damskich i męskich z dostosowaną ofertą' },
+              { title: 'Elegancki Design', description: 'Nowoczesny i elegancki interfejs użytkownika odzwierciedlający charakter salonu' },
+              { title: 'Responsywność', description: 'Pełna responsywność zapewniająca doskonałe doświadczenie na wszystkich urządzeniach' },
+              { title: 'Optymalizacja SEO', description: 'Zaawansowana optymalizacja SEO dla lepszej widoczności w wyszukiwarkach' }
+            ],
+            aboutProject: [
+              'Projekt Coiffeur to kompleksowa strona internetowa stworzona dla profesjonalnego salonu fryzjerskiego. Aplikacja została zaprojektowana z myślą o eleganckiej prezentacji usług i ułatwieniu procesu rezerwacji wizyt dla klientów.',
+              'Strona została zbudowana w oparciu o Next.js i React, co zapewnia szybkie ładowanie i płynną nawigację. System rezerwacji został zintegrowany z bazą danych Supabase, umożliwiając zarządzanie dostępnością terminów w czasie rzeczywistym i automatyczne potwierdzenia rezerwacji.',
+              'Design strony został starannie dopracowany z wykorzystaniem Tailwind CSS, tworząc elegancki i profesjonalny wygląd odpowiadający charakterowi salonu. Responsywny layout zapewnia doskonałe doświadczenie użytkownika zarówno na urządzeniach mobilnych, jak i desktopowych.',
+              'Projekt zawiera dedykowane sekcje dla usług damskich i męskich, galerię prac, cennik oraz formularz kontaktowy. Zaawansowana optymalizacja SEO pomaga w zwiększeniu widoczności salonu w lokalnych wynikach wyszukiwania.'
+            ]
+          }
         },
         sanabalance: {
           title: 'SanaBalance.ch – Platforma Masażu',
@@ -408,6 +425,23 @@ export const translations = {
         coiffeur: {
           title: 'Coiffeur – Friseursalon',
           description: 'Elegante Website für einen Friseursalon mit fortgeschrittenem Buchungssystem basierend auf Supabase-Datenbank, maßgeschneidert erstellt.',
+          detailPage: {
+            fullDescription: 'Elegante und moderne Website für einen Friseursalon, der sowohl Damen- als auch Herrenkunden bedient. Das Projekt kombiniert professionelles Design mit Funktionalität und bietet ein Online-Buchungssystem und vollständige Dienstleistungspräsentation.',
+            features: [
+              { title: 'Dienstleistungspräsentation', description: 'Professionelle Galerie von Friseurdienstleistungen für Damen und Herren mit Preisen und Beschreibungen' },
+              { title: 'Buchungssystem', description: 'Intuitives Online-Terminbuchungssystem mit Verfügbarkeitskalender' },
+              { title: 'Kundenbetreuung', description: 'Dedizierte Bereiche für Damen- und Herrenkunden mit angepasstem Angebot' },
+              { title: 'Elegantes Design', description: 'Modernes und elegantes Benutzerinterface, das den Charakter des Salons widerspiegelt' },
+              { title: 'Responsivität', description: 'Vollständige Responsivität für hervorragende Erfahrung auf allen Geräten' },
+              { title: 'SEO-Optimierung', description: 'Erweiterte SEO-Optimierung für bessere Sichtbarkeit in Suchmaschinen' }
+            ],
+            aboutProject: [
+              'Das Coiffeur-Projekt ist eine umfassende Website für einen professionellen Friseursalon. Die Anwendung wurde entwickelt, um Dienstleistungen elegant zu präsentieren und den Terminbuchungsprozess für Kunden zu erleichtern.',
+              'Die Website wurde mit Next.js und React erstellt, was schnelles Laden und flüssige Navigation gewährleistet. Das Buchungssystem wurde mit der Supabase-Datenbank integriert, was Echtzeit-Terminverfügbarkeitsverwaltung und automatische Buchungsbestätigungen ermöglicht.',
+              'Das Design der Website wurde sorgfältig mit Tailwind CSS ausgearbeitet und schafft ein elegantes und professionelles Erscheinungsbild, das dem Charakter des Salons entspricht. Das responsive Layout gewährleistet eine hervorragende Benutzererfahrung sowohl auf mobilen als auch auf Desktop-Geräten.',
+              'Das Projekt umfasst dedizierte Bereiche für Damen- und Herrendienstleistungen, eine Arbeitsgalerie, Preisliste und Kontaktformular. Erweiterte SEO-Optimierung hilft, die Sichtbarkeit des Salons in lokalen Suchergebnissen zu erhöhen.'
+            ]
+          }
         },
         sanabalance: {
           title: 'SanaBalance.ch – Massage-Plattform',
@@ -655,6 +689,23 @@ export const translations = {
         coiffeur: {
           title: 'Coiffeur – Hair Salon',
           description: 'Elegant website for a hair salon with advanced booking system based on Supabase database, custom-built.',
+          detailPage: {
+            fullDescription: 'Elegant and modern website for a hair salon serving both female and male clients. The project combines professional design with functionality, offering an online booking system and complete service presentation.',
+            features: [
+              { title: 'Service Presentation', description: 'Professional gallery of hair services for female and male clients with prices and descriptions' },
+              { title: 'Booking System', description: 'Intuitive online appointment booking system with availability calendar' },
+              { title: 'Customer Service', description: 'Dedicated sections for female and male clients with customized offerings' },
+              { title: 'Elegant Design', description: 'Modern and elegant user interface reflecting the salon\'s character' },
+              { title: 'Responsiveness', description: 'Full responsiveness ensuring excellent experience on all devices' },
+              { title: 'SEO Optimization', description: 'Advanced SEO optimization for better visibility in search engines' }
+            ],
+            aboutProject: [
+              'The Coiffeur project is a comprehensive website created for a professional hair salon. The application was designed to elegantly present services and facilitate the appointment booking process for clients.',
+              'The website was built using Next.js and React, ensuring fast loading and smooth navigation. The booking system was integrated with Supabase database, enabling real-time appointment availability management and automatic booking confirmations.',
+              'The website design was carefully crafted using Tailwind CSS, creating an elegant and professional look matching the salon\'s character. The responsive layout ensures excellent user experience on both mobile and desktop devices.',
+              'The project includes dedicated sections for women\'s and men\'s services, work gallery, price list, and contact form. Advanced SEO optimization helps increase the salon\'s visibility in local search results.'
+            ]
+          }
         },
         sanabalance: {
           title: 'SanaBalance.ch – Massage Platform',
@@ -902,6 +953,23 @@ export const translations = {
         coiffeur: {
           title: 'Coiffeur – Salone di Parrucchiere',
           description: 'Sito web elegante per un salone di parrucchiere con sistema di prenotazione avanzato basato su database Supabase, creato su misura.',
+          detailPage: {
+            fullDescription: 'Sito web elegante e moderno per un salone di parrucchiere che serve clienti sia femminili che maschili. Il progetto combina design professionale con funzionalità, offrendo un sistema di prenotazione online e presentazione completa dei servizi.',
+            features: [
+              { title: 'Presentazione Servizi', description: 'Galleria professionale di servizi per parrucchieri per clienti femminili e maschili con prezzi e descrizioni' },
+              { title: 'Sistema di Prenotazione', description: 'Sistema intuitivo di prenotazione appuntamenti online con calendario di disponibilità' },
+              { title: 'Servizio Clienti', description: 'Sezioni dedicate per clienti femminili e maschili con offerta personalizzata' },
+              { title: 'Design Elegante', description: 'Interfaccia utente moderna ed elegante che riflette il carattere del salone' },
+              { title: 'Responsività', description: 'Responsività completa che garantisce un\'esperienza eccellente su tutti i dispositivi' },
+              { title: 'Ottimizzazione SEO', description: 'Ottimizzazione SEO avanzata per una migliore visibilità nei motori di ricerca' }
+            ],
+            aboutProject: [
+              'Il progetto Coiffeur è un sito web completo creato per un salone di parrucchiere professionale. L\'applicazione è stata progettata per presentare elegantemente i servizi e facilitare il processo di prenotazione degli appuntamenti per i clienti.',
+              'Il sito web è stato costruito utilizzando Next.js e React, garantendo caricamento veloce e navigazione fluida. Il sistema di prenotazione è stato integrato con il database Supabase, consentendo la gestione della disponibilità degli appuntamenti in tempo reale e conferme automatiche delle prenotazioni.',
+              'Il design del sito web è stato accuratamente elaborato utilizzando Tailwind CSS, creando un aspetto elegante e professionale che corrisponde al carattere del salone. Il layout responsive garantisce un\'esperienza utente eccellente sia su dispositivi mobili che desktop.',
+              'Il progetto include sezioni dedicate per servizi femminili e maschili, galleria di lavori, listino prezzi e modulo di contatto. L\'ottimizzazione SEO avanzata aiuta ad aumentare la visibilità del salone nei risultati di ricerca locali.'
+            ]
+          }
         },
         sanabalance: {
           title: 'SanaBalance.ch – Piattaforma Massaggi',
@@ -1149,6 +1217,23 @@ export const translations = {
         coiffeur: {
           title: 'Coiffeur – Salon de Coiffure',
           description: 'Site web élégant pour un salon de coiffure avec système de réservation avancé basé sur la base de données Supabase, créé sur mesure.',
+          detailPage: {
+            fullDescription: 'Site web élégant et moderne pour un salon de coiffure servant des clients féminins et masculins. Le projet combine design professionnel et fonctionnalité, offrant un système de réservation en ligne et une présentation complète des services.',
+            features: [
+              { title: 'Présentation des Services', description: 'Galerie professionnelle de services de coiffure pour clients féminins et masculins avec prix et descriptions' },
+              { title: 'Système de Réservation', description: 'Système intuitif de réservation de rendez-vous en ligne avec calendrier de disponibilité' },
+              { title: 'Service Client', description: 'Sections dédiées pour clients féminins et masculins avec offre personnalisée' },
+              { title: 'Design Élégant', description: 'Interface utilisateur moderne et élégante reflétant le caractère du salon' },
+              { title: 'Responsivité', description: 'Responsivité complète garantissant une excellente expérience sur tous les appareils' },
+              { title: 'Optimisation SEO', description: 'Optimisation SEO avancée pour une meilleure visibilité dans les moteurs de recherche' }
+            ],
+            aboutProject: [
+              'Le projet Coiffeur est un site web complet créé pour un salon de coiffure professionnel. L\'application a été conçue pour présenter élégamment les services et faciliter le processus de réservation de rendez-vous pour les clients.',
+              'Le site web a été construit en utilisant Next.js et React, garantissant un chargement rapide et une navigation fluide. Le système de réservation a été intégré avec la base de données Supabase, permettant la gestion de la disponibilité des rendez-vous en temps réel et les confirmations automatiques de réservation.',
+              'Le design du site web a été soigneusement élaboré en utilisant Tailwind CSS, créant un aspect élégant et professionnel correspondant au caractère du salon. La mise en page responsive garantit une excellente expérience utilisateur sur les appareils mobiles et de bureau.',
+              'Le projet comprend des sections dédiées pour les services féminins et masculins, une galerie de travaux, une liste de prix et un formulaire de contact. L\'optimisation SEO avancée aide à augmenter la visibilité du salon dans les résultats de recherche locaux.'
+            ]
+          }
         },
         sanabalance: {
           title: 'SanaBalance.ch – Plateforme de Massage',
