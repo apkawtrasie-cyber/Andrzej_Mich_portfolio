@@ -26,9 +26,9 @@ const projects = [
   },
   {
     title: "Coiffeur – Salon Fryzjerski",
-    desc: "Elegancka strona internetowa dla salonu fryzjerskiego obsługującego zarówno klientów damskich jak i męskich, z systemem rezerwacji online.",
+    desc: "Elegancka strona dla salonu fryzjerskiego z zaawansowanym systemem rezerwacji opartym na bazie danych Supabase, stworzonym na specjalne zamówienie.",
     image: "/coiffeur.png",
-    tags: ["Next.js", "React", "Node.js", "Responsive"],
+    tags: ["Next.js", "React", "Supabase", "Node.js"],
     color: "from-purple-900/40",
     link: "/projekty/coiffeur",
   },

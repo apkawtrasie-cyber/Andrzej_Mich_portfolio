@@ -20,10 +20,10 @@ const technologies = [
   "React",
   "Node.js",
   "TypeScript",
+  "Supabase",
   "Tailwind CSS",
   "Responsive Design",
-  "Geist Font",
-  "Vercel"
+  "Geist Font"
 ];
 
 const features = [
@@ -115,9 +115,15 @@ export default function CoiffeurPage() {
               klientów damskich jak i męskich. Projekt łączy profesjonalny design z funkcjonalnością, 
               oferując system rezerwacji online i pełną prezentację usług.
             </p>
-            <div className="inline-flex items-center gap-2 bg-surface border border-border px-6 py-3 rounded-lg font-semibold w-fit">
-              <span className="text-muted">Demo dostępne wkrótce</span>
-            </div>
+            <a
+              href="https://fryzjer--fryzjer-341ff.europe-west4.hosted.app/"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
+            >
+              <span>Zobacz Live Demo</span>
+              <ExternalLink size={18} />
+            </a>
           </motion.div>
         </div>
 
@@ -206,12 +212,14 @@ export default function CoiffeurPage() {
                 podczas ładowania.
               </p>
 
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">System Rezerwacji</h3>
+              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">System Rezerwacji z Supabase</h3>
               <p>
-                Kluczową funkcjonalnością strony jest intuicyjny system rezerwacji wizyt online. Klienci mogą 
-                łatwo sprawdzić dostępność terminów, wybrać preferowanego fryzjera oraz zarezerwować wizytę 
-                bez konieczności dzwonienia do salonu. System automatycznie zarządza kalendarzem i wysyła 
-                powiadomienia o nadchodzących wizytach.
+                Kluczową funkcjonalnością strony jest zaawansowany system rezerwacji wizyt online oparty na 
+                bazie danych Supabase. System został stworzony na specjalne zamówienie i oferuje pełne 
+                zarządzanie rezerwacjami w czasie rzeczywistym. Klienci mogą łatwo sprawdzić dostępność 
+                terminów, wybrać preferowanego fryzjera oraz zarezerwować wizytę bez konieczności dzwonienia 
+                do salonu. Supabase zapewnia szybkie operacje na danych, automatyczną synchronizację oraz 
+                bezpieczne przechowywanie informacji o rezerwacjach.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Prezentacja Usług</h3>
@@ -221,13 +229,22 @@ export default function CoiffeurPage() {
                 Galeria zdjęć prezentuje efekty pracy fryzjerów, co pomaga klientom w podjęciu decyzji.
               </p>
 
-              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Wdrożenie na Vercel</h3>
+              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Baza Danych Supabase</h3>
               <p>
-                Najprostszym sposobem wdrożenia aplikacji Next.js jest wykorzystanie platformy Vercel - 
-                stworzonej przez twórców Next.js. Vercel oferuje automatyczne wdrożenia przy każdym push do 
-                repozytorium, globalny CDN, automatyczne certyfikaty SSL i wiele innych funkcji ułatwiających 
-                zarządzanie aplikacją. Platforma zapewnia błyskawiczne ładowanie strony dla użytkowników 
-                z całego świata.
+                Projekt wykorzystuje Supabase jako backend-as-a-service do zarządzania danymi rezerwacji. 
+                Supabase to open-source'owa alternatywa dla Firebase, oferująca PostgreSQL jako bazę danych, 
+                autentykację użytkowników, storage dla plików oraz real-time subscriptions. System rezerwacji 
+                został zaprojektowany na specjalne zamówienie, z dedykowanymi tabelami do zarządzania wizytami, 
+                klientami, fryzjerami i dostępnością terminów. Supabase zapewnia automatyczne API REST i GraphQL, 
+                co znacząco przyspiesza rozwój aplikacji i zapewnia wysoką wydajność.
+              </p>
+
+              <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Wdrożenie i Hosting</h3>
+              <p>
+                Aplikacja została wdrożona na platformie Firebase Hosting, która zapewnia globalny CDN, 
+                automatyczne certyfikaty SSL i błyskawiczne ładowanie strony dla użytkowników z całego świata. 
+                Połączenie Next.js z Supabase i Firebase Hosting tworzy solidną, skalowalną architekturę 
+                aplikacji webowej.
               </p>
 
               <h3 className="text-foreground font-semibold text-xl mt-6 mb-3">Rozwój i Nauka</h3>
