@@ -86,24 +86,25 @@ export function Navbar() {
             </Link>
           </nav>
 
-          {/* Mobile Menu Toggle */}
-          <button
-            className="lg:hidden z-50 text-foreground"
-            onClick={() => setIsMenuOpen(!isMenuOpen)}
-            aria-label="Toggle menu"
-          >
-            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-          </button>
+          {/* Mobile Menu Toggle and Language Switcher */}
+          <div className="lg:hidden flex items-center gap-3 z-50">
+            <LanguageSwitcher />
+            <button
+              className="text-foreground"
+              onClick={() => setIsMenuOpen(!isMenuOpen)}
+              aria-label="Toggle menu"
+            >
+              {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+            </button>
+          </div>
         </div>
       </div>
 
       {/* Mobile Nav */}
       {isMenuOpen && (
-        <div className="fixed inset-0 bg-background/95 backdrop-blur-sm lg:hidden z-40 flex flex-col items-center justify-center">
-          <div className="absolute top-6 right-6">
-            <LanguageSwitcher />
-          </div>
-          <ul className="flex flex-col items-center gap-8">
+        <div className="fixed inset-0 top-0 bg-background/95 backdrop-blur-sm lg:hidden z-40 overflow-y-auto">
+          <div className="min-h-screen flex flex-col items-center justify-center py-20">
+            <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <li key={link.href}>
                 <Link
@@ -125,6 +126,7 @@ export function Navbar() {
               </Link>
             </li>
           </ul>
+          </div>
         </div>
       )}
     </header>
