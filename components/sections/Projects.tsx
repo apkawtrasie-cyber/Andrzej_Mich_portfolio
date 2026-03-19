@@ -32,6 +32,14 @@ const projects = [
     color: "from-purple-900/40",
     link: "/projekty/coiffeur",
   },
+  {
+    title: "SanaBalance.ch – Platforma Masażu",
+    desc: "Nowoczesna platforma rezerwacyjna dla praktyki masażu terapeutycznego z architekturą monorepo, panelem administracyjnym i zaawansowanym systemem kalendarza.",
+    image: "/sanbalance.ch.png",
+    tags: ["Next.js", "Turborepo", "Supabase", "TypeScript"],
+    color: "from-amber-900/40",
+    link: "/projekty/sanabalance",
+  },
 ];
 
 const fadeUp = {
