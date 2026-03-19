@@ -16,25 +16,54 @@ const spaceGrotesk = Space_Grotesk({
 });
 
 export const metadata: Metadata = {
-  title: "Andrzej Mich – Full-Stack & Mobile Developer",
+  metadataBase: new URL("https://twojadomena.pl"), // Zmień na swoją rzeczywistą domenę
+  title: {
+    default: "Andrzej Mich – Full-Stack & Mobile Developer",
+    template: "%s | Andrzej Mich",
+  },
   description:
     "Buduję nowoczesne aplikacje webowe i mobilne. Next.js, React, Flutter – od koncepcji po wdrożenie. 10+ lat doświadczenia.",
   keywords: [
+    "Andrzej Mich",
+    "Full-Stack Developer",
+    "Mobile Developer",
     "Next.js",
     "React",
     "Flutter",
-    "developer",
+    "tworzenie aplikacji",
     "aplikacje mobilne",
     "strony internetowe",
     "PWA",
     "Polska",
   ],
-  authors: [{ name: "Andrzej Mich" }],
+  authors: [{ name: "Andrzej Mich", url: "https://twojadomena.pl" }],
+  creator: "Andrzej Mich",
   openGraph: {
     title: "Andrzej Mich – Full-Stack & Mobile Developer",
-    description: "Nowoczesne rozwiązania dla Twojego biznesu.",
-    type: "website",
+    description: "Nowoczesne rozwiązania dla Twojego biznesu. Projektuję i wdrażam aplikacje webowe oraz mobilne.",
+    url: "https://twojadomena.pl",
+    siteName: "Andrzej Mich Portfolio",
     locale: "pl_PL",
+    type: "website",
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "Andrzej Mich – Full-Stack & Mobile Developer",
+    description: "Nowoczesne rozwiązania dla Twojego biznesu. Projektuję i wdrażam aplikacje webowe oraz mobilne.",
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-video-preview": -1,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  alternates: {
+    canonical: "/",
   },
 };
 

@@ -60,16 +60,16 @@ export function About() {
   const [imgError, setImgError] = useState(false);
 
   return (
-    <section id="o-mnie" ref={ref} className="overflow-hidden">
-      <div className="max-w-7xl mx-auto">
-        <div className="grid lg:grid-cols-2 min-h-[700px]">
-          {/* LEFT: Portrait – full height, half width */}
+    <section id="o-mnie" ref={ref} className="py-24 lg:py-32 overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col lg:flex-row gap-12 lg:gap-16">
+          {/* LEFT: Portrait – 35% width */}
           <motion.div
             custom={0}
             variants={fadeUp}
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
-            className="relative min-h-[420px] lg:min-h-0 bg-surface-2"
+            className="w-full lg:w-[35%] relative aspect-[4/5] lg:aspect-auto rounded-3xl overflow-hidden shadow-2xl"
           >
             {!imgError ? (
               <Image
@@ -78,13 +78,13 @@ export function About() {
                 fill
                 className="object-cover object-top"
                 loading="lazy"
-                sizes="(max-width: 1024px) 100vw, 50vw"
+                sizes="(max-width: 1024px) 100vw, 35vw"
                 onError={() => setImgError(true)}
               />
             ) : (
-              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4">
-                <div className="w-28 h-28 rounded-full bg-surface-3 flex items-center justify-center">
-                  <User size={44} className="text-muted" />
+              <div className="absolute inset-0 bg-surface border border-border flex flex-col items-center justify-center gap-4">
+                <div className="w-20 h-20 rounded-full bg-surface-3 flex items-center justify-center">
+                  <User size={32} className="text-muted" />
                 </div>
                 <p className="text-muted text-xs text-center px-6 leading-relaxed">
                   Wgraj <span className="text-mint font-mono">portrait.jpg</span> do{" "}
@@ -93,13 +93,13 @@ export function About() {
               </div>
             )}
             {/* Mint badge in bottom-right corner of photo */}
-            <div className="absolute bottom-8 right-8 w-16 h-16 bg-mint rounded-xl flex items-center justify-center shadow-2xl">
-              <ShieldCheck size={28} className="text-background" />
+            <div className="absolute bottom-6 right-6 w-14 h-14 bg-mint rounded-xl flex items-center justify-center shadow-xl">
+              <ShieldCheck size={24} className="text-background" />
             </div>
           </motion.div>
 
-          {/* RIGHT: Content */}
-          <div className="px-8 lg:px-14 py-16 lg:py-20 flex flex-col justify-center bg-background">
+          {/* RIGHT: Content - 65% width */}
+          <div className="w-full lg:w-[65%] flex flex-col justify-center">
             <motion.p
               custom={1}
               variants={fadeUp}

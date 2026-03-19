@@ -99,89 +99,24 @@ export function Contact() {
             </div>
           </motion.div>
 
-          <motion.form
+          <motion.div
             custom={3}
             variants={fadeUp}
             initial="hidden"
             animate={isInView ? "visible" : "hidden"}
-            onSubmit={handleSubmit}
-            className="space-y-4"
+            className="w-full h-[400px] lg:h-full min-h-[400px] rounded-3xl overflow-hidden border border-border shadow-xl bg-surface"
           >
-            <div className="grid sm:grid-cols-2 gap-4">
-              <div className="space-y-1.5">
-                <label className="text-foreground text-sm font-heading font-medium">
-                  Imię i nazwisko
-                </label>
-                <Input
-                  name="name"
-                  value={formData.name}
-                  onChange={handleChange}
-                  placeholder="Jan Kowalski"
-                  required
-                />
-              </div>
-              <div className="space-y-1.5">
-                <label className="text-foreground text-sm font-heading font-medium">
-                  Email
-                </label>
-                <Input
-                  name="email"
-                  type="email"
-                  value={formData.email}
-                  onChange={handleChange}
-                  placeholder="jan@firma.pl"
-                  required
-                />
-              </div>
-            </div>
-
-            <div className="space-y-1.5">
-              <label className="text-foreground text-sm font-heading font-medium">
-                Opis projektu
-              </label>
-              <Textarea
-                name="message"
-                value={formData.message}
-                onChange={handleChange}
-                placeholder="Opowiedz mi o swoim projekcie – co chcesz zbudować, jaki masz budżet i termin..."
-                rows={5}
-                required
-              />
-            </div>
-
-            {state.error && (
-              <div className="flex items-center gap-2 text-red-400 text-sm">
-                <AlertCircle size={16} />
-                <span>{state.error}</span>
-              </div>
-            )}
-
-            {state.success && (
-              <div className="flex items-center gap-2 text-mint text-sm">
-                <CheckCircle size={16} />
-                <span>Wiadomość wysłana! Odezwę się wkrótce.</span>
-              </div>
-            )}
-
-            <Button
-              type="submit"
-              size="lg"
-              disabled={state.loading}
-              className="w-full font-heading font-semibold group"
-            >
-              {state.loading ? (
-                "Wysyłanie..."
-              ) : (
-                <>
-                  Wyślij wiadomość
-                  <Send
-                    size={16}
-                    className="group-hover:translate-x-1 transition-transform"
-                  />
-                </>
-              )}
-            </Button>
-          </motion.form>
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d156388.354385055!2d20.921112613044198!3d52.23306532087532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc669a869f01%3A0x72f0be2a88ead3fc!2sWarszawa!5e0!3m2!1spl!2spl!4v1709668482470!5m2!1spl!2spl"
+              width="100%"
+              height="100%"
+              style={{ border: 0, filter: "grayscale(1) invert(0.8) contrast(1.2)" }}
+              allowFullScreen={false}
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              title="Lokalizacja - Warszawa"
+            ></iframe>
+          </motion.div>
         </div>
       </div>
     </section>
