@@ -27,32 +27,32 @@ const technologies = [
   "Responsive Design"
 ];
 
-const features = [
-  {
-    icon: Smartphone,
-    title: "Progressive Web App",
-    description: "Pełne wsparcie dla PWA z możliwością instalacji na urządzeniach mobilnych i desktopowych"
-  },
-  {
-    icon: Zap,
-    title: "Wysoka Wydajność",
-    description: "Optymalizacja pod kątem Core Web Vitals i szybkiego ładowania strony"
-  },
-  {
-    icon: Code2,
-    title: "Nowoczesny Stack",
-    description: "Wykorzystanie najnowszych technologii Next.js 16 i TypeScript dla maksymalnej wydajności"
-  },
-  {
-    icon: Shield,
-    title: "SEO Optimized",
-    description: "Pełna optymalizacja SEO z metadanymi, sitemap i robots.txt"
-  }
-];
-
 export default function PortfolioPWAPage() {
   const { t } = useLanguage();
   
+  const features = [
+    {
+      icon: Smartphone,
+      title: t.projects.cards.portfolioPwa.detailPage?.features[0]?.title || "Progressive Web App",
+      description: t.projects.cards.portfolioPwa.detailPage?.features[0]?.description || "Pełne wsparcie dla PWA"
+    },
+    {
+      icon: Zap,
+      title: t.projects.cards.portfolioPwa.detailPage?.features[1]?.title || "Wysoka Wydajność",
+      description: t.projects.cards.portfolioPwa.detailPage?.features[1]?.description || "Optymalizacja"
+    },
+    {
+      icon: Code2,
+      title: t.projects.cards.portfolioPwa.detailPage?.features[2]?.title || "Nowoczesny Stack",
+      description: t.projects.cards.portfolioPwa.detailPage?.features[2]?.description || "Najnowsze technologie"
+    },
+    {
+      icon: Shield,
+      title: t.projects.cards.portfolioPwa.detailPage?.features[3]?.title || "SEO Optimized",
+      description: t.projects.cards.portfolioPwa.detailPage?.features[3]?.description || "Optymalizacja SEO"
+    }
+  ];
+
   return (
     <div className="min-h-screen bg-background">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
