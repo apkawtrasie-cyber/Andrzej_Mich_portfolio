@@ -24,6 +24,14 @@ const projects = [
     color: "from-teal-900/40",
     link: "/projekty/roomsti",
   },
+  {
+    title: "Coiffeur – Salon Fryzjerski",
+    desc: "Elegancka strona internetowa dla salonu fryzjerskiego obsługującego zarówno klientów damskich jak i męskich, z systemem rezerwacji online.",
+    image: "/coiffeur.png",
+    tags: ["Next.js", "React", "Node.js", "Responsive"],
+    color: "from-purple-900/40",
+    link: "/projekty/coiffeur",
+  },
 ];
 
 const fadeUp = {
