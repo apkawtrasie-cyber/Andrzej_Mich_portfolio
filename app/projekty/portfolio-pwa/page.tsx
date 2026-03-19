@@ -101,12 +101,10 @@ export default function PortfolioPWAPage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              Portfolio PWA
+              {t.projects.cards.portfolioPwa.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              Nowoczesna aplikacja Progressive Web App stworzona z wykorzystaniem najnowszych technologii webowych. 
-              Projekt charakteryzuje się pełnym wsparciem offline, responsywnym designem dostosowanym do wszystkich 
-              urządzeń oraz zaawansowanymi animacjami zapewniającymi płynne doświadczenie użytkownika.
+              {t.projects.cards.portfolioPwa.detailPage?.fullDescription || t.projects.cards.portfolioPwa.description}
             </p>
             <a
               href="https://andrzejmich-bcbee.web.app/"
@@ -114,7 +112,7 @@ export default function PortfolioPWAPage() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
             >
-              <span>Zobacz Live Demo</span>
+              <span>{t.projects.viewDemo}</span>
               <ExternalLink size={18} />
             </a>
           </motion.div>
@@ -127,7 +125,7 @@ export default function PortfolioPWAPage() {
           custom={3}
           className="mb-16"
         >
-          <h2 className="font-heading font-bold text-3xl mb-8">Kluczowe Funkcjonalności</h2>
+          <h2 className="font-heading font-bold text-3xl mb-8">{t.projects.keyFeatures}</h2>
           <div className="grid md:grid-cols-2 gap-6">
             {features.map((feature, i) => (
               <motion.div
@@ -154,7 +152,7 @@ export default function PortfolioPWAPage() {
           animate="visible"
           custom={8}
         >
-          <h2 className="font-heading font-bold text-3xl mb-6">Stack Technologiczny</h2>
+          <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.techStack}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="flex flex-wrap gap-3">
               {technologies.map((tech) => (

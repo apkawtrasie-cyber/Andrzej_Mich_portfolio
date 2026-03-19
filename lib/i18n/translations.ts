@@ -91,6 +91,27 @@ export const translations = {
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.',
+          detailPage: {
+            fullDescription: 'Nowoczesna aplikacja Progressive Web App stworzona z wykorzystaniem najnowszych technologii webowych. Projekt charakteryzuje się pełnym wsparciem offline, responsywnym designem dostosowanym do wszystkich urządzeń oraz zaawansowanymi animacjami zapewniającymi płynne doświadczenie użytkownika.',
+            features: [
+              {
+                title: 'Progressive Web App',
+                description: 'Pełne wsparcie dla PWA z możliwością instalacji na urządzeniach mobilnych i desktopowych'
+              },
+              {
+                title: 'Wysoka Wydajność',
+                description: 'Optymalizacja pod kątem Core Web Vitals i szybkiego ładowania strony'
+              },
+              {
+                title: 'Nowoczesny Stack',
+                description: 'Wykorzystanie najnowszych technologii Next.js 16 i TypeScript dla maksymalnej wydajności'
+              },
+              {
+                title: 'SEO Optimized',
+                description: 'Pełna optymalizacja SEO z metadanymi, sitemap i robots.txt'
+              }
+            ]
+          }
         },
         roomsti: {
           title: 'Roomsti – Platforma Edukacyjna',
@@ -294,6 +315,27 @@ export const translations = {
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Moderne Progressive Web App mit vollständiger Offline-Unterstützung, responsivem Design und fortgeschrittenen Animationen.',
+          detailPage: {
+            fullDescription: 'Moderne Progressive Web App, die mit den neuesten Webtechnologien erstellt wurde. Das Projekt zeichnet sich durch vollständige Offline-Unterstützung, responsives Design für alle Geräte und fortgeschrittene Animationen aus, die ein flüssiges Benutzererlebnis gewährleisten.',
+            features: [
+              {
+                title: 'Progressive Web App',
+                description: 'Vollständige PWA-Unterstützung mit Installationsmöglichkeit auf mobilen und Desktop-Geräten'
+              },
+              {
+                title: 'Hohe Leistung',
+                description: 'Optimierung für Core Web Vitals und schnelles Laden der Seite'
+              },
+              {
+                title: 'Moderner Stack',
+                description: 'Nutzung der neuesten Next.js 16 und TypeScript-Technologien für maximale Leistung'
+              },
+              {
+                title: 'SEO Optimiert',
+                description: 'Vollständige SEO-Optimierung mit Metadaten, Sitemap und robots.txt'
+              }
+            ]
+          }
         },
         roomsti: {
           title: 'Roomsti – Bildungsplattform',
@@ -497,6 +539,27 @@ export const translations = {
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Modern Progressive Web App with full offline support, responsive design and advanced animations.',
+          detailPage: {
+            fullDescription: 'Modern Progressive Web App built using the latest web technologies. The project features full offline support, responsive design adapted to all devices, and advanced animations ensuring a smooth user experience.',
+            features: [
+              {
+                title: 'Progressive Web App',
+                description: 'Full PWA support with installation capability on mobile and desktop devices'
+              },
+              {
+                title: 'High Performance',
+                description: 'Optimization for Core Web Vitals and fast page loading'
+              },
+              {
+                title: 'Modern Stack',
+                description: 'Using the latest Next.js 16 and TypeScript technologies for maximum performance'
+              },
+              {
+                title: 'SEO Optimized',
+                description: 'Full SEO optimization with metadata, sitemap and robots.txt'
+              }
+            ]
+          }
         },
         roomsti: {
           title: 'Roomsti – Educational Platform',
@@ -700,6 +763,27 @@ export const translations = {
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Applicazione Progressive Web App moderna con supporto offline completo, design responsive e animazioni avanzate.',
+          detailPage: {
+            fullDescription: 'Applicazione Progressive Web App moderna creata utilizzando le più recenti tecnologie web. Il progetto si caratterizza per il supporto offline completo, design responsive adattato a tutti i dispositivi e animazioni avanzate che garantiscono un\'esperienza utente fluida.',
+            features: [
+              {
+                title: 'Progressive Web App',
+                description: 'Supporto PWA completo con possibilità di installazione su dispositivi mobili e desktop'
+              },
+              {
+                title: 'Alte Prestazioni',
+                description: 'Ottimizzazione per Core Web Vitals e caricamento rapido della pagina'
+              },
+              {
+                title: 'Stack Moderno',
+                description: 'Utilizzo delle più recenti tecnologie Next.js 16 e TypeScript per massime prestazioni'
+              },
+              {
+                title: 'SEO Ottimizzato',
+                description: 'Ottimizzazione SEO completa con metadati, sitemap e robots.txt'
+              }
+            ]
+          }
         },
         roomsti: {
           title: 'Roomsti – Piattaforma Educativa',
@@ -903,6 +987,27 @@ export const translations = {
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Application Progressive Web App moderne avec support hors ligne complet, design responsive et animations avancées.',
+          detailPage: {
+            fullDescription: 'Application Progressive Web App moderne créée avec les dernières technologies web. Le projet se caractérise par un support hors ligne complet, un design responsive adapté à tous les appareils et des animations avancées garantissant une expérience utilisateur fluide.',
+            features: [
+              {
+                title: 'Progressive Web App',
+                description: 'Support PWA complet avec possibilité d\'installation sur appareils mobiles et desktop'
+              },
+              {
+                title: 'Haute Performance',
+                description: 'Optimisation pour Core Web Vitals et chargement rapide de la page'
+              },
+              {
+                title: 'Stack Moderne',
+                description: 'Utilisation des dernières technologies Next.js 16 et TypeScript pour des performances maximales'
+              },
+              {
+                title: 'SEO Optimisé',
+                description: 'Optimisation SEO complète avec métadonnées, sitemap et robots.txt'
+              }
+            ]
+          }
         },
         roomsti: {
           title: 'Roomsti – Plateforme Éducative',
