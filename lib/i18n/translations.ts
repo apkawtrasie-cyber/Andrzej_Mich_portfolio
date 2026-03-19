@@ -110,6 +110,12 @@ export const translations = {
                 title: 'SEO Optimized',
                 description: 'Pełna optymalizacja SEO z metadanymi, sitemap i robots.txt'
               }
+            ],
+            aboutProject: [
+              'Portfolio PWA to nowoczesna aplikacja webowa zaprojektowana z myślą o maksymalnej wydajności i doskonałym doświadczeniu użytkownika. Wykorzystując najnowsze możliwości Progressive Web Apps, aplikacja oferuje natywne doświadczenie na wszystkich platformach.',
+              'Projekt został zbudowany w oparciu o Next.js 16 z wykorzystaniem App Router, co zapewnia server-side rendering, optymalizację obrazów i automatyczne code splitting. TypeScript gwarantuje bezpieczeństwo typów i lepszą jakość kodu.',
+              'Interfejs użytkownika został zaprojektowany z wykorzystaniem Tailwind CSS i Framer Motion, co pozwoliło na stworzenie responsywnego designu z płynnymi animacjami. Aplikacja jest w pełni zoptymalizowana pod kątem SEO z kompletnymi metadanymi, sitemap i robots.txt.',
+              'Projekt jest hostowany na platformie Vercel, co zapewnia błyskawiczne wdrożenia, globalny CDN i automatyczne skalowanie. Całość jest zarządzana przez Git, co umożliwia pełną kontrolę wersji i łatwą współpracę.'
             ]
           }
         },
@@ -334,6 +340,12 @@ export const translations = {
                 title: 'SEO Optimiert',
                 description: 'Vollständige SEO-Optimierung mit Metadaten, Sitemap und robots.txt'
               }
+            ],
+            aboutProject: [
+              'Portfolio PWA ist eine moderne Webanwendung, die für maximale Leistung und hervorragende Benutzererfahrung entwickelt wurde. Durch die Nutzung der neuesten Progressive Web App-Funktionen bietet die Anwendung ein natives Erlebnis auf allen Plattformen.',
+              'Das Projekt wurde auf Basis von Next.js 16 mit App Router erstellt, was Server-Side Rendering, Bildoptimierung und automatisches Code Splitting gewährleistet. TypeScript garantiert Typsicherheit und bessere Codequalität.',
+              'Die Benutzeroberfläche wurde mit Tailwind CSS und Framer Motion gestaltet, was die Erstellung eines responsiven Designs mit flüssigen Animationen ermöglichte. Die Anwendung ist vollständig für SEO mit vollständigen Metadaten, Sitemap und robots.txt optimiert.',
+              'Das Projekt wird auf der Vercel-Plattform gehostet, was blitzschnelle Bereitstellungen, globales CDN und automatische Skalierung gewährleistet. Alles wird über Git verwaltet, was vollständige Versionskontrolle und einfache Zusammenarbeit ermöglicht.'
             ]
           }
         },
@@ -558,6 +570,12 @@ export const translations = {
                 title: 'SEO Optimized',
                 description: 'Full SEO optimization with metadata, sitemap and robots.txt'
               }
+            ],
+            aboutProject: [
+              'Portfolio PWA is a modern web application designed for maximum performance and excellent user experience. Utilizing the latest Progressive Web App capabilities, the application offers a native experience across all platforms.',
+              'The project was built using Next.js 16 with App Router, which provides server-side rendering, image optimization, and automatic code splitting. TypeScript ensures type safety and better code quality.',
+              'The user interface was designed using Tailwind CSS and Framer Motion, which allowed for creating a responsive design with smooth animations. The application is fully optimized for SEO with complete metadata, sitemap, and robots.txt.',
+              'The project is hosted on the Vercel platform, which ensures lightning-fast deployments, global CDN, and automatic scaling. Everything is managed through Git, enabling full version control and easy collaboration.'
             ]
           }
         },
@@ -782,6 +800,12 @@ export const translations = {
                 title: 'SEO Ottimizzato',
                 description: 'Ottimizzazione SEO completa con metadati, sitemap e robots.txt'
               }
+            ],
+            aboutProject: [
+              'Portfolio PWA è un\'applicazione web moderna progettata per massime prestazioni ed eccellente esperienza utente. Utilizzando le più recenti funzionalità Progressive Web App, l\'applicazione offre un\'esperienza native su tutte le piattaforme.',
+              'Il progetto è stato costruito utilizzando Next.js 16 con App Router, che fornisce server-side rendering, ottimizzazione delle immagini e code splitting automatico. TypeScript garantisce sicurezza dei tipi e migliore qualità del codice.',
+              'L\'interfaccia utente è stata progettata utilizzando Tailwind CSS e Framer Motion, che hanno permesso di creare un design responsive con animazioni fluide. L\'applicazione è completamente ottimizzata per SEO con metadati completi, sitemap e robots.txt.',
+              'Il progetto è ospitato sulla piattaforma Vercel, che garantisce distribuzioni fulminee, CDN globale e scalabilità automatica. Tutto è gestito tramite Git, consentendo il pieno controllo delle versioni e una facile collaborazione.'
             ]
           }
         },
@@ -1006,6 +1030,12 @@ export const translations = {
                 title: 'SEO Optimisé',
                 description: 'Optimisation SEO complète avec métadonnées, sitemap et robots.txt'
               }
+            ],
+            aboutProject: [
+              'Portfolio PWA est une application web moderne conçue pour des performances maximales et une excellente expérience utilisateur. En utilisant les dernières capacités Progressive Web App, l\'application offre une expérience native sur toutes les plateformes.',
+              'Le projet a été construit en utilisant Next.js 16 avec App Router, qui fournit le rendu côté serveur, l\'optimisation des images et le fractionnement automatique du code. TypeScript garantit la sécurité des types et une meilleure qualité de code.',
+              'L\'interface utilisateur a été conçue en utilisant Tailwind CSS et Framer Motion, ce qui a permis de créer un design responsive avec des animations fluides. L\'application est entièrement optimisée pour le SEO avec des métadonnées complètes, sitemap et robots.txt.',
+              'Le projet est hébergé sur la plateforme Vercel, ce qui garantit des déploiements ultra-rapides, un CDN mondial et une mise à l\'échelle automatique. Tout est géré via Git, permettant un contrôle complet des versions et une collaboration facile.'
             ]
           }
         },

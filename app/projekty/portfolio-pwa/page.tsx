@@ -171,29 +171,12 @@ export default function PortfolioPWAPage() {
           custom={9}
           className="mt-16"
         >
-          <h2 className="font-heading font-bold text-3xl mb-6">O Projekcie</h2>
+          <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              <p>
-                Portfolio PWA to nowoczesna aplikacja webowa zaprojektowana z myślą o maksymalnej wydajności 
-                i doskonałym doświadczeniu użytkownika. Wykorzystując najnowsze możliwości Progressive Web Apps, 
-                aplikacja oferuje natywne doświadczenie na wszystkich platformach.
-              </p>
-              <p>
-                Projekt został zbudowany w oparciu o Next.js 16 z wykorzystaniem App Router, co zapewnia 
-                server-side rendering, optymalizację obrazów i automatyczne code splitting. TypeScript gwarantuje 
-                bezpieczeństwo typów i lepszą jakość kodu.
-              </p>
-              <p>
-                Interfejs użytkownika został zaprojektowany z wykorzystaniem Tailwind CSS i Framer Motion, 
-                co pozwoliło na stworzenie responsywnego designu z płynnymi animacjami. Aplikacja jest w pełni 
-                zoptymalizowana pod kątem SEO z kompletnymi metadanymi, sitemap i robots.txt.
-              </p>
-              <p>
-                Projekt jest hostowany na platformie Vercel, co zapewnia błyskawiczne wdrożenia, globalny CDN 
-                i automatyczne skalowanie. Całość jest zarządzana przez Git, co umożliwia pełną kontrolę wersji 
-                i łatwą współpracę.
-              </p>
+              {t.projects.cards.portfolioPwa.detailPage?.aboutProject?.map((paragraph, index) => (
+                <p key={index}>{paragraph}</p>
+              ))}
             </div>
           </div>
         </motion.div>
