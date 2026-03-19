@@ -66,10 +66,10 @@ export function Contact() {
                     Email
                   </p>
                   <a
-                    href="mailto:andrzej@example.com"
+                    href="mailto:andrzejmich2@gmail.com"
                     className="text-foreground font-heading font-medium hover:text-mint transition-colors"
                   >
-                    andrzej@example.com
+                    andrzejmich2@gmail.com
                   </a>
                 </div>
               </div>
@@ -83,7 +83,7 @@ export function Contact() {
                     Lokalizacja
                   </p>
                   <p className="text-foreground font-heading font-medium">
-                    Polska / Praca zdalna
+                    Rüti, Szwajcaria
                   </p>
                 </div>
               </div>
@@ -107,14 +107,14 @@ export function Contact() {
             className="w-full h-[400px] lg:h-full min-h-[400px] rounded-3xl overflow-hidden border border-border shadow-xl bg-surface"
           >
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d156388.354385055!2d20.921112613044198!3d52.23306532087532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x471ecc669a869f01%3A0x72f0be2a88ead3fc!2sWarszawa!5e0!3m2!1spl!2spl!4v1709668482470!5m2!1spl!2spl"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d87178.69176378417!2d8.815610816912382!3d47.25884976735515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x479ab70fec44c9b9%3A0xc3fecaf215a77f3e!2zUsO8dGksIFN6d2FqY2FyaWE!5e0!3m2!1spl!2spl!4v1715000000000!5m2!1spl!2spl"
               width="100%"
               height="100%"
               style={{ border: 0, filter: "grayscale(1) invert(0.8) contrast(1.2)" }}
               allowFullScreen={false}
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Lokalizacja - Warszawa"
+              title="Lokalizacja - Rüti, Szwajcaria"
             ></iframe>
           </motion.div>
         </div>

@@ -24,81 +24,97 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  const handleNavClick = (href: string) => {
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    if (window.location.pathname !== "/") {
+      return; // Domyślne działanie linku zadziała (przekierowanie na stronę główną z kotwicą)
+    }
+    
+    e.preventDefault();
     setIsMenuOpen(false);
     const el = document.querySelector(href);
-    if (el) el.scrollIntoView({ behavior: "smooth" });
+    if (el) {
+      const top = el.getBoundingClientRect().top + window.scrollY - 80;
+      window.scrollTo({ top, behavior: "smooth" });
+    }
   };
 
   return (
     <header
-      className={cn(
-        "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
+      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? "bg-background/90 backdrop-blur-md border-b border-border"
-          : "bg-transparent"
-      )}
+          ? "bg-background/80 backdrop-blur-md border-b border-border py-4"
+          : "bg-transparent py-6"
+      }`}
     >
-      <nav className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
-        <Link
-          href="/"
-          className="font-heading font-bold text-xl text-foreground hover:text-mint transition-colors"
-        >
-          Andrzej Mich
-        </Link>
-
-        <ul className="hidden lg:flex items-center gap-8">
-          {navLinks.map((link) => (
-            <li key={link.href}>
-              <button
-                onClick={() => handleNavClick(link.href)}
-                className="text-sm text-muted hover:text-foreground transition-colors cursor-pointer font-body"
-              >
-                {link.label}
-              </button>
-            </li>
-          ))}
-        </ul>
-
-        <div className="hidden lg:flex">
-          <Button
-            size="default"
-            onClick={() => handleNavClick("#kontakt")}
-            className="font-heading font-semibold"
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="flex items-center justify-between">
+          {/* Logo */}
+          <Link
+            href="/"
+            className="font-heading font-bold text-2xl tracking-tight z-50"
+            onClick={() => setIsMenuOpen(false)}
           >
-            Darmowa wycena
-          </Button>
+            Andrzej Mich
+          </Link>
+
+          {/* Desktop Nav */}
+          <nav className="hidden lg:flex items-center gap-8">
+            <ul className="flex items-center gap-6">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={`/${link.href}`}
+                    onClick={(e) => handleNavClick(e, link.href)}
+                    className="text-sm font-heading font-medium text-muted hover:text-foreground transition-colors"
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+            <Link
+              href="/#kontakt"
+              onClick={(e) => handleNavClick(e, "#kontakt")}
+              className="bg-mint text-background px-5 py-2.5 rounded-lg text-sm font-heading font-semibold hover:bg-mint/90 transition-colors"
+            >
+              Darmowa wycena
+            </Link>
+          </nav>
+
+          {/* Mobile Menu Toggle */}
+          <button
+            className="lg:hidden z-50 text-foreground"
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            aria-label="Toggle menu"
+          >
+            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
         </div>
+      </div>
 
-        <button
-          className="lg:hidden text-muted hover:text-foreground transition-colors"
-          onClick={() => setIsMenuOpen(!isMenuOpen)}
-          aria-label="Toggle menu"
-        >
-          {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-        </button>
-      </nav>
-
+      {/* Mobile Nav */}
       {isMenuOpen && (
-        <div className="lg:hidden bg-surface border-b border-border">
-          <ul className="flex flex-col px-4 py-4 gap-4">
+        <div className="fixed inset-0 bg-background/95 backdrop-blur-sm lg:hidden z-40 flex flex-col items-center justify-center">
+          <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <li key={link.href}>
-                <button
-                  onClick={() => handleNavClick(link.href)}
-                  className="text-sm text-muted hover:text-foreground transition-colors w-full text-left py-2"
+                <Link
+                  href={`/${link.href}`}
+                  onClick={(e) => handleNavClick(e, link.href)}
+                  className="text-2xl font-heading font-medium text-foreground hover:text-mint transition-colors"
                 >
                   {link.label}
-                </button>
+                </Link>
               </li>
             ))}
             <li>
-              <Button
-                className="w-full font-heading font-semibold"
-                onClick={() => handleNavClick("#kontakt")}
+              <Link
+                href="/#kontakt"
+                onClick={(e) => handleNavClick(e, "#kontakt")}
+                className="mt-4 inline-block bg-mint text-background px-8 py-4 rounded-xl text-lg font-heading font-semibold"
               >
                 Darmowa wycena
-              </Button>
+              </Link>
             </li>
           </ul>
         </div>
