@@ -5,18 +5,22 @@ import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/components/lib/utils";
+import { useLanguage } from "@/contexts/LanguageContext";
+import { LanguageSwitcher } from "@/components/common/LanguageSwitcher";
 
-const navLinks = [
-  { label: "O mnie", href: "#o-mnie" },
-  { label: "Moje projekty", href: "#projekty" },
-  { label: "Produkty/Usługi", href: "#uslugi" },
-  { label: "Opinie klientów", href: "#opinie" },
-  { label: "Kontakt", href: "#kontakt" },
-];
 
 export function Navbar() {
+  const { t } = useLanguage();
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+
+  const navLinks = [
+    { label: t.nav.about, href: "#o-mnie" },
+    { label: t.nav.projects, href: "#projekty" },
+    { label: t.nav.skills, href: "#umiejetnosci" },
+    { label: t.nav.testimonials, href: "#opinie" },
+    { label: t.nav.contact, href: "#kontakt" },
+  ];
 
   useEffect(() => {
     const handleScroll = () => setIsScrolled(window.scrollY > 20);
@@ -58,7 +62,7 @@ export function Navbar() {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-8">
+          <nav className="hidden lg:flex items-center gap-4">
             <ul className="flex items-center gap-6">
               {navLinks.map((link) => (
                 <li key={link.href}>
@@ -72,12 +76,13 @@ export function Navbar() {
                 </li>
               ))}
             </ul>
+            <LanguageSwitcher />
             <Link
               href="/#kontakt"
               onClick={(e) => handleNavClick(e, "#kontakt")}
               className="bg-mint text-background px-5 py-2.5 rounded-lg text-sm font-heading font-semibold hover:bg-mint/90 transition-colors"
             >
-              Darmowa wycena
+              {t.contact.label}
             </Link>
           </nav>
 
@@ -95,6 +100,9 @@ export function Navbar() {
       {/* Mobile Nav */}
       {isMenuOpen && (
         <div className="fixed inset-0 bg-background/95 backdrop-blur-sm lg:hidden z-40 flex flex-col items-center justify-center">
+          <div className="absolute top-6 right-6">
+            <LanguageSwitcher />
+          </div>
           <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <li key={link.href}>
@@ -113,7 +121,7 @@ export function Navbar() {
                 onClick={(e) => handleNavClick(e, "#kontakt")}
                 className="mt-4 inline-block bg-mint text-background px-8 py-4 rounded-xl text-lg font-heading font-semibold"
               >
-                Darmowa wycena
+                {t.contact.label}
               </Link>
             </li>
           </ul>
