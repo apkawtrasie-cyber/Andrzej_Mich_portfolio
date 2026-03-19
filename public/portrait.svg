@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 720" width="480" height="720">
+  <rect width="480" height="720" fill="#0D1220"/>
+  <circle cx="240" cy="240" r="110" fill="#111827"/>
+  <path d="M60 580 Q60 420 240 420 Q420 420 420 580 L420 720 L60 720 Z" fill="#111827"/>
+  <circle cx="240" cy="220" r="70" fill="#1a2235"/>
+  <text x="240" y="680" text-anchor="middle" fill="#8892A4" font-family="system-ui,sans-serif" font-size="15">Wgraj portrait.jpg do /public</text>
+</svg>

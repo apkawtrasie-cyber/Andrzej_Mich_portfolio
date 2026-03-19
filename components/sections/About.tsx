@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { motion } from "framer-motion";
 import Image from "next/image";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
@@ -12,6 +13,7 @@ import {
   ShieldCheck,
   MessageSquare,
   TrendingUp,
+  User,
 } from "lucide-react";
 
 const techItems = [
@@ -55,6 +57,7 @@ const fadeUp = {
 
 export function About() {
   const { ref, isInView } = useScrollAnimation();
+  const [imgError, setImgError] = useState(false);
 
   return (
     <section id="o-mnie" ref={ref} className="overflow-hidden">
@@ -68,14 +71,27 @@ export function About() {
             animate={isInView ? "visible" : "hidden"}
             className="relative min-h-[420px] lg:min-h-0 bg-surface-2"
           >
-            <Image
-              src="/portrait.jpg"
-              alt="Andrzej Mich – portret"
-              fill
-              className="object-cover object-top"
-              loading="lazy"
-              sizes="(max-width: 1024px) 100vw, 50vw"
-            />
+            {!imgError ? (
+              <Image
+                src="/portrait.jpg"
+                alt="Andrzej Mich – portret"
+                fill
+                className="object-cover object-top"
+                loading="lazy"
+                sizes="(max-width: 1024px) 100vw, 50vw"
+                onError={() => setImgError(true)}
+              />
+            ) : (
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-4">
+                <div className="w-28 h-28 rounded-full bg-surface-3 flex items-center justify-center">
+                  <User size={44} className="text-muted" />
+                </div>
+                <p className="text-muted text-xs text-center px-6 leading-relaxed">
+                  Wgraj <span className="text-mint font-mono">portrait.jpg</span> do{" "}
+                  <span className="text-mint font-mono">/public</span>
+                </p>
+              </div>
+            )}
             {/* Mint badge in bottom-right corner of photo */}
             <div className="absolute bottom-8 right-8 w-16 h-16 bg-mint rounded-xl flex items-center justify-center shadow-2xl">
               <ShieldCheck size={28} className="text-background" />
