@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Github, Linkedin, Facebook, Mail, Phone, MapPin } from "lucide-react";
 
@@ -38,11 +39,13 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
           {/* Kolumna 1: O mnie */}
           <div className="space-y-4">
-            <Link
-              href="/"
-              className="font-heading font-bold text-3xl text-[#5E6AD2] hover:text-mint transition-colors"
-            >
-              Andrzej Mich
+            <Link href="/" className="inline-flex">
+              <Image
+                src="/logo_andrzej_mich.svg"
+                alt="Andrzej Mich"
+                width={160}
+                height={40}
+              />
             </Link>
             <p className="text-muted text-base leading-relaxed max-w-sm">
               {t.footer.description}
