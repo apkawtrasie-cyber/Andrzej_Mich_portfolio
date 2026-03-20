@@ -2,6 +2,7 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { Menu, X } from "lucide-react";
 import { cn } from "@/components/lib/utils";
@@ -68,10 +69,16 @@ export function Navbar() {
             {/* Logo */}
             <Link
               href="/"
-              className="font-heading font-bold text-2xl tracking-tight"
+              className="flex items-center"
               onClick={() => setIsMenuOpen(false)}
             >
-              Andrzej Mich
+              <Image
+                src="/logo_andrzej_mich.svg"
+                alt="Andrzej Mich"
+                width={160}
+                height={40}
+                priority
+              />
             </Link>
 
             {/* Desktop Nav */}
@@ -124,10 +131,16 @@ export function Navbar() {
           <div className="flex-shrink-0 border-b border-white/10 px-4 py-4 flex items-center justify-between">
             <Link
               href="/"
-              className="font-heading font-bold text-2xl tracking-tight text-white"
+              className="flex items-center"
               onClick={() => setIsMenuOpen(false)}
             >
-              Andrzej Mich
+              <Image
+                src="/logo_andrzej_mich.svg"
+                alt="Andrzej Mich"
+                width={160}
+                height={40}
+                priority
+              />
             </Link>
             <div className="flex items-center gap-3">
               <LanguageSwitcher />
