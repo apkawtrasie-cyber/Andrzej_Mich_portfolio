@@ -103,7 +103,32 @@ export function Navbar() {
       {/* Mobile Nav */}
       {isMenuOpen && (
         <div className="fixed inset-0 top-0 bg-background/95 backdrop-blur-sm lg:hidden z-[60] overflow-y-auto">
-          <div className="min-h-screen flex flex-col items-center justify-center py-20">
+          {/* Fixed header inside menu with close button */}
+          <div className="fixed top-0 left-0 right-0 z-[70] bg-background/80 backdrop-blur-md border-b border-border">
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
+              <div className="flex items-center justify-between">
+                <Link
+                  href="/"
+                  className="font-heading font-bold text-2xl tracking-tight"
+                  onClick={() => setIsMenuOpen(false)}
+                >
+                  Andrzej Mich
+                </Link>
+                <div className="flex items-center gap-3">
+                  <LanguageSwitcher />
+                  <button
+                    className="text-foreground"
+                    onClick={() => setIsMenuOpen(false)}
+                    aria-label="Close menu"
+                  >
+                    <X size={24} />
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+          {/* Menu content */}
+          <div className="min-h-screen flex flex-col items-center justify-center py-20 pt-24">
             <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <li key={link.href}>
