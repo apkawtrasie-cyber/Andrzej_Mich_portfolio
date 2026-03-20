@@ -75,7 +75,7 @@ export function Contact() {
                 </div>
               </div>
 
-              <div className="flex items-center gap-4">
+              <div className="flex items-start gap-4">
                 <div className="w-11 h-11 rounded-xl bg-mint/10 flex items-center justify-center flex-shrink-0">
                   <MapPin size={18} className="text-mint" />
                 </div>
@@ -85,6 +85,11 @@ export function Contact() {
                   </p>
                   <p className="text-foreground font-heading font-medium">
                     {t.contact.locationValue}
+                  </p>
+                  <p className="text-muted text-sm mt-1 leading-relaxed">
+                    Andrzej Mich<br />
+                    Unterwiesstrasse 41<br />
+                    8630 Rüti
                   </p>
                 </div>
               </div>
