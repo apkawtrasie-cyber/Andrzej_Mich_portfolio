@@ -139,8 +139,8 @@ export function Navbar() {
               </div>
             </div>
           </div>
-          {/* Menu content - scrollable */}
-          <div className="flex-1 overflow-y-auto flex flex-col items-center justify-center py-8">
+          {/* Menu content - no scroll */}
+          <div className="flex-1 flex flex-col items-center justify-center overflow-hidden">
             <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <li key={link.href}>
