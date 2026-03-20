@@ -22,13 +22,28 @@ const nextConfig: NextConfig = {
   async headers() {
     return [
       {
-        source: "/:path*",
+        source: "/(.*)",
         headers: [
           {
             key: "X-Robots-Tag",
             value: "index, follow",
           },
         ],
+      },
+    ];
+  },
+  async rewrites() {
+    return [
+      {
+        source: "/:path*",
+        has: [
+          {
+            type: "header",
+            key: "user-agent",
+            value: "(.*FacebookBot.*|.*facebookexternalhit.*)",
+          },
+        ],
+        destination: "/:path*",
       },
     ];
   },
