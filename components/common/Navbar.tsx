@@ -55,117 +55,113 @@ export function Navbar() {
   };
 
   return (
-    <header
-      className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
-        isScrolled
-          ? "bg-background/80 backdrop-blur-md border-b border-border py-4"
-          : "bg-transparent py-6"
-      }`}
-    >
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
-          {/* Logo */}
-          <Link
-            href="/"
-            className="font-heading font-bold text-2xl tracking-tight z-50"
-            onClick={() => setIsMenuOpen(false)}
-          >
-            Andrzej Mich
-          </Link>
-
-          {/* Desktop Nav */}
-          <nav className="hidden lg:flex items-center gap-4">
-            <ul className="flex items-center gap-6">
-              {navLinks.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={`/${link.href}`}
-                    onClick={(e) => handleNavClick(e, link.href)}
-                    className="text-sm font-heading font-medium text-muted hover:text-foreground transition-colors"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-            <LanguageSwitcher />
+    <>
+      <header
+        className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+          isScrolled
+            ? "bg-background/80 backdrop-blur-md border-b border-border py-4"
+            : "bg-transparent py-6"
+        }`}
+      >
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="flex items-center justify-between">
+            {/* Logo */}
             <Link
-              href="/#kontakt"
-              onClick={(e) => handleNavClick(e, "#kontakt")}
-              className="bg-mint text-background px-5 py-2.5 rounded-lg text-sm font-heading font-semibold hover:bg-mint/90 transition-colors"
+              href="/"
+              className="font-heading font-bold text-2xl tracking-tight"
+              onClick={() => setIsMenuOpen(false)}
             >
-              {t.contact.label}
+              Andrzej Mich
             </Link>
-          </nav>
 
-          {/* Mobile Menu Toggle and Language Switcher */}
-          <div className="lg:hidden flex items-center gap-3 z-50">
-            <LanguageSwitcher />
-            <button
-              className="text-foreground"
-              onClick={() => setIsMenuOpen(!isMenuOpen)}
-              aria-label="Toggle menu"
-            >
-              {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-            </button>
-          </div>
-        </div>
-      </div>
-
-      {/* Mobile Nav */}
-      {isMenuOpen && (
-        <div className="fixed inset-0 bg-background/95 backdrop-blur-sm lg:hidden z-[60] flex flex-col">
-          {/* Fixed header inside menu with close button */}
-          <div className="flex-shrink-0 bg-background/80 backdrop-blur-md border-b border-border">
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
-              <div className="flex items-center justify-between">
-                <Link
-                  href="/"
-                  className="font-heading font-bold text-2xl tracking-tight"
-                  onClick={() => setIsMenuOpen(false)}
-                >
-                  Andrzej Mich
-                </Link>
-                <div className="flex items-center gap-3">
-                  <LanguageSwitcher />
-                  <button
-                    className="text-foreground"
-                    onClick={() => setIsMenuOpen(false)}
-                    aria-label="Close menu"
-                  >
-                    <X size={24} />
-                  </button>
-                </div>
-              </div>
-            </div>
-          </div>
-          {/* Menu content - no scroll */}
-          <div className="flex-1 flex flex-col items-center justify-center overflow-hidden">
-            <ul className="flex flex-col items-center gap-8">
-            {navLinks.map((link) => (
-              <li key={link.href}>
-                <Link
-                  href={`/${link.href}`}
-                  onClick={(e) => handleNavClick(e, link.href)}
-                  className="text-2xl font-heading font-medium text-foreground hover:text-mint transition-colors"
-                >
-                  {link.label}
-                </Link>
-              </li>
-            ))}
-            <li>
+            {/* Desktop Nav */}
+            <nav className="hidden lg:flex items-center gap-4">
+              <ul className="flex items-center gap-6">
+                {navLinks.map((link) => (
+                  <li key={link.href}>
+                    <Link
+                      href={`/${link.href}`}
+                      onClick={(e) => handleNavClick(e, link.href)}
+                      className="text-sm font-heading font-medium text-muted hover:text-foreground transition-colors"
+                    >
+                      {link.label}
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              <LanguageSwitcher />
               <Link
                 href="/#kontakt"
                 onClick={(e) => handleNavClick(e, "#kontakt")}
-                className="mt-4 inline-block bg-mint text-background px-8 py-4 rounded-xl text-lg font-heading font-semibold"
+                className="bg-mint text-background px-5 py-2.5 rounded-lg text-sm font-heading font-semibold hover:bg-mint/90 transition-colors"
               >
                 {t.contact.label}
               </Link>
-            </li>
-          </ul>
+            </nav>
+
+            {/* Mobile Menu Toggle and Language Switcher */}
+            <div className="lg:hidden flex items-center gap-3">
+              <LanguageSwitcher />
+              <button
+                className="text-foreground"
+                onClick={() => setIsMenuOpen(!isMenuOpen)}
+                aria-label="Toggle menu"
+              >
+                {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+              </button>
+            </div>
+          </div>
+        </div>
+      </header>
+
+      {/* Mobile Nav - OUTSIDE header to avoid stacking context issues */}
+      {isMenuOpen && (
+        <div
+          className="fixed inset-0 lg:hidden z-[100] flex flex-col"
+          style={{ backgroundColor: '#0d0d0d' }}
+        >
+          {/* Header row inside menu */}
+          <div className="flex-shrink-0 border-b border-white/10 px-4 py-4 flex items-center justify-between">
+            <Link
+              href="/"
+              className="font-heading font-bold text-2xl tracking-tight text-white"
+              onClick={() => setIsMenuOpen(false)}
+            >
+              Andrzej Mich
+            </Link>
+            <div className="flex items-center gap-3">
+              <LanguageSwitcher />
+              <button
+                className="text-white"
+                onClick={() => setIsMenuOpen(false)}
+                aria-label="Close menu"
+              >
+                <X size={24} />
+              </button>
+            </div>
+          </div>
+          {/* Menu links */}
+          <div className="flex-1 flex flex-col items-center justify-center gap-6">
+            {navLinks.map((link) => (
+              <Link
+                key={link.href}
+                href={`/${link.href}`}
+                onClick={(e) => handleNavClick(e, link.href)}
+                className="text-2xl font-heading font-medium text-white hover:text-mint transition-colors"
+              >
+                {link.label}
+              </Link>
+            ))}
+            <Link
+              href="/#kontakt"
+              onClick={(e) => handleNavClick(e, "#kontakt")}
+              className="mt-2 inline-block bg-mint text-background px-8 py-3 rounded-lg text-lg font-heading font-semibold hover:bg-mint/90 transition-colors"
+            >
+              {t.contact.label}
+            </Link>
           </div>
         </div>
       )}
-    </header>
+    </>
   );
 }
