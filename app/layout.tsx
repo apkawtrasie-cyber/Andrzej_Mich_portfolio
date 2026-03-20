@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://andrzejmich.ch/portrait-v2.png",
+        url: "https://andrzejmich.ch/portrait-v2.jpg",
         width: 1200,
         height: 630,
         alt: "Andrzej Mich – Full-Stack & Mobile Developer",
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Andrzej Mich – Full-Stack & Mobile Developer",
     description: "Nowoczesne rozwiązania dla Twojego biznesu. Projektuję i wdrażam aplikacje webowe oraz mobilne.",
-    images: ["https://andrzejmich.ch/portrait-v2.png"],
+    images: ["https://andrzejmich.ch/portrait-v2.jpg"],
   },
   robots: {
     index: true,
