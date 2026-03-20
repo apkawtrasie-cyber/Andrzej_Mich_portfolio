@@ -102,7 +102,7 @@ export function Navbar() {
 
       {/* Mobile Nav */}
       {isMenuOpen && (
-        <div className="fixed inset-0 top-0 bg-background/95 backdrop-blur-sm lg:hidden z-40 overflow-y-auto">
+        <div className="fixed inset-0 top-0 bg-background/95 backdrop-blur-sm lg:hidden z-[60] overflow-y-auto">
           <div className="min-h-screen flex flex-col items-center justify-center py-20">
             <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
