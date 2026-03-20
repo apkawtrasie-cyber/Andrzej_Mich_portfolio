@@ -28,6 +28,18 @@ export function Navbar() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
+  // Prevent body scroll when mobile menu is open
+  useEffect(() => {
+    if (isMenuOpen) {
+      document.body.style.overflow = 'hidden';
+    } else {
+      document.body.style.overflow = 'unset';
+    }
+    return () => {
+      document.body.style.overflow = 'unset';
+    };
+  }, [isMenuOpen]);
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
     if (window.location.pathname !== "/") {
       return; // Domyślne działanie linku zadziała (przekierowanie na stronę główną z kotwicą)
@@ -102,9 +114,9 @@ export function Navbar() {
 
       {/* Mobile Nav */}
       {isMenuOpen && (
-        <div className="fixed inset-0 top-0 bg-background/95 backdrop-blur-sm lg:hidden z-[60] overflow-y-auto">
+        <div className="fixed inset-0 bg-background/95 backdrop-blur-sm lg:hidden z-[60] flex flex-col">
           {/* Fixed header inside menu with close button */}
-          <div className="fixed top-0 left-0 right-0 z-[70] bg-background/80 backdrop-blur-md border-b border-border">
+          <div className="flex-shrink-0 bg-background/80 backdrop-blur-md border-b border-border">
             <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-4">
               <div className="flex items-center justify-between">
                 <Link
@@ -127,8 +139,8 @@ export function Navbar() {
               </div>
             </div>
           </div>
-          {/* Menu content */}
-          <div className="min-h-screen flex flex-col items-center justify-center py-20 pt-24">
+          {/* Menu content - scrollable */}
+          <div className="flex-1 overflow-y-auto flex flex-col items-center justify-center py-8">
             <ul className="flex flex-col items-center gap-8">
             {navLinks.map((link) => (
               <li key={link.href}>
