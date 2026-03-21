@@ -64,20 +64,14 @@ export function Hero() {
               {t.hero.badge}
             </motion.p>
 
-            <motion.h1
-              custom={1}
-              variants={fadeUp}
-              initial="hidden"
-              animate={isInView ? "visible" : "hidden"}
-              className="font-heading font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] mb-6"
-            >
+            <h1 className="font-heading font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] mb-6 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-150 fill-mode-both">
               {t.hero.heading1}
               <br />
               {t.hero.heading2}{" "}
               <span className="text-mint">{t.hero.heading3}</span>
               <br />
               {t.hero.heading4}
-            </motion.h1>
+            </h1>
 
             <motion.p
               custom={2}
