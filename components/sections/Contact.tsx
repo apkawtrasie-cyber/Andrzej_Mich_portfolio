@@ -7,7 +7,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useContactForm } from "@/hooks/useContactForm";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Mail, MapPin, Send, CheckCircle, AlertCircle } from "lucide-react";
+import { Mail, Phone, MapPin, Send, CheckCircle, AlertCircle } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -74,6 +74,23 @@ export function Contact() {
                     className="text-foreground font-heading font-medium hover:text-mint transition-colors"
                   >
                     {t.contact.emailValue}
+                  </a>
+                </div>
+              </div>
+
+              <div className="flex items-center gap-4">
+                <div className="w-11 h-11 rounded-xl bg-mint/10 flex items-center justify-center flex-shrink-0">
+                  <Phone size={18} className="text-mint" />
+                </div>
+                <div>
+                  <p className="text-muted text-xs uppercase tracking-widest font-heading mb-0.5">
+                    {t.contact.info.phone}
+                  </p>
+                  <a
+                    href={`tel:${t.contact.phoneValue.replace(/\s+/g, '')}`}
+                    className="text-foreground font-heading font-medium hover:text-mint transition-colors"
+                  >
+                    {t.contact.phoneValue}
                   </a>
                 </div>
               </div>
