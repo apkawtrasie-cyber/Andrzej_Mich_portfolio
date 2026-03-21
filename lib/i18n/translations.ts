@@ -229,6 +229,13 @@ export const translations = {
       rights: 'Wszelkie prawa zastrzeżone.',
       privacy: 'Polityka Prywatności',
       terms: 'Regulamin',
+      legal: 'Informacje prawne',
+    },
+    cookies: {
+      title: 'Używamy plików cookies',
+      description: 'Ta strona korzysta z plików cookies, aby zapewnić najlepszą jakość korzystania z naszej witryny. Używamy ich w celach analitycznych oraz do personalizacji treści. Dalsze korzystanie ze strony oznacza wyrażenie zgody na ich użycie zgodnie z naszą',
+      policyLink: 'Polityką Prywatności',
+      accept: 'Rozumiem i akceptuję',
     },
     privacyPage: {
       backToHome: 'Wróć na stronę główną',
@@ -289,7 +296,7 @@ export const translations = {
         usage: {
           title: '3. Zasady korzystania',
           content: [
-            'Użytkownik zobowiązany jest do korzystania z Serwisu w sposób zgodny z obowiązującym prawem, zasadami wspóżycia społecznego oraz dobrymi obyczajami.',
+            'Użytkownik zobowiązany jest do korzystania z Serwisu w sposób zgodny z obowiązującym prawem, zasadami współżycia społecznego oraz dobrymi obyczajami.',
             'Zakazane jest dostarczanie przez Użytkownika treści o charakterze bezprawnym, w tym rozsylanie spamu przez formularz kontaktowy.'
           ]
         },
@@ -510,6 +517,13 @@ export const translations = {
       rights: 'Alle Rechte vorbehalten.',
       privacy: 'Datenschutz',
       terms: 'AGB',
+      legal: 'Rechtliche Informationen',
+    },
+    cookies: {
+      title: 'Wir verwenden Cookies',
+      description: 'Diese Website verwendet Cookies, um Ihnen die bestmögliche Nutzererfahrung zu bieten. Wir verwenden sie zu Analysezwecken und zur Personalisierung von Inhalten. Durch die weitere Nutzung der Website stimmen Sie der Verwendung von Cookies gemäß unserer',
+      policyLink: 'Datenschutzerklärung zu',
+      accept: 'Ich verstehe und akzeptiere',
     },
     privacyPage: {
       backToHome: 'Zurück zur Startseite',
@@ -791,6 +805,13 @@ export const translations = {
       rights: 'All rights reserved.',
       privacy: 'Privacy Policy',
       terms: 'Terms of Service',
+      legal: 'Legal Information',
+    },
+    cookies: {
+      title: 'We use cookies',
+      description: 'This website uses cookies to provide you with the best possible user experience. We use them for analytical purposes and to personalize content. By continuing to use the website, you consent to their use in accordance with our',
+      policyLink: 'Privacy Policy',
+      accept: 'I understand and accept',
     },
     privacyPage: {
       backToHome: 'Back to home',
@@ -973,7 +994,7 @@ export const translations = {
               }
             ],
             aboutProject: [
-              'Portfolio PWA è un\'applicazione web moderna progettata per massime prestazioni ed eccellente esperienza utente. Utilizzando le più recenti funzionalità Progressive Web App, l\'applicazione offre un\'esperienza native su tutte le piattaforme.',
+              'Portfolio PWA è un\'applicazione web moderna progettata per massime prestazioni ed eccellente esperienza utente. Utilizzando le più recenti funzionalità Progressive Web App, l\'applicazione offre un\'esperienza nativa su tutte le piattaforme.',
               'Il progetto è stato costruito utilizzando Next.js 16 con App Router, che fornisce server-side rendering, ottimizzazione delle immagini e code splitting automatico. TypeScript garantisce sicurezza dei tipi e migliore qualità del codice.',
               'L\'interfaccia utente è stata progettata utilizzando Tailwind CSS e Framer Motion, che hanno permesso di creare un design responsive con animazioni fluide. L\'applicazione è completamente ottimizzata per SEO con metadati completi, sitemap e robots.txt.',
               'Il progetto è ospitato sulla piattaforma Vercel, che garantisce distribuzioni fulminee, CDN globale e scalabilità automatica. Tutto è gestito tramite Git, consentendo il pieno controllo delle versioni e una facile collaborazione.'
@@ -1072,6 +1093,13 @@ export const translations = {
       rights: 'Tutti i diritti riservati.',
       privacy: 'Privacy Policy',
       terms: 'Termini di Servizio',
+      legal: 'Informazioni legali',
+    },
+    cookies: {
+      title: 'Utilizziamo i cookie',
+      description: 'Questo sito utilizza i cookie per offrirti la migliore esperienza sul nostro sito web. Li utilizziamo per scopi analitici e per personalizzare i contenuti. Continuando a utilizzare il sito, acconsenti al loro utilizzo in conformità con la nostra',
+      policyLink: 'Informativa sulla privacy',
+      accept: 'Capisco e accetto',
     },
     privacyPage: {
       backToHome: 'Torna alla home',
@@ -1353,6 +1381,13 @@ export const translations = {
       rights: 'Tous droits réservés.',
       privacy: 'Politique de Confidentialité',
       terms: 'Conditions d\'Utilisation',
+      legal: 'Informations légales',
+    },
+    cookies: {
+      title: 'Nous utilisons des cookies',
+      description: 'Ce site web utilise des cookies pour vous garantir la meilleure expérience sur notre site web. Nous les utilisons à des fins analytiques et pour personnaliser le contenu. En continuant à utiliser le site, vous consentez à leur utilisation conformément à notre',
+      policyLink: 'Politique de confidentialité',
+      accept: 'Je comprends et j\'accepte',
     },
     privacyPage: {
       backToHome: 'Retour à l\'accueil',

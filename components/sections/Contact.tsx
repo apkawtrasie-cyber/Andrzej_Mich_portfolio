@@ -24,8 +24,11 @@ export function Contact() {
   const { formData, state, handleChange, handleSubmit } = useContactForm();
 
   return (
-    <section id="kontakt" ref={ref} className="py-24 lg:py-32 bg-surface/30">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="kontakt" ref={ref} className="py-24 lg:py-32 relative overflow-hidden bg-surface/30">
+      <div className="absolute inset-0 pointer-events-none">
+        <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-mint/5 rounded-full blur-[130px] -translate-x-1/2 translate-y-1/4" />
+      </div>
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.p
           custom={0}
           variants={fadeUp}
