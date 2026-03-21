@@ -42,7 +42,7 @@ export function Testimonials() {
   return (
     <section id="opinie" ref={ref} className="py-24 lg:py-32 relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-0 right-1/4 w-[400px] h-[400px] bg-mint/5 rounded-full blur-[120px]" />
+        <div className="absolute top-1/2 left-1/2 w-[800px] h-[800px] bg-blue-900/10 rounded-full blur-[180px] -translate-x-1/2 -translate-y-1/2" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.p

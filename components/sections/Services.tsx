@@ -54,7 +54,7 @@ export function Services() {
   return (
     <section id="umiejetnosci" ref={ref} className="py-24 lg:py-32 bg-surface/30 relative overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 w-[600px] h-[600px] bg-mint/5 rounded-full blur-[150px] -translate-x-1/2 -translate-y-1/2" />
+        <div className="absolute top-1/2 left-1/2 w-[1000px] h-[1000px] bg-mint/5 rounded-full blur-[200px] -translate-x-1/2 -translate-y-1/2" />
       </div>
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <motion.p
