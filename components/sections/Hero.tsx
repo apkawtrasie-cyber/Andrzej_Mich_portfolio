@@ -168,7 +168,7 @@ export function Hero() {
                         {bar.value}%
                       </span>
                     </div>
-                    <Progress value={isInView ? bar.value : 0} />
+                    <Progress value={isInView ? bar.value : 0} aria-label={bar.label} />
                   </div>
                 ))}
               </div>
