@@ -1,6 +1,9 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  experimental: {
+    optimizeCss: true,
+  },
   allowedDevOrigins: ["127.0.0.1", "localhost"],
   eslint: {
     // Uwaga: Ignorujemy błędy podczas buildu, by wymusić deploy na Vercelu
