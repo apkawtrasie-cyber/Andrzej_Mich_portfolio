@@ -8,4 +8,4 @@ export const languages = {
 
 export type Language = keyof typeof languages;
 
-export const defaultLanguage: Language = 'pl';
+export const defaultLanguage: Language = 'de';

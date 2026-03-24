@@ -17,8 +17,20 @@ export function LanguageProvider({ children }: { children: React.ReactNode }) {
 
   useEffect(() => {
     const savedLanguage = localStorage.getItem('language') as Language;
+    
     if (savedLanguage && translations[savedLanguage]) {
       setLanguageState(savedLanguage);
+    } else {
+      // Auto-detect browser language if no language is saved in localStorage
+      const browserLang = navigator.language.split('-')[0] as Language;
+      if (translations[browserLang]) {
+        setLanguageState(browserLang);
+        localStorage.setItem('language', browserLang);
+      } else {
+        // Fallback to defaultLanguage (de) if browser language is not supported
+        setLanguageState(defaultLanguage);
+        localStorage.setItem('language', defaultLanguage);
+      }
     }
   }, []);
 
