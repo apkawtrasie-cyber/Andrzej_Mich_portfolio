@@ -6,7 +6,7 @@ import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ExternalLink } from "lucide-react";
+import { ExternalLink, ArrowRight } from "lucide-react";
 
 
 const fadeUp = {
@@ -92,7 +92,7 @@ export function Projects() {
           {t.projects.description}
         </motion.p>
 
-        <div className="grid md:grid-cols-2 gap-6">
+        <div className="grid md:grid-cols-2 gap-6 mb-12">
           {projects.map((project, i) => (
             <Link key={project.title} href={project.link}>
               <motion.div
@@ -140,6 +140,22 @@ export function Projects() {
             </Link>
           ))}
         </div>
+
+        <motion.div
+          custom={projects.length + 3}
+          variants={fadeUp}
+          initial="hidden"
+          animate={isInView ? "visible" : "hidden"}
+          className="flex justify-center"
+        >
+          <Link
+            href="/projekty"
+            className="inline-flex items-center gap-2 px-8 py-4 bg-surface hover:bg-mint/10 border border-border hover:border-mint/30 rounded-xl text-foreground font-heading font-medium transition-all duration-300 group"
+          >
+            {t.projects.seeMore || "Zobacz więcej projektów"}
+            <ArrowRight className="w-5 h-5 text-mint group-hover:translate-x-1 transition-transform" />
+          </Link>
+        </motion.div>
       </div>
     </section>
   );

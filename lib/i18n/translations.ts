@@ -87,6 +87,9 @@ export const translations = {
       keyFeatures: 'Kluczowe Funkcjonalności',
       techStack: 'Stack Technologiczny',
       aboutProject: 'O Projekcie',
+      seeMore: 'Zobacz więcej projektów',
+      allProjectsTitle: 'Wszystkie Projekty',
+      allProjectsDescription: 'Poznaj pełne portfolio moich realizacji i projektów.',
       cards: {
         portfolioPwa: {
           title: 'Portfolio PWA',
@@ -197,6 +200,27 @@ export const translations = {
               'Platforma składa się z dwóch głównych aplikacji: aplikacji webowej dla klientów oraz panelu administracyjnego dla właściciela praktyki. Obie aplikacje współdzielą wspólne komponenty UI i logikę biznesową, co zapewnia spójność i ułatwia rozwój. System rezerwacji został zintegrowany z Supabase, oferując zarządzanie terminami w czasie rzeczywistym.',
               'Design platformy został starannie dopracowany z wykorzystaniem dedykowanej palety kolorów Sana Balance (Cream, Beige, Brown, Gold), tworząc elegancki i kojący wygląd odpowiadający charakterowi praktyki masażu. Wykorzystanie Tailwind CSS i Radix UI zapewnia responsywność i dostępność na wszystkich urządzeniach.',
               'Projekt wykorzystuje najnowsze technologie: Next.js 16 z App Router, TypeScript dla bezpieczeństwa typów, TanStack Query dla zarządzania stanem serwera oraz Supabase jako backend. Architektura monorepo z Turborepo umożliwia szybkie buildy i efektywne współdzielenie kodu między aplikacjami.'
+            ]
+          }
+        },
+        vulkanizacja: {
+          title: 'Vulkanizacja Precision',
+          description: 'Profesjonalny serwis ogumienia dla wymagających. Nowoczesna wizytówka z zaawansowanym systemem rezerwacji online.',
+          detailPage: {
+            fullDescription: 'Profesjonalna strona internetowa dla serwisu ogumienia "Vulkanizacja Precision". Projekt został stworzony z myślą o klientach wymagających najwyższej jakości usług. Serwis oferuje intuicyjny system rezerwacji online, ułatwiający umawianie wizyt na usługi takie jak kalibracja, wyważanie i dobór opon na poziomie inżynieryjnym.',
+            features: [
+              { title: 'System Rezerwacji', description: 'Zintegrowany system rezerwacji online pozwalający na łatwe i szybkie umawianie wizyt' },
+              { title: 'Prezentacja Oferty', description: 'Szczegółowy opis usług w tym kalibracji, wyważania i doboru opon' },
+              { title: 'Cennik Usług', description: 'Przejrzysty i łatwy w nawigacji cennik oferowanych usług wulkanizacyjnych' },
+              { title: 'Responsywność', description: 'Pełne dostosowanie do urządzeń mobilnych dla wygody klientów w trasie' },
+              { title: 'Tryb Ciemny/Jasny', description: 'Wbudowana obsługa motywów light/dark dostosowująca się do preferencji użytkownika' },
+              { title: 'Nowoczesny Design', description: 'Minimalistyczny, inżynieryjny interfejs budujący zaufanie i profesjonalny wizerunek' }
+            ],
+            aboutProject: [
+              'Vulkanizacja Precision to projekt nowoczesnej wizytówki internetowej dla profesjonalnego serwisu ogumienia. Głównym celem było stworzenie platformy, która odzwierciedla inżynieryjne i precyzyjne podejście firmy do oferowanych usług.',
+              'Kluczowym elementem strony jest zintegrowany system rezerwacji, który automatyzuje proces umawiania wizyt i pozwala klientom na wygodne wybranie dogodnego terminu z dowolnego urządzenia.',
+              'Projekt wyróżnia się nowoczesnym, minimalistycznym designem z obsługą trybu ciemnego i jasnego. Interfejs został zaprojektowany tak, aby był maksymalnie czytelny i intuicyjny, co jest kluczowe dla klientów poszukujących szybkiej pomocy lub informacji o usługach.',
+              'Technologicznie strona została zbudowana w oparciu o najnowsze standardy webowe, zapewniając błyskawiczne ładowanie i doskonałe wyniki w testach wydajnościowych (Core Web Vitals), co przekłada się na lepsze pozycjonowanie w wyszukiwarkach.'
             ]
           }
         },
@@ -393,6 +417,9 @@ export const translations = {
       keyFeatures: 'Hauptfunktionen',
       techStack: 'Technologie-Stack',
       aboutProject: 'Über das Projekt',
+      seeMore: 'Weitere Projekte ansehen',
+      allProjectsTitle: 'Alle Projekte',
+      allProjectsDescription: 'Entdecken Sie mein vollständiges Portfolio an Realisierungen und Projekten.',
       cards: {
         portfolioPwa: {
           title: 'Portfolio PWA',
@@ -485,6 +512,27 @@ export const translations = {
               'Die Plattform besteht aus zwei Hauptanwendungen: einer Webanwendung für Kunden und einem Admin-Panel für den Praxisinhaber. Beide Anwendungen teilen gemeinsame UI-Komponenten und Geschäftslogik, was Konsistenz gewährleistet und die Entwicklung erleichtert. Das Buchungssystem wurde mit Supabase integriert und bietet Echtzeit-Terminverwaltung.',
               'Das Design der Plattform wurde sorgfältig mit der dedizierten Sana Balance-Farbpalette (Cream, Beige, Brown, Gold) ausgearbeitet und schafft ein elegantes und beruhigendes Erscheinungsbild, das dem Charakter der Massagepraxis entspricht. Die Verwendung von Tailwind CSS und Radix UI gewährleistet Responsivität und Zugänglichkeit auf allen Geräten.',
               'Das Projekt nutzt die neuesten Technologien: Next.js 16 mit App Router, TypeScript für Typsicherheit, TanStack Query für Server-State-Management und Supabase als Backend. Die Monorepo-Architektur mit Turborepo ermöglicht schnelle Builds und effizientes Code-Sharing zwischen Anwendungen.'
+            ]
+          }
+        },
+        vulkanizacja: {
+          title: 'Vulkanizacja Precision',
+          description: 'Professioneller Reifenservice für Anspruchsvolle. Moderne Website mit einem fortschrittlichen Online-Buchungssystem.',
+          detailPage: {
+            fullDescription: 'Professionelle Website für den Reifenservice "Vulkanizacja Precision". Das Projekt wurde für Kunden entwickelt, die höchste Servicequalität erwarten. Die Website bietet ein intuitives Online-Buchungssystem, das die Terminvereinbarung für Dienstleistungen wie Kalibrierung, Auswuchten und Reifenauswahl auf technischem Niveau erleichtert.',
+            features: [
+              { title: 'Buchungssystem', description: 'Integriertes Online-Buchungssystem für einfache und schnelle Terminvereinbarungen' },
+              { title: 'Angebotspräsentation', description: 'Detaillierte Beschreibung der Dienstleistungen einschließlich Kalibrierung, Auswuchten und Reifenauswahl' },
+              { title: 'Preisliste', description: 'Transparente und leicht zu navigierende Preisliste der angebotenen Vulkanisierungsdienste' },
+              { title: 'Responsivität', description: 'Vollständige Anpassung an mobile Geräte für den Komfort der Kunden unterwegs' },
+              { title: 'Dark/Light Mode', description: 'Eingebaute Unterstützung für helle und dunkle Themes, die sich an die Benutzerpräferenzen anpassen' },
+              { title: 'Modernes Design', description: 'Minimalistisches, technisches Interface, das Vertrauen und ein professionelles Image aufbaut' }
+            ],
+            aboutProject: [
+              'Vulkanizacja Precision ist ein modernes Website-Projekt für einen professionellen Reifenservice. Das Hauptziel war es, eine Plattform zu schaffen, die den technischen und präzisen Ansatz des Unternehmens bei den angebotenen Dienstleistungen widerspiegelt.',
+              'Ein Schlüsselelement der Website ist das integrierte Buchungssystem, das den Terminvereinbarungsprozess automatisiert und es Kunden ermöglicht, bequem von jedem Gerät aus einen passenden Termin zu wählen.',
+              'Das Projekt zeichnet sich durch ein modernes, minimalistisches Design mit Unterstützung für den Dark- und Light-Mode aus. Die Benutzeroberfläche wurde so gestaltet, dass sie maximal lesbar und intuitiv ist, was für Kunden, die schnelle Hilfe oder Informationen zu Dienstleistungen suchen, entscheidend ist.',
+              'Technologisch wurde die Website auf Basis der neuesten Web-Standards erstellt, was ein blitzschnelles Laden und hervorragende Ergebnisse in Leistungstests (Core Web Vitals) gewährleistet, was sich in einer besseren Suchmaschinenoptimierung niederschlägt.'
             ]
           }
         },
@@ -681,6 +729,9 @@ export const translations = {
       keyFeatures: 'Key Features',
       techStack: 'Tech Stack',
       aboutProject: 'About the Project',
+      seeMore: 'See more projects',
+      allProjectsTitle: 'All Projects',
+      allProjectsDescription: 'Explore the full portfolio of my realizations and projects.',
       cards: {
         portfolioPwa: {
           title: 'Portfolio PWA',
@@ -773,6 +824,27 @@ export const translations = {
               'The platform consists of two main applications: a web application for clients and an admin panel for the practice owner. Both applications share common UI components and business logic, ensuring consistency and facilitating development. The booking system was integrated with Supabase, offering real-time appointment management.',
               'The platform design was carefully crafted using the dedicated Sana Balance color palette (Cream, Beige, Brown, Gold), creating an elegant and soothing look matching the massage practice character. Using Tailwind CSS and Radix UI ensures responsiveness and accessibility on all devices.',
               'The project uses the latest technologies: Next.js 16 with App Router, TypeScript for type safety, TanStack Query for server state management, and Supabase as backend. Monorepo architecture with Turborepo enables fast builds and efficient code sharing between applications.'
+            ]
+          }
+        },
+        vulkanizacja: {
+          title: 'Vulkanizacja Precision',
+          description: 'Professional tire service for the demanding. A modern website with an advanced online booking system.',
+          detailPage: {
+            fullDescription: 'A professional website for the "Vulkanizacja Precision" tire service. The project was created for customers demanding the highest quality of service. The website offers an intuitive online booking system, facilitating appointments for services such as calibration, balancing, and tire selection at an engineering level.',
+            features: [
+              { title: 'Booking System', description: 'Integrated online booking system allowing for easy and quick appointments' },
+              { title: 'Offer Presentation', description: 'Detailed description of services including calibration, balancing, and tire selection' },
+              { title: 'Price List', description: 'Transparent and easy-to-navigate price list of offered vulcanization services' },
+              { title: 'Responsiveness', description: 'Full adaptation to mobile devices for the convenience of customers on the road' },
+              { title: 'Dark/Light Mode', description: 'Built-in support for light/dark themes adapting to user preferences' },
+              { title: 'Modern Design', description: 'Minimalist, engineering interface building trust and a professional image' }
+            ],
+            aboutProject: [
+              'Vulkanizacja Precision is a modern business card website project for a professional tire service. The main goal was to create a platform that reflects the company\'s engineering and precise approach to the services offered.',
+              'A key element of the website is the integrated booking system, which automates the appointment scheduling process and allows customers to conveniently choose a suitable time from any device.',
+              'The project stands out with a modern, minimalist design with support for dark and light modes. The interface was designed to be as readable and intuitive as possible, which is crucial for customers looking for quick help or information about services.',
+              'Technologically, the website was built based on the latest web standards, ensuring lightning-fast loading and excellent results in performance tests (Core Web Vitals), which translates into better SEO positioning.'
             ]
           }
         },
@@ -969,6 +1041,9 @@ export const translations = {
       keyFeatures: 'Caratteristiche Principali',
       techStack: 'Stack Tecnologico',
       aboutProject: 'Sul Progetto',
+      seeMore: 'Vedi altri progetti',
+      allProjectsTitle: 'Tutti i Progetti',
+      allProjectsDescription: 'Esplora il portafoglio completo delle mie realizzazioni e progetti.',
       cards: {
         portfolioPwa: {
           title: 'Portfolio PWA',
@@ -1061,6 +1136,27 @@ export const translations = {
               'La piattaforma è composta da due applicazioni principali: un\'applicazione web per i clienti e un pannello admin per il proprietario della pratica. Entrambe le applicazioni condividono componenti UI comuni e logica di business, garantendo coerenza e facilitando lo sviluppo. Il sistema di prenotazione è stato integrato con Supabase, offrendo gestione degli appuntamenti in tempo reale.',
               'Il design della piattaforma è stato accuratamente elaborato utilizzando la palette di colori dedicata Sana Balance (Cream, Beige, Brown, Gold), creando un aspetto elegante e rilassante che corrisponde al carattere della pratica di massaggio. L\'uso di Tailwind CSS e Radix UI garantisce responsività e accessibilità su tutti i dispositivi.',
               'Il progetto utilizza le tecnologie più recenti: Next.js 16 con App Router, TypeScript per la sicurezza dei tipi, TanStack Query per la gestione dello stato del server e Supabase come backend. L\'architettura monorepo con Turborepo consente build veloci e condivisione efficiente del codice tra le applicazioni.'
+            ]
+          }
+        },
+        vulkanizacja: {
+          title: 'Vulkanizacja Precision',
+          description: 'Servizio pneumatici professionale per i più esigenti. Un sito web moderno con un sistema avanzato di prenotazione online.',
+          detailPage: {
+            fullDescription: 'Un sito web professionale per il servizio pneumatici "Vulkanizacja Precision". Il progetto è stato creato per i clienti che richiedono la massima qualità del servizio. Il sito offre un intuitivo sistema di prenotazione online, facilitando gli appuntamenti per servizi come calibrazione, equilibratura e selezione degli pneumatici a livello ingegneristico.',
+            features: [
+              { title: 'Sistema di Prenotazione', description: 'Sistema di prenotazione online integrato che consente appuntamenti facili e veloci' },
+              { title: 'Presentazione dell\'Offerta', description: 'Descrizione dettagliata dei servizi tra cui calibrazione, equilibratura e selezione degli pneumatici' },
+              { title: 'Listino Prezzi', description: 'Listino prezzi trasparente e facile da navigare dei servizi di vulcanizzazione offerti' },
+              { title: 'Reattività', description: 'Pieno adattamento ai dispositivi mobili per la comodità dei clienti in viaggio' },
+              { title: 'Modalità Chiara/Scura', description: 'Supporto integrato per temi chiari/scuri che si adattano alle preferenze dell\'utente' },
+              { title: 'Design Moderno', description: 'Interfaccia minimalista e ingegneristica che crea fiducia e un\'immagine professionale' }
+            ],
+            aboutProject: [
+              'Vulkanizacja Precision è un progetto di un moderno sito web biglietto da visita per un servizio pneumatici professionale. L\'obiettivo principale era creare una piattaforma che riflettesse l\'approccio ingegneristico e preciso dell\'azienda ai servizi offerti.',
+              'Un elemento chiave del sito è il sistema di prenotazione integrato, che automatizza il processo di pianificazione degli appuntamenti e consente ai clienti di scegliere comodamente un orario adatto da qualsiasi dispositivo.',
+              'Il progetto si distingue per un design moderno e minimalista con supporto per le modalità chiara e scura. L\'interfaccia è stata progettata per essere il più leggibile e intuitiva possibile, il che è fondamentale per i clienti alla ricerca di un aiuto rapido o di informazioni sui servizi.',
+              'Tecnologicamente, il sito web è stato costruito sulla base dei più recenti standard web, garantendo un caricamento fulmineo e risultati eccellenti nei test sulle prestazioni (Core Web Vitals), che si traducono in un migliore posizionamento SEO.'
             ]
           }
         },
@@ -1257,6 +1353,9 @@ export const translations = {
       keyFeatures: 'Fonctionnalités Clés',
       techStack: 'Stack Technologique',
       aboutProject: 'À Propos du Projet',
+      seeMore: 'Voir plus de projets',
+      allProjectsTitle: 'Tous les Projets',
+      allProjectsDescription: 'Découvrez le portfolio complet de mes réalisations et projets.',
       cards: {
         portfolioPwa: {
           title: 'Portfolio PWA',
@@ -1349,6 +1448,27 @@ export const translations = {
               'La plateforme se compose de deux applications principales: une application web pour les clients et un panneau admin pour le propriétaire de la pratique. Les deux applications partagent des composants UI communs et une logique métier, garantissant la cohérence et facilitant le développement. Le système de réservation a été intégré avec Supabase, offrant une gestion des rendez-vous en temps réel.',
               'Le design de la plateforme a été soigneusement élaboré en utilisant la palette de couleurs dédiée Sana Balance (Cream, Beige, Brown, Gold), créant un aspect élégant et apaisant correspondant au caractère de la pratique de massage. L\'utilisation de Tailwind CSS et Radix UI garantit la responsivité et l\'accessibilité sur tous les appareils.',
               'Le projet utilise les dernières technologies: Next.js 16 avec App Router, TypeScript pour la sécurité des types, TanStack Query pour la gestion de l\'état du serveur et Supabase comme backend. L\'architecture monorepo avec Turborepo permet des builds rapides et un partage efficace du code entre les applications.'
+            ]
+          }
+        },
+        vulkanizacja: {
+          title: 'Vulkanizacja Precision',
+          description: 'Service de pneus professionnel pour les plus exigeants. Un site web moderne avec un système de réservation en ligne avancé.',
+          detailPage: {
+            fullDescription: 'Un site web professionnel pour le service de pneus "Vulkanizacja Precision". Le projet a été créé pour les clients exigeant la plus haute qualité de service. Le site propose un système de réservation en ligne intuitif, facilitant la prise de rendez-vous pour des services tels que l\'étalonnage, l\'équilibrage et la sélection de pneus à un niveau technique.',
+            features: [
+              { title: 'Système de Réservation', description: 'Système de réservation en ligne intégré permettant une prise de rendez-vous facile et rapide' },
+              { title: 'Présentation de l\'Offre', description: 'Description détaillée des services incluant l\'étalonnage, l\'équilibrage et la sélection des pneus' },
+              { title: 'Liste de Prix', description: 'Liste de prix transparente et facile à naviguer des services de vulcanisation proposés' },
+              { title: 'Réactivité', description: 'Adaptation complète aux appareils mobiles pour le confort des clients en déplacement' },
+              { title: 'Mode Sombre/Clair', description: 'Prise en charge intégrée des thèmes clairs/sombres s\'adaptant aux préférences de l\'utilisateur' },
+              { title: 'Design Moderne', description: 'Interface minimaliste et technique renforçant la confiance et une image professionnelle' }
+            ],
+            aboutProject: [
+              'Vulkanizacja Precision est le projet d\'un site web vitrine moderne pour un service de pneus professionnel. L\'objectif principal était de créer une plateforme qui reflète l\'approche technique et précise de l\'entreprise face aux services proposés.',
+              'Un élément clé du site est le système de réservation intégré, qui automatise le processus de planification des rendez-vous et permet aux clients de choisir confortablement une heure appropriée depuis n\'importe quel appareil.',
+              'Le projet se démarque par un design moderne et minimaliste avec prise en charge des modes sombre et clair. L\'interface a été conçue pour être aussi lisible et intuitive que possible, ce qui est crucial pour les clients recherchant une aide rapide ou des informations sur les services.',
+              'Technologiquement, le site a été construit sur la base des dernières normes web, garantissant un chargement ultra-rapide et d\'excellents résultats dans les tests de performance (Core Web Vitals), ce qui se traduit par un meilleur positionnement SEO.'
             ]
           }
         },
