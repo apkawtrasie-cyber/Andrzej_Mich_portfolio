@@ -224,6 +224,27 @@ export const translations = {
             ]
           }
         },
+        garageCustoms: {
+          title: 'Garage Customs',
+          description: 'Nowoczesna i dynamiczna strona internetowa dla warsztatu samochodowego. Płynne animacje, pełna responsywność i zoptymalizowany interfejs.',
+          detailPage: {
+            fullDescription: 'Profesjonalna wizytówka dla warsztatu "Garage Customs". Projekt wyróżnia się dynamicznym interfejsem stworzonym w oparciu o najnowsze standardy webowe. Zastosowano w nim zaawansowane animacje, nowoczesną typografię i w pełni responsywny układ dla każdego urządzenia.',
+            features: [
+              { title: 'Zaawansowane Animacje', description: 'Płynne efekty FadeUp, SlideLeft i ScaleIn reagujące na przewijanie (Framer Motion)' },
+              { title: 'Responsywny Design', description: 'Pełne dostosowanie układu do smartfonów, tabletów i komputerów stacjonarnych' },
+              { title: 'Optymalizacja Obrazów', description: 'Wykorzystanie Next.js Image do leniwego ładowania wysokiej jakości zdjęć stockowych' },
+              { title: 'Interaktywny Kontakt', description: 'Modal z formularzem kontaktowym i zintegrowana mapa Google ułatwiająca dojazd' },
+              { title: 'Nowoczesna Typografia', description: 'Stylowe połączenie fontów Google (Oswald dla nagłówków i Inter dla czytelnej treści)' },
+              { title: 'Szybki Deployment', description: 'Bezproblemowy hosting na platformie Vercel z integracją CI/CD przez repozytorium GitHub' }
+            ],
+            aboutProject: [
+              'Garage Customs to nowoczesna strona internetowa typu wizytówka, zaprojektowana z myślą o profesjonalnym warsztacie samochodowym. Głównym założeniem było zaprezentowanie oferty i portfolio w dynamiczny oraz niezwykle angażujący sposób przy użyciu najnowszych technologii.',
+              'Interfejs użytkownika w pełni wykorzystuje potencjał biblioteki Framer Motion do tworzenia zaawansowanych animacji przy przewijaniu. Dzięki różnorodnym efektom wejścia strona "ożywa", zachęcając użytkownika do dalszej eksploracji i budując wizerunek nowoczesnej marki.',
+              'Projekt oparto na solidnym fundamencie technologicznym – połączeniu Next.js 16, React 19, JavaScriptu i TypeScriptu. Wydajność została zmaksymalizowana m.in. poprzez system leniwego ładowania i optymalizację obrazów z pomocą wbudowanych mechanizmów frameworka.',
+              'Sekcja kontaktowa oferuje interaktywny modal oraz zintegrowaną mapę Google, która bezpośrednio kieruje klientów do warsztatu. Szybki, responsywny design gwarantuje bezbłędne działanie na urządzeniach mobilnych, a cały proces wdrożenia (CI/CD) zarządzany jest za pośrednictwem Vercel i GitHuba.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -533,6 +554,27 @@ export const translations = {
               'Ein Schlüsselelement der Website ist das integrierte Buchungssystem, das den Terminvereinbarungsprozess automatisiert und es Kunden ermöglicht, bequem von jedem Gerät aus einen passenden Termin zu wählen.',
               'Das Projekt zeichnet sich durch ein modernes, minimalistisches Design mit Unterstützung für den Dark- und Light-Mode aus. Die Benutzeroberfläche wurde so gestaltet, dass sie maximal lesbar und intuitiv ist, was für Kunden, die schnelle Hilfe oder Informationen zu Dienstleistungen suchen, entscheidend ist.',
               'Technologisch wurde die Website auf Basis der neuesten Web-Standards erstellt, was ein blitzschnelles Laden und hervorragende Ergebnisse in Leistungstests (Core Web Vitals) gewährleistet, was sich in einer besseren Suchmaschinenoptimierung niederschlägt.'
+            ]
+          }
+        },
+        garageCustoms: {
+          title: 'Garage Customs',
+          description: 'Eine moderne und dynamische Website für eine Autowerkstatt. Reibungslose Animationen, volle Reaktionsfähigkeit und eine optimierte Benutzeroberfläche.',
+          detailPage: {
+            fullDescription: 'Eine professionelle Website für die Autowerkstatt "Garage Customs". Das Projekt zeichnet sich durch eine dynamische Benutzeroberfläche basierend auf modernsten Webstandards aus. Es verfügt über fortschrittliche Animationen, moderne Typografie und ein voll responsives Layout für jedes Gerät.',
+            features: [
+              { title: 'Erweiterte Animationen', description: 'Reibungslose FadeUp-, SlideLeft- und ScaleIn-Effekte, die auf das Scrollen reagieren (Framer Motion)' },
+              { title: 'Responsives Design', description: 'Vollständige Anpassung des Layouts an Smartphones, Tablets und Desktop-Computer' },
+              { title: 'Bildoptimierung', description: 'Verwendung von Next.js Image zum Lazy Loading von hochwertigen Stockfotos' },
+              { title: 'Interaktiver Kontakt', description: 'Ein Modal mit Kontaktformular und integrierter Google-Karte zur einfachen Anreise' },
+              { title: 'Moderne Typografie', description: 'Stilvolle Kombination von Google-Schriftarten (Oswald für Überschriften und Inter für Inhalte)' },
+              { title: 'Schnelles Deployment', description: 'Nahtloses Hosting auf der Vercel-Plattform mit CI/CD-Integration über GitHub' }
+            ],
+            aboutProject: [
+              'Garage Customs ist eine moderne Website, die speziell für eine professionelle Autowerkstatt entwickelt wurde. Das Hauptziel bestand darin, die Dienstleistungen und das Portfolio mithilfe modernster Technologien dynamisch und äußerst ansprechend zu präsentieren.',
+              'Die Benutzeroberfläche nutzt das Potenzial der Framer Motion-Bibliothek zur Erstellung fortschrittlicher Scroll-Animationen voll aus. Durch verschiedene Eintrittseffekte "erwacht" die Seite zum Leben, ermutigt den Benutzer zu weiterer Erkundung und baut ein modernes Markenimage auf.',
+              'Das Projekt basiert auf einem soliden technologischen Fundament – einer Kombination aus Next.js 16, React 19, JavaScript und TypeScript. Die Leistung wurde durch Lazy Loading und Bildoptimierung mittels Framework-Mechanismen maximiert.',
+              'Der Kontaktbereich bietet ein interaktives Modal sowie eine integrierte Google-Karte, die Kunden direkt zur Werkstatt leitet. Das schnelle, responsive Design garantiert eine einwandfreie Funktion auf mobilen Geräten, während der gesamte Bereitstellungsprozess (CI/CD) über Vercel und GitHub verwaltet wird.'
             ]
           }
         },
@@ -848,6 +890,27 @@ export const translations = {
             ]
           }
         },
+        garageCustoms: {
+          title: 'Garage Customs',
+          description: 'A modern and dynamic website for an auto repair shop. Smooth animations, full responsiveness, and an optimized interface.',
+          detailPage: {
+            fullDescription: 'A professional website for the "Garage Customs" auto repair shop. The project stands out with a dynamic interface based on the latest web standards. It features advanced animations, modern typography, and a fully responsive layout for any device.',
+            features: [
+              { title: 'Advanced Animations', description: 'Smooth FadeUp, SlideLeft, and ScaleIn effects reacting to scrolling (Framer Motion)' },
+              { title: 'Responsive Design', description: 'Complete layout adaptation for smartphones, tablets, and desktop computers' },
+              { title: 'Image Optimization', description: 'Using Next.js Image for lazy loading of high-quality stock photos' },
+              { title: 'Interactive Contact', description: 'A modal with a contact form and an integrated Google map for easy navigation' },
+              { title: 'Modern Typography', description: 'Stylish combination of Google fonts (Oswald for headings and Inter for content readability)' },
+              { title: 'Fast Deployment', description: 'Seamless hosting on the Vercel platform with CI/CD integration via GitHub repository' }
+            ],
+            aboutProject: [
+              'Garage Customs is a modern website designed specifically for a professional auto repair shop. The main objective was to present the offer and portfolio in a dynamic and highly engaging way using the latest technologies.',
+              'The user interface fully exploits the potential of the Framer Motion library to create advanced scroll animations. Thanks to various entry effects, the page "comes alive", encouraging the user to explore further and building a modern brand image.',
+              'The project is built on a solid technological foundation – a combination of Next.js 16, React 19, JavaScript, and TypeScript. Performance has been maximized through a lazy loading system and image optimization using the framework\'s built-in mechanisms.',
+              'The contact section offers an interactive modal and an integrated Google Map that directs clients straight to the workshop. The fast, responsive design guarantees flawless operation on mobile devices, and the entire deployment process (CI/CD) is managed via Vercel and GitHub.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -1160,6 +1223,27 @@ export const translations = {
             ]
           }
         },
+        garageCustoms: {
+          title: 'Garage Customs',
+          description: 'Un sito web moderno e dinamico per un\'officina meccanica. Animazioni fluide, piena reattività e un\'interfaccia ottimizzata.',
+          detailPage: {
+            fullDescription: 'Un sito web professionale per l\'officina meccanica "Garage Customs". Il progetto si distingue per un\'interfaccia dinamica basata sui più recenti standard web. È dotato di animazioni avanzate, tipografia moderna e un layout completamente reattivo per qualsiasi dispositivo.',
+            features: [
+              { title: 'Animazioni Avanzate', description: 'Effetti fluidi FadeUp, SlideLeft e ScaleIn in base allo scorrimento (Framer Motion)' },
+              { title: 'Design Responsivo', description: 'Completo adattamento del layout per smartphone, tablet e computer desktop' },
+              { title: 'Ottimizzazione delle Immagini', description: 'Utilizzo di Next.js Image per il lazy loading di foto stock di alta qualità' },
+              { title: 'Contatto Interattivo', description: 'Un modale con modulo di contatto e mappa Google integrata per una facile navigazione' },
+              { title: 'Tipografia Moderna', description: 'Combinazione elegante di font Google (Oswald per i titoli e Inter per il contenuto)' },
+              { title: 'Rilascio Veloce', description: 'Hosting continuo sulla piattaforma Vercel con integrazione CI/CD tramite GitHub' }
+            ],
+            aboutProject: [
+              'Garage Customs è un moderno sito web progettato appositamente per un\'officina meccanica professionale. L\'obiettivo principale era quello di presentare l\'offerta e il portfolio in modo dinamico e molto coinvolgente utilizzando le tecnologie più recenti.',
+              'L\'interfaccia utente sfrutta appieno il potenziale della libreria Framer Motion per creare animazioni di scorrimento avanzate. Grazie a vari effetti di entrata, la pagina "prende vita", incoraggiando l\'utente a esplorare ulteriormente e costruendo un\'immagine di marca moderna.',
+              'Il progetto è costruito su solide basi tecnologiche – una combinazione di Next.js 16, React 19, JavaScript e TypeScript. Le prestazioni sono state massimizzate attraverso un sistema di lazy loading e l\'ottimizzazione delle immagini tramite i meccanismi integrati del framework.',
+              'La sezione contatti offre un modale interattivo e una mappa Google integrata che indirizza i clienti direttamente all\'officina. Il design veloce e reattivo garantisce un funzionamento impeccabile sui dispositivi mobili e l\'intero processo di distribuzione (CI/CD) è gestito tramite Vercel e GitHub.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -1469,6 +1553,27 @@ export const translations = {
               'Un élément clé du site est le système de réservation intégré, qui automatise le processus de planification des rendez-vous et permet aux clients de choisir confortablement une heure appropriée depuis n\'importe quel appareil.',
               'Le projet se démarque par un design moderne et minimaliste avec prise en charge des modes sombre et clair. L\'interface a été conçue pour être aussi lisible et intuitive que possible, ce qui est crucial pour les clients recherchant une aide rapide ou des informations sur les services.',
               'Technologiquement, le site a été construit sur la base des dernières normes web, garantissant un chargement ultra-rapide et d\'excellents résultats dans les tests de performance (Core Web Vitals), ce qui se traduit par un meilleur positionnement SEO.'
+            ]
+          }
+        },
+        garageCustoms: {
+          title: 'Garage Customs',
+          description: 'Un site web moderne et dynamique pour un atelier de réparation automobile. Animations fluides, pleine réactivité et interface optimisée.',
+          detailPage: {
+            fullDescription: 'Un site web professionnel pour l\'atelier "Garage Customs". Le projet se distingue par une interface dynamique basée sur les dernières normes web. Il dispose d\'animations avancées, d\'une typographie moderne et d\'une mise en page entièrement réactive pour tout appareil.',
+            features: [
+              { title: 'Animations Avancées', description: 'Effets fluides FadeUp, SlideLeft et ScaleIn réagissant au défilement (Framer Motion)' },
+              { title: 'Design Réactif', description: 'Adaptation complète de la mise en page pour smartphones, tablettes et ordinateurs de bureau' },
+              { title: 'Optimisation des Images', description: 'Utilisation de Next.js Image pour le chargement paresseux de photos de haute qualité' },
+              { title: 'Contact Interactif', description: 'Une modale avec formulaire de contact et carte Google intégrée pour faciliter l\'accès' },
+              { title: 'Typographie Moderne', description: 'Combinaison élégante de polices Google (Oswald pour les titres et Inter pour le contenu)' },
+              { title: 'Déploiement Rapide', description: 'Hébergement continu sur la plateforme Vercel avec intégration CI/CD via GitHub' }
+            ],
+            aboutProject: [
+              'Garage Customs est un site web moderne conçu spécifiquement pour un atelier de réparation automobile professionnel. L\'objectif principal était de présenter l\'offre et le portfolio de manière dynamique et très engageante en utilisant les dernières technologies.',
+              'L\'interface utilisateur exploite pleinement le potentiel de la bibliothèque Framer Motion pour créer des animations de défilement avancées. Grâce à divers effets d\'entrée, la page "prend vie", encourageant l\'utilisateur à explorer davantage et construisant une image de marque moderne.',
+              'Le projet repose sur de solides fondations technologiques – une combinaison de Next.js 16, React 19, JavaScript et TypeScript. Les performances ont été maximisées grâce à un système de chargement paresseux et d\'optimisation d\'images via les mécanismes intégrés du framework.',
+              'La section contact propose une modale interactive et une carte Google intégrée qui guide les clients directement vers l\'atelier. Le design rapide et réactif garantit un fonctionnement sans faille sur les appareils mobiles, et l\'ensemble du processus de déploiement (CI/CD) est géré via Vercel et GitHub.'
             ]
           }
         },
