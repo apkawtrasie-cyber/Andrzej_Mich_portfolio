@@ -266,6 +266,27 @@ export const translations = {
             ]
           }
         },
+        icemania: {
+          title: 'Icemania',
+          description: 'Nowoczesna, wielojęzyczna aplikacja webowa dla lodziarni rzemieślniczej. Pełne menu, zamówienia online i zaawansowane animacje GSAP.',
+          detailPage: {
+            fullDescription: 'Kompleksowa aplikacja webowa dla lodziarni rzemieślniczej Icemania. Projekt oferuje pełne menu produktów, system zamówień, panel konta użytkownika oraz wsparcie dla 3 języków (PL, EN, DE) z profesjonalnymi animacjami scroll-based.',
+            features: [
+              { title: 'System Wielojęzyczny', description: 'Własny system i18n wspierający 3 języki (Polski, Angielski, Niemiecki) z ~300 kluczami tłumaczeń i persystencją w localStorage' },
+              { title: 'Zaawansowane Animacje', description: 'GSAP 3.14 z ScrollTrigger dla scroll-based animations, parallax effects i staggered card animations' },
+              { title: 'Menu & Zamówienia', description: 'Pełne menu produktów z filtrowaniem, szczegóły produktów, koszyk zakupowy i system składania zamówień' },
+              { title: 'Panel Użytkownika', description: 'Autentykacja z AuthContext, panel zamówień (aktywne/archiwum), profil użytkownika i historia zakupów' },
+              { title: 'Responsywny Design', description: 'Mobile-first approach z dedykowanym MobileBottomNav, adaptacyjnymi layoutami i custom design system' },
+              { title: 'Optymalizacja Wydajności', description: 'Next.js 16 z Turbopack, React Compiler, automatyczna optymalizacja obrazów i code splitting' }
+            ],
+            aboutProject: [
+              'Icemania to nowoczesna aplikacja webowa stworzona dla lodziarni rzemieślniczej, oferującej naturalne lody. Głównym celem było stworzenie intuicyjnej platformy do przeglądania menu, składania zamówień online oraz zarządzania kontem użytkownika.',
+              'Aplikacja została zbudowana w oparciu o najnowsze technologie: Next.js 16 z App Router, React 19 i TypeScript. Wykorzystuje własny system wielojęzyczny wspierający 3 języki, z pełną persystencją wyboru użytkownika. Design system opiera się na custom palecie kolorów (#5C1A1B, #B4CFB0, #F9F5E7) i Tailwind CSS.',
+              'Kluczowym elementem UX są zaawansowane animacje GSAP z ScrollTrigger, które tworzą płynne, profesjonalne przejścia i efekty parallax. Aplikacja oferuje pełną funkcjonalność e-commerce: przeglądanie menu, filtrowanie produktów, dodawanie do koszyka, zarządzanie zamówieniami i panel użytkownika z historią zakupów.',
+              'Projekt wyróżnia się architekturą opartą na React Context API (LanguageContext, AuthContext), custom hooks dla reusable logic oraz Server/Client Components pattern. Deployment na Vercel z automatyczną optymalizacją obrazów i code splitting gwarantuje błyskawiczne ładowanie i doskonałą wydajność.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -617,6 +638,27 @@ export const translations = {
               'Das Projekt wurde auf einem leichten Tech-Stack mit Vanilla JavaScript aufgebaut, wodurch schwere Frameworks wie React oder Vue eliminiert wurden. Dadurch erreicht die Website blitzschnelle Ladezeiten und hervorragende Ergebnisse in PageSpeed Insights.',
               'Die Benutzeroberfläche nutzt fortschrittliche Optimierungstechniken: Critical CSS inline, asynchrones Laden von Ressourcen, WebP-Format für alle Grafiken und Google Maps Facade Pattern. Animationen basierend auf GSAP und IntersectionObserver API gewährleisten Flüssigkeit ohne GPU-Belastung auf mobilen Geräten.',
               'Die Website bietet volle mehrsprachige Unterstützung dank eigenem i18n-Modul, asymmetrisches Produktraster mit Glassmorphism-Effekten und einzigartige Parallax-Effekte (fallende Honigtropfen). Deployment auf Vercel mit Edge Caching garantiert globale Verfügbarkeit und Geschwindigkeit.'
+            ]
+          }
+        },
+        icemania: {
+          title: 'Icemania',
+          description: 'Moderne, mehrsprachige Webanwendung für eine handwerkliche Eisdiele. Vollständiges Menü, Online-Bestellungen und fortschrittliche GSAP-Animationen.',
+          detailPage: {
+            fullDescription: 'Umfassende Webanwendung für die handwerkliche Eisdiele Icemania. Das Projekt bietet ein vollständiges Produktmenü, Bestellsystem, Benutzerkonto-Panel und Unterstützung für 3 Sprachen (PL, EN, DE) mit professionellen scroll-basierten Animationen.',
+            features: [
+              { title: 'Mehrsprachiges System', description: 'Eigenes i18n-System mit Unterstützung für 3 Sprachen (Polnisch, Englisch, Deutsch) mit ~300 Übersetzungsschlüsseln und Persistenz in localStorage' },
+              { title: 'Fortschrittliche Animationen', description: 'GSAP 3.14 mit ScrollTrigger für scroll-basierte Animationen, Parallax-Effekte und gestaffelte Kartenanimationen' },
+              { title: 'Menü & Bestellungen', description: 'Vollständiges Produktmenü mit Filterung, Produktdetails, Warenkorb und Bestellsystem' },
+              { title: 'Benutzer-Panel', description: 'Authentifizierung mit AuthContext, Bestellpanel (aktiv/archiviert), Benutzerprofil und Kaufhistorie' },
+              { title: 'Responsives Design', description: 'Mobile-first-Ansatz mit dediziertem MobileBottomNav, adaptiven Layouts und benutzerdefiniertem Design-System' },
+              { title: 'Leistungsoptimierung', description: 'Next.js 16 mit Turbopack, React Compiler, automatische Bildoptimierung und Code-Splitting' }
+            ],
+            aboutProject: [
+              'Icemania ist eine moderne Webanwendung für eine handwerkliche Eisdiele, die natürliches Eis anbietet. Das Hauptziel war die Schaffung einer intuitiven Plattform zum Durchsuchen des Menüs, Online-Bestellungen und Verwaltung des Benutzerkontos.',
+              'Die Anwendung wurde auf Basis der neuesten Technologien entwickelt: Next.js 16 mit App Router, React 19 und TypeScript. Sie nutzt ein eigenes mehrsprachiges System mit Unterstützung für 3 Sprachen und vollständiger Persistenz der Benutzerwahl. Das Design-System basiert auf einer benutzerdefinierten Farbpalette (#5C1A1B, #B4CFB0, #F9F5E7) und Tailwind CSS.',
+              'Ein Schlüsselelement der UX sind fortschrittliche GSAP-Animationen mit ScrollTrigger, die flüssige, professionelle Übergänge und Parallax-Effekte schaffen. Die Anwendung bietet vollständige E-Commerce-Funktionalität: Menü durchsuchen, Produkte filtern, zum Warenkorb hinzufügen, Bestellungen verwalten und Benutzer-Panel mit Kaufhistorie.',
+              'Das Projekt zeichnet sich durch eine auf React Context API basierende Architektur (LanguageContext, AuthContext), Custom Hooks für wiederverwendbare Logik und Server/Client Components Pattern aus. Deployment auf Vercel mit automatischer Bildoptimierung und Code-Splitting garantiert blitzschnelles Laden und hervorragende Leistung.'
             ]
           }
         },
@@ -974,6 +1016,27 @@ export const translations = {
             ]
           }
         },
+        icemania: {
+          title: 'Icemania',
+          description: 'Modern, multilingual web application for an artisan ice cream shop. Full menu, online orders, and advanced GSAP animations.',
+          detailPage: {
+            fullDescription: 'Comprehensive web application for the Icemania artisan ice cream shop. The project offers a complete product menu, ordering system, user account panel, and support for 3 languages (PL, EN, DE) with professional scroll-based animations.',
+            features: [
+              { title: 'Multilingual System', description: 'Custom i18n system supporting 3 languages (Polish, English, German) with ~300 translation keys and localStorage persistence' },
+              { title: 'Advanced Animations', description: 'GSAP 3.14 with ScrollTrigger for scroll-based animations, parallax effects, and staggered card animations' },
+              { title: 'Menu & Orders', description: 'Complete product menu with filtering, product details, shopping cart, and ordering system' },
+              { title: 'User Panel', description: 'Authentication with AuthContext, order panel (active/archive), user profile, and purchase history' },
+              { title: 'Responsive Design', description: 'Mobile-first approach with dedicated MobileBottomNav, adaptive layouts, and custom design system' },
+              { title: 'Performance Optimization', description: 'Next.js 16 with Turbopack, React Compiler, automatic image optimization, and code splitting' }
+            ],
+            aboutProject: [
+              'Icemania is a modern web application created for an artisan ice cream shop offering natural ice cream. The main goal was to create an intuitive platform for browsing the menu, placing online orders, and managing user accounts.',
+              'The application was built using the latest technologies: Next.js 16 with App Router, React 19, and TypeScript. It uses a custom multilingual system supporting 3 languages with full user choice persistence. The design system is based on a custom color palette (#5C1A1B, #B4CFB0, #F9F5E7) and Tailwind CSS.',
+              'A key UX element is advanced GSAP animations with ScrollTrigger, creating smooth, professional transitions and parallax effects. The application offers full e-commerce functionality: menu browsing, product filtering, adding to cart, order management, and user panel with purchase history.',
+              'The project stands out with architecture based on React Context API (LanguageContext, AuthContext), custom hooks for reusable logic, and Server/Client Components pattern. Deployment on Vercel with automatic image optimization and code splitting guarantees lightning-fast loading and excellent performance.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -1328,6 +1391,27 @@ export const translations = {
             ]
           }
         },
+        icemania: {
+          title: 'Icemania',
+          description: 'Applicazione web moderna e multilingue per una gelateria artigianale. Menu completo, ordini online e animazioni GSAP avanzate.',
+          detailPage: {
+            fullDescription: 'Applicazione web completa per la gelateria artigianale Icemania. Il progetto offre un menu prodotti completo, sistema di ordinazione, pannello account utente e supporto per 3 lingue (PL, EN, DE) con animazioni professionali basate sullo scorrimento.',
+            features: [
+              { title: 'Sistema Multilingue', description: 'Sistema i18n personalizzato che supporta 3 lingue (Polacco, Inglese, Tedesco) con ~300 chiavi di traduzione e persistenza in localStorage' },
+              { title: 'Animazioni Avanzate', description: 'GSAP 3.14 con ScrollTrigger per animazioni basate sullo scorrimento, effetti parallax e animazioni di carte sfalsate' },
+              { title: 'Menu & Ordini', description: 'Menu prodotti completo con filtraggio, dettagli prodotto, carrello e sistema di ordinazione' },
+              { title: 'Pannello Utente', description: 'Autenticazione con AuthContext, pannello ordini (attivo/archivio), profilo utente e cronologia acquisti' },
+              { title: 'Design Responsivo', description: 'Approccio mobile-first con MobileBottomNav dedicato, layout adattivi e sistema di design personalizzato' },
+              { title: 'Ottimizzazione Prestazioni', description: 'Next.js 16 con Turbopack, React Compiler, ottimizzazione automatica immagini e code splitting' }
+            ],
+            aboutProject: [
+              'Icemania è un\'applicazione web moderna creata per una gelateria artigianale che offre gelato naturale. L\'obiettivo principale era creare una piattaforma intuitiva per sfogliare il menu, effettuare ordini online e gestire gli account utente.',
+              'L\'applicazione è stata costruita utilizzando le tecnologie più recenti: Next.js 16 con App Router, React 19 e TypeScript. Utilizza un sistema multilingue personalizzato che supporta 3 lingue con piena persistenza della scelta dell\'utente. Il sistema di design si basa su una palette di colori personalizzata (#5C1A1B, #B4CFB0, #F9F5E7) e Tailwind CSS.',
+              'Un elemento chiave dell\'UX sono le animazioni GSAP avanzate con ScrollTrigger, che creano transizioni fluide e professionali ed effetti parallax. L\'applicazione offre funzionalità e-commerce complete: navigazione menu, filtraggio prodotti, aggiunta al carrello, gestione ordini e pannello utente con cronologia acquisti.',
+              'Il progetto si distingue per l\'architettura basata su React Context API (LanguageContext, AuthContext), custom hooks per logica riutilizzabile e pattern Server/Client Components. Il deployment su Vercel con ottimizzazione automatica delle immagini e code splitting garantisce caricamento fulmineo ed eccellenti prestazioni.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -1679,6 +1763,27 @@ export const translations = {
               'Le projet a été construit sur un stack technologique léger avec Vanilla JavaScript, éliminant les frameworks lourds comme React ou Vue. En conséquence, le site atteint des temps de chargement ultra-rapides et d\'excellents scores PageSpeed Insights.',
               'L\'interface utilise des techniques d\'optimisation avancées: Critical CSS inline, chargement asynchrone des ressources, format WebP pour tous les graphiques et Google Maps Facade Pattern. Les animations basées sur GSAP et IntersectionObserver API garantissent la fluidité sans charge GPU sur les appareils mobiles.',
               'Le site offre un support multilingue complet grâce à un module i18n personnalisé, une grille de produits asymétrique avec effets Glassmorphism et des effets parallax uniques (gouttes de miel tombantes). Le déploiement sur Vercel avec Edge Caching garantit disponibilité globale et vitesse.'
+            ]
+          }
+        },
+        icemania: {
+          title: 'Icemania',
+          description: 'Application web moderne et multilingue pour une glacerie artisanale. Menu complet, commandes en ligne et animations GSAP avancées.',
+          detailPage: {
+            fullDescription: 'Application web complète pour la glacerie artisanale Icemania. Le projet offre un menu produits complet, système de commande, panneau compte utilisateur et support pour 3 langues (PL, EN, DE) avec animations professionnelles basées sur le défilement.',
+            features: [
+              { title: 'Système Multilingue', description: 'Système i18n personnalisé supportant 3 langues (Polonais, Anglais, Allemand) avec ~300 clés de traduction et persistance dans localStorage' },
+              { title: 'Animations Avancées', description: 'GSAP 3.14 avec ScrollTrigger pour animations basées sur le défilement, effets parallax et animations de cartes échelonnées' },
+              { title: 'Menu & Commandes', description: 'Menu produits complet avec filtrage, détails produit, panier et système de commande' },
+              { title: 'Panneau Utilisateur', description: 'Authentification avec AuthContext, panneau commandes (actif/archive), profil utilisateur et historique achats' },
+              { title: 'Design Réactif', description: 'Approche mobile-first avec MobileBottomNav dédié, layouts adaptatifs et système de design personnalisé' },
+              { title: 'Optimisation Performance', description: 'Next.js 16 avec Turbopack, React Compiler, optimisation automatique images et code splitting' }
+            ],
+            aboutProject: [
+              'Icemania est une application web moderne créée pour une glacerie artisanale offrant des glaces naturelles. L\'objectif principal était de créer une plateforme intuitive pour parcourir le menu, passer des commandes en ligne et gérer les comptes utilisateurs.',
+              'L\'application a été construite avec les dernières technologies: Next.js 16 avec App Router, React 19 et TypeScript. Elle utilise un système multilingue personnalisé supportant 3 langues avec persistance complète du choix utilisateur. Le système de design repose sur une palette de couleurs personnalisée (#5C1A1B, #B4CFB0, #F9F5E7) et Tailwind CSS.',
+              'Un élément clé de l\'UX sont les animations GSAP avancées avec ScrollTrigger, créant des transitions fluides et professionnelles et des effets parallax. L\'application offre une fonctionnalité e-commerce complète: navigation menu, filtrage produits, ajout au panier, gestion commandes et panneau utilisateur avec historique achats.',
+              'Le projet se distingue par une architecture basée sur React Context API (LanguageContext, AuthContext), custom hooks pour logique réutilisable et pattern Server/Client Components. Le déploiement sur Vercel avec optimisation automatique des images et code splitting garantit chargement ultra-rapide et excellentes performances.'
             ]
           }
         },

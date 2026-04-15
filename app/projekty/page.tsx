@@ -87,6 +87,14 @@ export default function AllProjectsPage() {
       color: "from-yellow-900/40",
       link: "/projekty/pasieka-zloty-nektar",
     },
+    {
+      title: t.projects.cards.icemania?.title || "Icemania",
+      desc: t.projects.cards.icemania?.description || "Aplikacja webowa dla lodziarni z menu i zamówieniami online.",
+      image: "/icemania.andrzejmich.jpg",
+      tags: ["Next.js", "React", "GSAP", "TypeScript"],
+      color: "from-pink-900/40",
+      link: "/projekty/icemania",
+    },
   ];
 
   return (
