@@ -245,6 +245,27 @@ export const translations = {
             ]
           }
         },
+        pasiekaZlotyNektar: {
+          title: 'Pasieka Złoty Nektar',
+          description: 'Nowoczesna, w pełni responsywna strona Landing Page dla rodzinnej pasieki. Premium design z płynnymi animacjami i maksymalną optymalizacją wydajności.',
+          detailPage: {
+            fullDescription: 'Profesjonalna strona One-Page dla rodzinnej pasieki z Kazimierza Dolnego. Projekt wyróżnia się nowoczesnym Premium/Dark Mode designem, płynnymi animacjami oraz ekstremalną optymalizacją wydajności opartą na Vanilla JS bez ciężkich frameworków.',
+            features: [
+              { title: 'Wielojęzyczność (i18n)', description: 'Autorski moduł tłumaczeń wspierający 5 języków (PL, EN, DE, IT, FR) z zapisem preferencji w localStorage' },
+              { title: 'Maksymalna Wydajność', description: 'Critical CSS inline, asynchroniczne ładowanie, format WebP, Google Maps Facade Pattern dla błyskawicznego FCP' },
+              { title: 'Płynne Animacje', description: 'Lenis Smooth Scrolling, GSAP Parallax (spadające krople miodu), IntersectionObserver API dla efektów slide-in' },
+              { title: 'Asymetryczny Grid Produktów', description: 'Elegancka struktura magazynowa z Glassmorphism panelami i dedykowanymi proporcjami aspect-ratio' },
+              { title: 'Vanilla JavaScript', description: 'Lekki stos bez React/Vue - czysty ES6+ dla maksymalnej szybkości i minimalnego bundle size' },
+              { title: 'Sticky Mobile CTA', description: 'Pływający przycisk "Zadzwoń" dla użytkowników mobilnych z inteligentnym pojawianiem się po scrollu' }
+            ],
+            aboutProject: [
+              'Pasieka Złoty Nektar to nowoczesna strona Landing Page stworzona dla rodzinnej pasieki oferującej 100% naturalne, surowe i niepasteryzowane miody. Głównym celem było zaprezentowanie oferty w sposób premium z zachowaniem maksymalnej wydajności.',
+              'Projekt został zbudowany w oparciu o lekki stos technologiczny z Vanilla JavaScript, eliminując ciężkie frameworki jak React czy Vue. Dzięki temu strona osiąga błyskawiczne czasy ładowania i doskonałe wyniki w PageSpeed Insights.',
+              'Interfejs wykorzystuje zaawansowane techniki optymalizacji: Critical CSS inline, asynchroniczne ładowanie zasobów, format WebP dla wszystkich grafik oraz Google Maps Facade Pattern. Animacje oparte na GSAP i IntersectionObserver API zapewniają płynność bez obciążania GPU na urządzeniach mobilnych.',
+              'Strona oferuje pełne wsparcie wielojęzyczne dzięki autorskiemu modułowi i18n, asymetryczny grid produktów z efektami Glassmorphism oraz unikalne efekty parallax (spadające krople miodu). Deployment na Vercel z Edge Caching gwarantuje globalną dostępność i szybkość.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -575,6 +596,27 @@ export const translations = {
               'Die Benutzeroberfläche nutzt das Potenzial der Framer Motion-Bibliothek zur Erstellung fortschrittlicher Scroll-Animationen voll aus. Durch verschiedene Eintrittseffekte "erwacht" die Seite zum Leben, ermutigt den Benutzer zu weiterer Erkundung und baut ein modernes Markenimage auf.',
               'Das Projekt basiert auf einem soliden technologischen Fundament – einer Kombination aus Next.js 16, React 19, JavaScript und TypeScript. Die Leistung wurde durch Lazy Loading und Bildoptimierung mittels Framework-Mechanismen maximiert.',
               'Der Kontaktbereich bietet ein interaktives Modal sowie eine integrierte Google-Karte, die Kunden direkt zur Werkstatt leitet. Das schnelle, responsive Design garantiert eine einwandfreie Funktion auf mobilen Geräten, während der gesamte Bereitstellungsprozess (CI/CD) über Vercel und GitHub verwaltet wird.'
+            ]
+          }
+        },
+        pasiekaZlotyNektar: {
+          title: 'Imkerei Goldener Nektar',
+          description: 'Moderne, vollständig responsive Landing Page für eine Familienimkerei. Premium-Design mit flüssigen Animationen und maximaler Leistungsoptimierung.',
+          detailPage: {
+            fullDescription: 'Professionelle One-Page-Website für eine Familienimkerei aus Kazimierz Dolny. Das Projekt zeichnet sich durch modernes Premium/Dark Mode-Design, flüssige Animationen und extreme Leistungsoptimierung basierend auf Vanilla JS ohne schwere Frameworks aus.',
+            features: [
+              { title: 'Mehrsprachigkeit (i18n)', description: 'Eigenes Übersetzungsmodul mit Unterstützung für 5 Sprachen (PL, EN, DE, IT, FR) und Speicherung der Präferenzen in localStorage' },
+              { title: 'Maximale Leistung', description: 'Critical CSS inline, asynchrones Laden, WebP-Format, Google Maps Facade Pattern für blitzschnellen FCP' },
+              { title: 'Flüssige Animationen', description: 'Lenis Smooth Scrolling, GSAP Parallax (fallende Honigtropfen), IntersectionObserver API für Slide-in-Effekte' },
+              { title: 'Asymmetrisches Produktraster', description: 'Elegante Magazinstruktur mit Glassmorphism-Panels und dedizierten Seitenverhältnissen' },
+              { title: 'Vanilla JavaScript', description: 'Leichter Stack ohne React/Vue - reines ES6+ für maximale Geschwindigkeit und minimale Bundle-Größe' },
+              { title: 'Sticky Mobile CTA', description: 'Schwebende "Anrufen"-Schaltfläche für mobile Benutzer mit intelligentem Erscheinen nach dem Scrollen' }
+            ],
+            aboutProject: [
+              'Imkerei Goldener Nektar ist eine moderne Landing Page für eine Familienimkerei, die 100% natürlichen, rohen und unpasteurisierten Honig anbietet. Das Hauptziel war es, das Angebot auf Premium-Weise mit maximaler Leistung zu präsentieren.',
+              'Das Projekt wurde auf einem leichten Tech-Stack mit Vanilla JavaScript aufgebaut, wodurch schwere Frameworks wie React oder Vue eliminiert wurden. Dadurch erreicht die Website blitzschnelle Ladezeiten und hervorragende Ergebnisse in PageSpeed Insights.',
+              'Die Benutzeroberfläche nutzt fortschrittliche Optimierungstechniken: Critical CSS inline, asynchrones Laden von Ressourcen, WebP-Format für alle Grafiken und Google Maps Facade Pattern. Animationen basierend auf GSAP und IntersectionObserver API gewährleisten Flüssigkeit ohne GPU-Belastung auf mobilen Geräten.',
+              'Die Website bietet volle mehrsprachige Unterstützung dank eigenem i18n-Modul, asymmetrisches Produktraster mit Glassmorphism-Effekten und einzigartige Parallax-Effekte (fallende Honigtropfen). Deployment auf Vercel mit Edge Caching garantiert globale Verfügbarkeit und Geschwindigkeit.'
             ]
           }
         },
@@ -911,6 +953,27 @@ export const translations = {
             ]
           }
         },
+        pasiekaZlotyNektar: {
+          title: 'Golden Nectar Apiary',
+          description: 'Modern, fully responsive Landing Page for a family apiary. Premium design with smooth animations and maximum performance optimization.',
+          detailPage: {
+            fullDescription: 'Professional One-Page website for a family apiary from Kazimierz Dolny. The project features modern Premium/Dark Mode design, smooth animations, and extreme performance optimization based on Vanilla JS without heavy frameworks.',
+            features: [
+              { title: 'Multilingual (i18n)', description: 'Custom translation module supporting 5 languages (PL, EN, DE, IT, FR) with preference storage in localStorage' },
+              { title: 'Maximum Performance', description: 'Critical CSS inline, asynchronous loading, WebP format, Google Maps Facade Pattern for lightning-fast FCP' },
+              { title: 'Smooth Animations', description: 'Lenis Smooth Scrolling, GSAP Parallax (falling honey drops), IntersectionObserver API for slide-in effects' },
+              { title: 'Asymmetric Product Grid', description: 'Elegant magazine structure with Glassmorphism panels and dedicated aspect ratios' },
+              { title: 'Vanilla JavaScript', description: 'Lightweight stack without React/Vue - pure ES6+ for maximum speed and minimal bundle size' },
+              { title: 'Sticky Mobile CTA', description: 'Floating "Call" button for mobile users with intelligent appearance after scrolling' }
+            ],
+            aboutProject: [
+              'Golden Nectar Apiary is a modern Landing Page created for a family apiary offering 100% natural, raw, and unpasteurized honey. The main goal was to present the offer in a premium way while maintaining maximum performance.',
+              'The project was built on a lightweight tech stack with Vanilla JavaScript, eliminating heavy frameworks like React or Vue. As a result, the website achieves lightning-fast loading times and excellent PageSpeed Insights scores.',
+              'The interface uses advanced optimization techniques: Critical CSS inline, asynchronous resource loading, WebP format for all graphics, and Google Maps Facade Pattern. Animations based on GSAP and IntersectionObserver API ensure smoothness without GPU load on mobile devices.',
+              'The website offers full multilingual support thanks to a custom i18n module, asymmetric product grid with Glassmorphism effects, and unique parallax effects (falling honey drops). Deployment on Vercel with Edge Caching guarantees global availability and speed.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -1244,6 +1307,27 @@ export const translations = {
             ]
           }
         },
+        pasiekaZlotyNektar: {
+          title: 'Apiario Nettare d\'Oro',
+          description: 'Landing Page moderna e completamente responsive per un apiario familiare. Design premium con animazioni fluide e massima ottimizzazione delle prestazioni.',
+          detailPage: {
+            fullDescription: 'Sito web professionale One-Page per un apiario familiare di Kazimierz Dolny. Il progetto si distingue per il moderno design Premium/Dark Mode, animazioni fluide ed estrema ottimizzazione delle prestazioni basata su Vanilla JS senza framework pesanti.',
+            features: [
+              { title: 'Multilingue (i18n)', description: 'Modulo di traduzione personalizzato che supporta 5 lingue (PL, EN, DE, IT, FR) con memorizzazione delle preferenze in localStorage' },
+              { title: 'Prestazioni Massime', description: 'Critical CSS inline, caricamento asincrono, formato WebP, Google Maps Facade Pattern per FCP fulmineo' },
+              { title: 'Animazioni Fluide', description: 'Lenis Smooth Scrolling, GSAP Parallax (gocce di miele che cadono), IntersectionObserver API per effetti slide-in' },
+              { title: 'Griglia Prodotti Asimmetrica', description: 'Elegante struttura a rivista con pannelli Glassmorphism e rapporti d\'aspetto dedicati' },
+              { title: 'Vanilla JavaScript', description: 'Stack leggero senza React/Vue - ES6+ puro per massima velocità e dimensione minima del bundle' },
+              { title: 'Sticky Mobile CTA', description: 'Pulsante "Chiama" fluttuante per utenti mobili con apparizione intelligente dopo lo scorrimento' }
+            ],
+            aboutProject: [
+              'Apiario Nettare d\'Oro è una Landing Page moderna creata per un apiario familiare che offre miele 100% naturale, crudo e non pastorizzato. L\'obiettivo principale era presentare l\'offerta in modo premium mantenendo le massime prestazioni.',
+              'Il progetto è stato costruito su uno stack tecnologico leggero con Vanilla JavaScript, eliminando framework pesanti come React o Vue. Di conseguenza, il sito web raggiunge tempi di caricamento fulminei ed eccellenti punteggi PageSpeed Insights.',
+              'L\'interfaccia utilizza tecniche di ottimizzazione avanzate: Critical CSS inline, caricamento asincrono delle risorse, formato WebP per tutte le grafiche e Google Maps Facade Pattern. Le animazioni basate su GSAP e IntersectionObserver API garantiscono fluidità senza carico GPU sui dispositivi mobili.',
+              'Il sito web offre pieno supporto multilingue grazie a un modulo i18n personalizzato, griglia prodotti asimmetrica con effetti Glassmorphism ed effetti parallax unici (gocce di miele che cadono). Il deployment su Vercel con Edge Caching garantisce disponibilità globale e velocità.'
+            ]
+          }
+        },
       },
     },
     testimonials: {
@@ -1574,6 +1658,27 @@ export const translations = {
               'L\'interface utilisateur exploite pleinement le potentiel de la bibliothèque Framer Motion pour créer des animations de défilement avancées. Grâce à divers effets d\'entrée, la page "prend vie", encourageant l\'utilisateur à explorer davantage et construisant une image de marque moderne.',
               'Le projet repose sur de solides fondations technologiques – une combinaison de Next.js 16, React 19, JavaScript et TypeScript. Les performances ont été maximisées grâce à un système de chargement paresseux et d\'optimisation d\'images via les mécanismes intégrés du framework.',
               'La section contact propose une modale interactive et une carte Google intégrée qui guide les clients directement vers l\'atelier. Le design rapide et réactif garantit un fonctionnement sans faille sur les appareils mobiles, et l\'ensemble du processus de déploiement (CI/CD) est géré via Vercel et GitHub.'
+            ]
+          }
+        },
+        pasiekaZlotyNektar: {
+          title: 'Rucher Nectar d\'Or',
+          description: 'Landing Page moderne et entièrement responsive pour un rucher familial. Design premium avec animations fluides et optimisation maximale des performances.',
+          detailPage: {
+            fullDescription: 'Site web professionnel One-Page pour un rucher familial de Kazimierz Dolny. Le projet se distingue par un design moderne Premium/Dark Mode, des animations fluides et une optimisation extrême des performances basée sur Vanilla JS sans frameworks lourds.',
+            features: [
+              { title: 'Multilingue (i18n)', description: 'Module de traduction personnalisé supportant 5 langues (PL, EN, DE, IT, FR) avec stockage des préférences dans localStorage' },
+              { title: 'Performance Maximale', description: 'Critical CSS inline, chargement asynchrone, format WebP, Google Maps Facade Pattern pour FCP ultra-rapide' },
+              { title: 'Animations Fluides', description: 'Lenis Smooth Scrolling, GSAP Parallax (gouttes de miel tombantes), IntersectionObserver API pour effets slide-in' },
+              { title: 'Grille de Produits Asymétrique', description: 'Structure magazine élégante avec panneaux Glassmorphism et ratios d\'aspect dédiés' },
+              { title: 'Vanilla JavaScript', description: 'Stack léger sans React/Vue - ES6+ pur pour vitesse maximale et taille de bundle minimale' },
+              { title: 'Sticky Mobile CTA', description: 'Bouton "Appeler" flottant pour utilisateurs mobiles avec apparition intelligente après défilement' }
+            ],
+            aboutProject: [
+              'Rucher Nectar d\'Or est une Landing Page moderne créée pour un rucher familial offrant du miel 100% naturel, cru et non pasteurisé. L\'objectif principal était de présenter l\'offre de manière premium tout en maintenant des performances maximales.',
+              'Le projet a été construit sur un stack technologique léger avec Vanilla JavaScript, éliminant les frameworks lourds comme React ou Vue. En conséquence, le site atteint des temps de chargement ultra-rapides et d\'excellents scores PageSpeed Insights.',
+              'L\'interface utilise des techniques d\'optimisation avancées: Critical CSS inline, chargement asynchrone des ressources, format WebP pour tous les graphiques et Google Maps Facade Pattern. Les animations basées sur GSAP et IntersectionObserver API garantissent la fluidité sans charge GPU sur les appareils mobiles.',
+              'Le site offre un support multilingue complet grâce à un module i18n personnalisé, une grille de produits asymétrique avec effets Glassmorphism et des effets parallax uniques (gouttes de miel tombantes). Le déploiement sur Vercel avec Edge Caching garantit disponibilité globale et vitesse.'
             ]
           }
         },

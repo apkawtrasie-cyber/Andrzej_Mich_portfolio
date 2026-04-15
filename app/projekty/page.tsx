@@ -79,6 +79,14 @@ export default function AllProjectsPage() {
       color: "from-red-900/40",
       link: "/projekty/garage-customs",
     },
+    {
+      title: t.projects.cards.pasiekaZlotyNektar?.title || "Pasieka Złoty Nektar",
+      desc: t.projects.cards.pasiekaZlotyNektar?.description || "Landing Page dla rodzinnej pasieki z maksymalną optymalizacją.",
+      image: "/pasieka-andrzej-mich.jpg",
+      tags: ["HTML5", "Vanilla JS", "GSAP", "Tailwind CSS"],
+      color: "from-yellow-900/40",
+      link: "/projekty/pasieka-zloty-nektar",
+    },
   ];
 
   return (
