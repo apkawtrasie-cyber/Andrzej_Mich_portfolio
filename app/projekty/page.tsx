@@ -18,10 +18,20 @@ const fadeUp = {
   }),
 };
 
+interface Project {
+  title: string;
+  desc: string;
+  image: string;
+  tags: string[];
+  color: string;
+  link: string;
+  external?: boolean;
+}
+
 export default function AllProjectsPage() {
   const { t } = useLanguage();
 
-  const projects = [
+  const projects: Project[] = [
     {
       title: t.projects.cards.portfolioPwa.title,
       desc: t.projects.cards.portfolioPwa.description,
@@ -61,6 +71,15 @@ export default function AllProjectsPage() {
       tags: ["Next.js", "React", "Supabase", "Tailwind CSS"],
       color: "from-zinc-900/40",
       link: "/projekty/vulkanizacja",
+    },
+    {
+      title: t.projects.cards.garageCustoms?.title || "Garage Customs",
+      desc: t.projects.cards.garageCustoms?.description || "Nowoczesna strona dla warsztatu samochodowego.",
+      image: "/garage-customs.jpg",
+      tags: ["Next.js", "React", "Framer Motion", "TypeScript"],
+      color: "from-red-900/40",
+      link: "https://garage.andrzejmich.ch/",
+      external: true,
     },
   ];
 
@@ -113,8 +132,8 @@ export default function AllProjectsPage() {
             </motion.p>
 
             <div className="grid md:grid-cols-2 gap-6">
-              {projects.map((project, i) => (
-                <Link key={project.title} href={project.link}>
+              {projects.map((project, i) => {
+                const CardContent = (
                   <motion.div
                     custom={i + 3}
                     variants={fadeUp}
@@ -157,8 +176,23 @@ export default function AllProjectsPage() {
                       </div>
                     </div>
                   </motion.div>
-                </Link>
-              ))}
+                );
+
+                return project.external ? (
+                  <a
+                    key={project.title}
+                    href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    {CardContent}
+                  </a>
+                ) : (
+                  <Link key={project.title} href={project.link}>
+                    {CardContent}
+                  </Link>
+                );
+              })}
             </div>
           </div>
         </div>
