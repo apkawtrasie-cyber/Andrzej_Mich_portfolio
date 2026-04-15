@@ -5,7 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ArrowLeft, ExternalLink, Calendar, Shield, Layers, Users, Smartphone, Zap } from "lucide-react";
+import { ArrowLeft, ExternalLink, Sparkles, Smartphone, Image as ImageIcon, Mail, Type, Zap } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -18,47 +18,50 @@ const fadeUp = {
 
 const technologies = [
   "Next.js 16",
+  "React 19",
   "TypeScript",
-  "Turborepo",
-  "Supabase",
-  "TanStack Query",
+  "JavaScript (JSX)",
   "Tailwind CSS",
-  "Radix UI"
+  "Framer Motion",
+  "Lucide React",
+  "Google Maps",
+  "Vercel",
+  "GitHub"
 ];
 
-export default function SanaBalancePage() {
+export default function GarageCustomsPage() {
   const { t } = useLanguage();
   
   const features = [
     {
-      icon: Calendar,
-      title: t.projects.cards.garageCustoms.detailPage?.features[0]?.title || "Zaawansowany System Rezerwacji",
-      description: t.projects.cards.garageCustoms.detailPage?.features[0]?.description || "System rezerwacji"
-    },
-    {
-      icon: Shield,
-      title: t.projects.cards.garageCustoms.detailPage?.features[1]?.title || "Panel Administracyjny",
-      description: t.projects.cards.garageCustoms.detailPage?.features[1]?.description || "Panel admin"
-    },
-    {
-      icon: Layers,
-      title: t.projects.cards.garageCustoms.detailPage?.features[2]?.title || "Architektura Monorepo",
-      description: t.projects.cards.garageCustoms.detailPage?.features[2]?.description || "Turborepo"
-    },
-    {
-      icon: Users,
-      title: t.projects.cards.garageCustoms.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
-      description: t.projects.cards.garageCustoms.detailPage?.features[3]?.description || "System autentykacji"
+      icon: Sparkles,
+      title: t.projects.cards.garageCustoms.detailPage?.features[0]?.title || "Zaawansowane Animacje",
+      description: t.projects.cards.garageCustoms.detailPage?.features[0]?.description || "Płynne efekty FadeUp, SlideLeft i ScaleIn reagujące na przewijanie (Framer Motion)"
     },
     {
       icon: Smartphone,
-      title: t.projects.cards.garageCustoms.detailPage?.features[4]?.title || "Responsywny Design",
-      description: t.projects.cards.garageCustoms.detailPage?.features[4]?.description || "Design system"
+      title: t.projects.cards.garageCustoms.detailPage?.features[1]?.title || "Responsywny Design",
+      description: t.projects.cards.garageCustoms.detailPage?.features[1]?.description || "Pełne dostosowanie układu do smartfonów, tabletów i komputerów stacjonarnych"
+    },
+    {
+      icon: ImageIcon,
+      title: t.projects.cards.garageCustoms.detailPage?.features[2]?.title || "Optymalizacja Obrazów",
+      description: t.projects.cards.garageCustoms.detailPage?.features[2]?.description || "Wykorzystanie Next.js Image do leniwego ładowania wysokiej jakości zdjęć stockowych"
+    },
+    {
+      icon: Mail,
+      title: t.projects.cards.garageCustoms.detailPage?.features[3]?.title || "Interaktywny Kontakt",
+      description: t.projects.cards.garageCustoms.detailPage?.features[3]?.description || "Modal z formularzem kontaktowym i zintegrowana mapa Google ułatwiająca dojazd"
+    },
+    {
+      icon: Type,
+      title: t.projects.cards.garageCustoms.detailPage?.features[4]?.title || "Nowoczesna Typografia",
+      description: t.projects.cards.garageCustoms.detailPage?.features[4]?.description || "Stylowe połączenie fontów Google (Oswald dla nagłówków i Inter dla czytelnej treści)"
     },
     {
       icon: Zap,
-      title: t.projects.cards.garageCustoms.detailPage?.features[5]?.title || "Wysoka Wydajność",
-      description: t.projects.cards.garageCustoms.detailPage?.features[5]?.description || "Optymalizacja"
+      title: t.projects.cards.garageCustoms.detailPage?.features[5]?.title || "Szybki Deployment",
+      description: t.projects.cards.garageCustoms.detailPage?.features[5]?.description || "Bezproblemowy hosting na platformie Vercel z integracją CI/CD przez repozytorium GitHub"
     }
   ];
 
@@ -89,13 +92,13 @@ export default function SanaBalancePage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="/garageCustoms.png"
-                alt="SanaBalance Platform"
+                src="/garage-customs.jpg"
+                alt="Garage Customs"
                 fill
                 className="object-cover"
                 priority
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-amber-900/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-red-900/40 to-transparent" />
             </div>
           </motion.div>
 
@@ -116,7 +119,7 @@ export default function SanaBalancePage() {
               {t.projects.cards.garageCustoms.detailPage?.fullDescription || t.projects.cards.garageCustoms.description}
             </p>
             <a
-              href="https://garageCustoms.andrzejmich.ch"
+              href="https://garage.andrzejmich.ch/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"

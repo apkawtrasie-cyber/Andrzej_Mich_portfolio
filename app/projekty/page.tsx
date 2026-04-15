@@ -25,7 +25,6 @@ interface Project {
   tags: string[];
   color: string;
   link: string;
-  external?: boolean;
 }
 
 export default function AllProjectsPage() {
@@ -78,8 +77,7 @@ export default function AllProjectsPage() {
       image: "/garage-customs.jpg",
       tags: ["Next.js", "React", "Framer Motion", "TypeScript"],
       color: "from-red-900/40",
-      link: "https://garage.andrzejmich.ch/",
-      external: true,
+      link: "/projekty/garage-customs",
     },
   ];
 
@@ -132,8 +130,8 @@ export default function AllProjectsPage() {
             </motion.p>
 
             <div className="grid md:grid-cols-2 gap-6">
-              {projects.map((project, i) => {
-                const CardContent = (
+              {projects.map((project, i) => (
+                <Link key={project.title} href={project.link}>
                   <motion.div
                     custom={i + 3}
                     variants={fadeUp}
@@ -176,23 +174,8 @@ export default function AllProjectsPage() {
                       </div>
                     </div>
                   </motion.div>
-                );
-
-                return project.external ? (
-                  <a
-                    key={project.title}
-                    href={project.link}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    {CardContent}
-                  </a>
-                ) : (
-                  <Link key={project.title} href={project.link}>
-                    {CardContent}
-                  </Link>
-                );
-              })}
+                </Link>
+              ))}
             </div>
           </div>
         </div>
