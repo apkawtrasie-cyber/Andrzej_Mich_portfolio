@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ArrowLeft, ExternalLink, Languages, Zap, Wind, Grid3x3, Code2, Smartphone } from "lucide-react";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
+import { ArrowLeft, ExternalLink, Calendar, Shield, Layers, Users, Smartphone, Zap } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -17,51 +18,49 @@ const fadeUp = {
 };
 
 const technologies = [
-  "HTML5",
-  "Tailwind CSS v3",
-  "Vanilla JavaScript (ES6+)",
-  "Lenis",
-  "GSAP & ScrollTrigger",
-  "IntersectionObserver API",
-  "WebP Format",
-  "Google Maps Facade",
-  "Vercel",
-  "GitHub"
+  "Next.js 16",
+  "TypeScript",
+  "Turborepo",
+  "Supabase",
+  "TanStack Query",
+  "Tailwind CSS",
+  "Radix UI"
 ];
 
-export default function PasiekaZlotyNektarPage() {
+export default function SanaBalancePage() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
   
   const features = [
     {
-      icon: Languages,
-      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[0]?.title || "Wielojęzyczność (i18n)",
-      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[0]?.description || "Autorski moduł tłumaczeń wspierający 5 języków (PL, EN, DE, IT, FR) z zapisem preferencji w localStorage"
+      icon: Calendar,
+      title: t.projects.cards.sanabalance.detailPage?.features[0]?.title || "Zaawansowany System Rezerwacji",
+      description: t.projects.cards.sanabalance.detailPage?.features[0]?.description || "System rezerwacji"
     },
     {
-      icon: Zap,
-      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[1]?.title || "Maksymalna Wydajność",
-      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[1]?.description || "Critical CSS inline, asynchroniczne ładowanie, format WebP, Google Maps Facade Pattern dla błyskawicznego FCP"
+      icon: Shield,
+      title: t.projects.cards.sanabalance.detailPage?.features[1]?.title || "Panel Administracyjny",
+      description: t.projects.cards.sanabalance.detailPage?.features[1]?.description || "Panel admin"
     },
     {
-      icon: Wind,
-      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[2]?.title || "Płynne Animacje",
-      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[2]?.description || "Lenis Smooth Scrolling, GSAP Parallax (spadające krople miodu), IntersectionObserver API dla efektów slide-in"
+      icon: Layers,
+      title: t.projects.cards.sanabalance.detailPage?.features[2]?.title || "Architektura Monorepo",
+      description: t.projects.cards.sanabalance.detailPage?.features[2]?.description || "Turborepo"
     },
     {
-      icon: Grid3x3,
-      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[3]?.title || "Asymetryczny Grid Produktów",
-      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[3]?.description || "Elegancka struktura magazynowa z Glassmorphism panelami i dedykowanymi proporcjami aspect-ratio"
-    },
-    {
-      icon: Code2,
-      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[4]?.title || "Vanilla JavaScript",
-      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[4]?.description || "Lekki stos bez React/Vue - czysty ES6+ dla maksymalnej szybkości i minimalnego bundle size"
+      icon: Users,
+      title: t.projects.cards.sanabalance.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
+      description: t.projects.cards.sanabalance.detailPage?.features[3]?.description || "System autentykacji"
     },
     {
       icon: Smartphone,
-      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[5]?.title || "Sticky Mobile CTA",
-      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[5]?.description || "Pływający przycisk \"Zadzwoń\" dla użytkowników mobilnych z inteligentnym pojawianiem się po scrollu"
+      title: t.projects.cards.sanabalance.detailPage?.features[4]?.title || "Responsywny Design",
+      description: t.projects.cards.sanabalance.detailPage?.features[4]?.description || "Design system"
+    },
+    {
+      icon: Zap,
+      title: t.projects.cards.sanabalance.detailPage?.features[5]?.title || "Wysoka Wydajność",
+      description: t.projects.cards.sanabalance.detailPage?.features[5]?.description || "Optymalizacja"
     }
   ];
 
@@ -75,7 +74,7 @@ export default function PasiekaZlotyNektarPage() {
           custom={0}
         >
           <Link 
-            href="/#projekty" 
+            href={lp("/#projekty")} 
             className="inline-flex items-center gap-2 text-mint hover:text-mint/80 transition-colors mb-8"
           >
             <ArrowLeft size={20} />
@@ -92,8 +91,8 @@ export default function PasiekaZlotyNektarPage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="/pasieka-andrzej-mich.jpg"
-                alt="Pasieka Złoty Nektar"
+                src="/sanbalance.ch.png"
+                alt="SanaBalance Platform"
                 fill
                 className="object-cover"
                 priority
@@ -113,13 +112,13 @@ export default function PasiekaZlotyNektarPage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              {t.projects.cards.pasiekaZlotyNektar.title}
+              {t.projects.cards.sanabalance.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              {t.projects.cards.pasiekaZlotyNektar.detailPage?.fullDescription || t.projects.cards.pasiekaZlotyNektar.description}
+              {t.projects.cards.sanabalance.detailPage?.fullDescription || t.projects.cards.sanabalance.description}
             </p>
             <a
-              href="https://pasieka.andrzejmich.ch/"
+              href="https://sanabalance.ch"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
@@ -186,7 +185,7 @@ export default function PasiekaZlotyNektarPage() {
           <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              {t.projects.cards.pasiekaZlotyNektar.detailPage?.aboutProject?.map((paragraph, index) => (
+              {t.projects.cards.sanabalance.detailPage?.aboutProject?.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>

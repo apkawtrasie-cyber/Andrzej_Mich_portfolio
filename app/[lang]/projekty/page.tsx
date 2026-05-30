@@ -8,6 +8,7 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { ExternalLink, ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/common/Navbar";
 import { Footer } from "@/components/common/Footer";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -29,6 +30,7 @@ interface Project {
 
 export default function AllProjectsPage() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
 
   const projects: Project[] = [
     {
@@ -117,7 +119,7 @@ export default function AllProjectsPage() {
               className="mb-8"
             >
               <Link
-                href="/"
+                href={lp("/")}
                 className="inline-flex items-center text-sm font-medium text-muted hover:text-mint transition-colors"
               >
                 <ArrowLeft className="w-4 h-4 mr-2" />
@@ -147,7 +149,7 @@ export default function AllProjectsPage() {
 
             <div className="grid md:grid-cols-2 gap-6">
               {projects.map((project, i) => (
-                <Link key={project.title} href={project.link}>
+                <Link key={project.title} href={lp(project.link)}>
                   <motion.div
                     custom={i + 3}
                     variants={fadeUp}

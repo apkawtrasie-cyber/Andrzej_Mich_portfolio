@@ -1,8 +1,7 @@
 import type { Metadata } from "next";
 import { Inter, Space_Grotesk } from "next/font/google";
 import "./globals.css";
-import { LanguageProvider } from "@/contexts/LanguageContext";
-import { CookieBanner } from "@/components/common/CookieBanner";
+import { headers } from "next/headers";
 
 const inter = Inter({
   variable: "--font-inter",
@@ -92,7 +91,7 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: Readonly<{
   children: React.ReactNode;
@@ -139,19 +138,20 @@ export default function RootLayout({
     ]
   };
 
+  const headersList = await headers();
+  const lang = headersList.get('x-lang') || 'pl';
+
   return (
-    <html lang="pl" className={`${inter.variable} ${spaceGrotesk.variable}`} suppressHydrationWarning>
-      <head>
+    <html lang={lang} className={`${inter.variable} ${spaceGrotesk.variable}`} suppressHydrationWarning>
+      <head suppressHydrationWarning>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}
+          suppressHydrationWarning
         />
       </head>
       <body className="antialiased" suppressHydrationWarning>
-        <LanguageProvider>
-          {children}
-          <CookieBanner />
-        </LanguageProvider>
+        {children}
       </body>
     </html>
   );

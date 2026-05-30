@@ -8,6 +8,7 @@ import { Menu, X } from "lucide-react";
 import { cn } from "@/components/lib/utils";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { LanguageSwitcher } from "@/components/common/LanguageSwitcher";
+import { useLocalizedPath, isHomePage } from "@/lib/i18n/navigation";
 
 
 export function Navbar() {
@@ -41,8 +42,10 @@ export function Navbar() {
     };
   }, [isMenuOpen]);
 
+  const lp = useLocalizedPath();
+
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    if (window.location.pathname !== "/") {
+    if (!isHomePage(window.location.pathname)) {
       return; // Domyślne działanie linku zadziała (przekierowanie na stronę główną z kotwicą)
     }
     
@@ -68,7 +71,7 @@ export function Navbar() {
           <div className="flex items-center justify-between">
             {/* Logo */}
             <Link
-              href="/"
+              href={lp("/")}
               className="flex items-center"
               onClick={() => setIsMenuOpen(false)}
             >
@@ -87,7 +90,7 @@ export function Navbar() {
                 {navLinks.map((link) => (
                   <li key={link.href}>
                     <Link
-                      href={`/${link.href}`}
+                      href={lp(`/${link.href}`)}
                       onClick={(e) => handleNavClick(e, link.href)}
                       className="text-sm font-heading font-medium text-muted hover:text-foreground transition-colors"
                     >
@@ -98,7 +101,7 @@ export function Navbar() {
               </ul>
               <LanguageSwitcher />
               <Link
-                href="/#kontakt"
+                href={lp("/#kontakt")}
                 onClick={(e) => handleNavClick(e, "#kontakt")}
                 className="bg-mint text-background px-5 py-2.5 rounded-lg text-sm font-heading font-semibold hover:bg-mint/90 transition-colors"
               >
@@ -130,7 +133,7 @@ export function Navbar() {
           {/* Header row inside menu */}
           <div className="flex-shrink-0 border-b border-white/10 px-4 py-4 flex items-center justify-between">
             <Link
-              href="/"
+              href={lp("/")}
               className="flex items-center"
               onClick={() => setIsMenuOpen(false)}
             >
@@ -158,7 +161,7 @@ export function Navbar() {
             {navLinks.map((link) => (
               <Link
                 key={link.href}
-                href={`/${link.href}`}
+                href={lp(`/${link.href}`)}
                 onClick={(e) => handleNavClick(e, link.href)}
                 className="text-2xl font-heading font-medium text-white hover:text-mint transition-colors"
               >
@@ -166,7 +169,7 @@ export function Navbar() {
               </Link>
             ))}
             <Link
-              href="/#kontakt"
+              href={lp("/#kontakt")}
               onClick={(e) => handleNavClick(e, "#kontakt")}
               className="mt-2 inline-block bg-mint text-background px-8 py-3 rounded-lg text-lg font-heading font-semibold hover:bg-mint/90 transition-colors"
             >

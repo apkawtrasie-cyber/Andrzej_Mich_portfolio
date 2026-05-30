@@ -6,10 +6,12 @@ import { useLanguage } from "@/contexts/LanguageContext";
 import { Button } from "@/components/ui/button";
 import Link from "next/link";
 import { Cookie } from "lucide-react";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
 
 export function CookieBanner() {
   const [isVisible, setIsVisible] = useState(false);
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
 
   useEffect(() => {
     const consent = localStorage.getItem("cookie-consent");
@@ -46,7 +48,7 @@ export function CookieBanner() {
                   <p className="text-muted text-xs leading-relaxed max-w-3xl">
                     {t.cookies.description}{" "}
                     <Link
-                      href="/polityka-prywatnosci"
+                      href={lp("/polityka-prywatnosci")}
                       className="text-mint hover:underline font-medium"
                     >
                       {t.cookies.policyLink}

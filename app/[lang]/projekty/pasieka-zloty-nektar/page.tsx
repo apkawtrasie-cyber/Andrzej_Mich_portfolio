@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ArrowLeft, ExternalLink, Scissors, Calendar, Users, Palette, Smartphone, Globe } from "lucide-react";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
+import { ArrowLeft, ExternalLink, Languages, Zap, Wind, Grid3x3, Code2, Smartphone } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -17,49 +18,52 @@ const fadeUp = {
 };
 
 const technologies = [
-  "Next.js",
-  "React",
-  "Node.js",
-  "TypeScript",
-  "Supabase",
-  "Tailwind CSS",
-  "Responsive Design",
-  "Geist Font"
+  "HTML5",
+  "Tailwind CSS v3",
+  "Vanilla JavaScript (ES6+)",
+  "Lenis",
+  "GSAP & ScrollTrigger",
+  "IntersectionObserver API",
+  "WebP Format",
+  "Google Maps Facade",
+  "Vercel",
+  "GitHub"
 ];
 
-export default function CoiffeurPage() {
+export default function PasiekaZlotyNektarPage() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
   
   const features = [
     {
-      icon: Scissors,
-      title: t.projects.cards.coiffeur.detailPage?.features[0]?.title || "Prezentacja Usług",
-      description: t.projects.cards.coiffeur.detailPage?.features[0]?.description || "Galeria usług"
+      icon: Languages,
+      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[0]?.title || "Wielojęzyczność (i18n)",
+      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[0]?.description || "Autorski moduł tłumaczeń wspierający 5 języków (PL, EN, DE, IT, FR) z zapisem preferencji w localStorage"
     },
     {
-      icon: Calendar,
-      title: t.projects.cards.coiffeur.detailPage?.features[1]?.title || "System Rezerwacji",
-      description: t.projects.cards.coiffeur.detailPage?.features[1]?.description || "Rezerwacja online"
+      icon: Zap,
+      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[1]?.title || "Maksymalna Wydajność",
+      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[1]?.description || "Critical CSS inline, asynchroniczne ładowanie, format WebP, Google Maps Facade Pattern dla błyskawicznego FCP"
     },
     {
-      icon: Users,
-      title: t.projects.cards.coiffeur.detailPage?.features[2]?.title || "Obsługa Klientów",
-      description: t.projects.cards.coiffeur.detailPage?.features[2]?.description || "Sekcje dedykowane"
+      icon: Wind,
+      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[2]?.title || "Płynne Animacje",
+      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[2]?.description || "Lenis Smooth Scrolling, GSAP Parallax (spadające krople miodu), IntersectionObserver API dla efektów slide-in"
     },
     {
-      icon: Palette,
-      title: t.projects.cards.coiffeur.detailPage?.features[3]?.title || "Elegancki Design",
-      description: t.projects.cards.coiffeur.detailPage?.features[3]?.description || "Nowoczesny interfejs"
+      icon: Grid3x3,
+      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[3]?.title || "Asymetryczny Grid Produktów",
+      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[3]?.description || "Elegancka struktura magazynowa z Glassmorphism panelami i dedykowanymi proporcjami aspect-ratio"
+    },
+    {
+      icon: Code2,
+      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[4]?.title || "Vanilla JavaScript",
+      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[4]?.description || "Lekki stos bez React/Vue - czysty ES6+ dla maksymalnej szybkości i minimalnego bundle size"
     },
     {
       icon: Smartphone,
-      title: t.projects.cards.coiffeur.detailPage?.features[4]?.title || "Responsywność",
-      description: t.projects.cards.coiffeur.detailPage?.features[4]?.description || "Pełna responsywność"
-    },
-    {
-      icon: Globe,
-      title: t.projects.cards.coiffeur.detailPage?.features[5]?.title || "Optymalizacja SEO",
-      description: t.projects.cards.coiffeur.detailPage?.features[5]?.description || "Optymalizacja SEO"
+      title: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[5]?.title || "Sticky Mobile CTA",
+      description: t.projects.cards.pasiekaZlotyNektar.detailPage?.features[5]?.description || "Pływający przycisk \"Zadzwoń\" dla użytkowników mobilnych z inteligentnym pojawianiem się po scrollu"
     }
   ];
 
@@ -73,7 +77,7 @@ export default function CoiffeurPage() {
           custom={0}
         >
           <Link 
-            href="/#projekty" 
+            href={lp("/#projekty")} 
             className="inline-flex items-center gap-2 text-mint hover:text-mint/80 transition-colors mb-8"
           >
             <ArrowLeft size={20} />
@@ -90,13 +94,13 @@ export default function CoiffeurPage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="/coiffeur.png"
-                alt="Coiffeur Salon"
+                src="/pasieka-andrzej-mich.jpg"
+                alt="Pasieka Złoty Nektar"
                 fill
                 className="object-cover"
                 priority
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-amber-900/40 to-transparent" />
             </div>
           </motion.div>
 
@@ -111,13 +115,13 @@ export default function CoiffeurPage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              {t.projects.cards.coiffeur.title}
+              {t.projects.cards.pasiekaZlotyNektar.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              {t.projects.cards.coiffeur.detailPage?.fullDescription || t.projects.cards.coiffeur.description}
+              {t.projects.cards.pasiekaZlotyNektar.detailPage?.fullDescription || t.projects.cards.pasiekaZlotyNektar.description}
             </p>
             <a
-              href="https://fryzjer--fryzjer-341ff.europe-west4.hosted.app/"
+              href="https://pasieka.andrzejmich.ch/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
@@ -184,7 +188,7 @@ export default function CoiffeurPage() {
           <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              {t.projects.cards.coiffeur.detailPage?.aboutProject?.map((paragraph, index) => (
+              {t.projects.cards.pasiekaZlotyNektar.detailPage?.aboutProject?.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>

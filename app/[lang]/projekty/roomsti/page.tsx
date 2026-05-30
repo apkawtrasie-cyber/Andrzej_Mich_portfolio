@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ArrowLeft, ExternalLink, Languages, Sparkles, ShoppingCart, UserCircle, Smartphone, Zap } from "lucide-react";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
+import { ArrowLeft, ExternalLink, BookOpen, Trophy, Users, BarChart3, Smartphone, Globe } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -17,51 +18,51 @@ const fadeUp = {
 };
 
 const technologies = [
-  "Next.js 16.2.1 (Turbopack)",
-  "React 19.2.4",
-  "TypeScript 5.x",
-  "Tailwind CSS 4.x",
-  "GSAP 3.14.2",
-  "@gsap/react 2.1.2",
-  "Lucide React 1.7.0",
-  "React Context API",
-  "Vercel",
-  "GitHub"
+  "React",
+  "Firebase",
+  "Material-UI",
+  "PWA",
+  "JavaScript",
+  "Firestore",
+  "Firebase Auth",
+  "Firebase Hosting",
+  "Responsive Design"
 ];
 
-export default function IcemaniaPage() {
+export default function RoomstiPage() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
   
   const features = [
     {
-      icon: Languages,
-      title: t.projects.cards.icemania.detailPage?.features[0]?.title || "System Wielojęzyczny",
-      description: t.projects.cards.icemania.detailPage?.features[0]?.description || "Własny system i18n wspierający 3 języki (Polski, Angielski, Niemiecki) z ~300 kluczami tłumaczeń i persystencją w localStorage"
+      icon: BookOpen,
+      title: t.projects.cards.roomsti.detailPage?.features[0]?.title || "Interaktywne Quizy",
+      description: t.projects.cards.roomsti.detailPage?.features[0]?.description || "System quizów"
     },
     {
-      icon: Sparkles,
-      title: t.projects.cards.icemania.detailPage?.features[1]?.title || "Zaawansowane Animacje",
-      description: t.projects.cards.icemania.detailPage?.features[1]?.description || "GSAP 3.14 z ScrollTrigger dla scroll-based animations, parallax effects i staggered card animations"
+      icon: Trophy,
+      title: t.projects.cards.roomsti.detailPage?.features[1]?.title || "Gamifikacja",
+      description: t.projects.cards.roomsti.detailPage?.features[1]?.description || "System punktów"
     },
     {
-      icon: ShoppingCart,
-      title: t.projects.cards.icemania.detailPage?.features[2]?.title || "Menu & Zamówienia",
-      description: t.projects.cards.icemania.detailPage?.features[2]?.description || "Pełne menu produktów z filtrowaniem, szczegóły produktów, koszyk zakupowy i system składania zamówień"
+      icon: BarChart3,
+      title: t.projects.cards.roomsti.detailPage?.features[2]?.title || "Śledzenie Postępów",
+      description: t.projects.cards.roomsti.detailPage?.features[2]?.description || "Statystyki"
     },
     {
-      icon: UserCircle,
-      title: t.projects.cards.icemania.detailPage?.features[3]?.title || "Panel Użytkownika",
-      description: t.projects.cards.icemania.detailPage?.features[3]?.description || "Autentykacja z AuthContext, panel zamówień (aktywne/archiwum), profil użytkownika i historia zakupów"
+      icon: Users,
+      title: t.projects.cards.roomsti.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
+      description: t.projects.cards.roomsti.detailPage?.features[3]?.description || "System autentykacji"
     },
     {
       icon: Smartphone,
-      title: t.projects.cards.icemania.detailPage?.features[4]?.title || "Responsywny Design",
-      description: t.projects.cards.icemania.detailPage?.features[4]?.description || "Mobile-first approach z dedykowanym MobileBottomNav, adaptacyjnymi layoutami i custom design system"
+      title: t.projects.cards.roomsti.detailPage?.features[4]?.title || "Progressive Web App",
+      description: t.projects.cards.roomsti.detailPage?.features[4]?.description || "Instalacja mobilna"
     },
     {
-      icon: Zap,
-      title: t.projects.cards.icemania.detailPage?.features[5]?.title || "Optymalizacja Wydajności",
-      description: t.projects.cards.icemania.detailPage?.features[5]?.description || "Next.js 16 z Turbopack, React Compiler, automatyczna optymalizacja obrazów i code splitting"
+      icon: Globe,
+      title: t.projects.cards.roomsti.detailPage?.features[5]?.title || "Wielojęzyczność",
+      description: t.projects.cards.roomsti.detailPage?.features[5]?.description || "Wsparcie języków"
     }
   ];
 
@@ -75,7 +76,7 @@ export default function IcemaniaPage() {
           custom={0}
         >
           <Link 
-            href="/#projekty" 
+            href={lp("/#projekty")} 
             className="inline-flex items-center gap-2 text-mint hover:text-mint/80 transition-colors mb-8"
           >
             <ArrowLeft size={20} />
@@ -92,13 +93,13 @@ export default function IcemaniaPage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="/icemania.andrzejmich.jpg"
-                alt="Icemania"
+                src="/roomsti.png"
+                alt="Roomsti Platform"
                 fill
                 className="object-cover"
                 priority
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-pink-900/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-teal-900/40 to-transparent" />
             </div>
           </motion.div>
 
@@ -113,13 +114,13 @@ export default function IcemaniaPage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              {t.projects.cards.icemania.title}
+              {t.projects.cards.roomsti.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              {t.projects.cards.icemania.detailPage?.fullDescription || t.projects.cards.icemania.description}
+              {t.projects.cards.roomsti.detailPage?.fullDescription || t.projects.cards.roomsti.description}
             </p>
             <a
-              href="https://icemania.andrzejmich.ch/"
+              href="https://roomsti.web.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
@@ -186,7 +187,7 @@ export default function IcemaniaPage() {
           <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              {t.projects.cards.icemania.detailPage?.aboutProject?.map((paragraph, index) => (
+              {t.projects.cards.roomsti.detailPage?.aboutProject?.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>

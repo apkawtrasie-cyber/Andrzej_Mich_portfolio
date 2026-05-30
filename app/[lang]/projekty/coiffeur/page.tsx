@@ -5,7 +5,8 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { ArrowLeft, ExternalLink, Code2, Smartphone, Zap, Shield } from "lucide-react";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
+import { ArrowLeft, ExternalLink, Scissors, Calendar, Users, Palette, Smartphone, Globe } from "lucide-react";
 
 const fadeUp = {
   hidden: { opacity: 0, y: 28 },
@@ -17,39 +18,50 @@ const fadeUp = {
 };
 
 const technologies = [
-  "Next.js 16",
+  "Next.js",
+  "React",
+  "Node.js",
   "TypeScript",
+  "Supabase",
   "Tailwind CSS",
-  "Framer Motion",
-  "PWA",
-  "Vercel",
-  "Git",
-  "Responsive Design"
+  "Responsive Design",
+  "Geist Font"
 ];
 
-export default function PortfolioPWAPage() {
+export default function CoiffeurPage() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
   
   const features = [
     {
+      icon: Scissors,
+      title: t.projects.cards.coiffeur.detailPage?.features[0]?.title || "Prezentacja Usług",
+      description: t.projects.cards.coiffeur.detailPage?.features[0]?.description || "Galeria usług"
+    },
+    {
+      icon: Calendar,
+      title: t.projects.cards.coiffeur.detailPage?.features[1]?.title || "System Rezerwacji",
+      description: t.projects.cards.coiffeur.detailPage?.features[1]?.description || "Rezerwacja online"
+    },
+    {
+      icon: Users,
+      title: t.projects.cards.coiffeur.detailPage?.features[2]?.title || "Obsługa Klientów",
+      description: t.projects.cards.coiffeur.detailPage?.features[2]?.description || "Sekcje dedykowane"
+    },
+    {
+      icon: Palette,
+      title: t.projects.cards.coiffeur.detailPage?.features[3]?.title || "Elegancki Design",
+      description: t.projects.cards.coiffeur.detailPage?.features[3]?.description || "Nowoczesny interfejs"
+    },
+    {
       icon: Smartphone,
-      title: t.projects.cards.portfolioPwa.detailPage?.features[0]?.title || "Progressive Web App",
-      description: t.projects.cards.portfolioPwa.detailPage?.features[0]?.description || "Pełne wsparcie dla PWA"
+      title: t.projects.cards.coiffeur.detailPage?.features[4]?.title || "Responsywność",
+      description: t.projects.cards.coiffeur.detailPage?.features[4]?.description || "Pełna responsywność"
     },
     {
-      icon: Zap,
-      title: t.projects.cards.portfolioPwa.detailPage?.features[1]?.title || "Wysoka Wydajność",
-      description: t.projects.cards.portfolioPwa.detailPage?.features[1]?.description || "Optymalizacja"
-    },
-    {
-      icon: Code2,
-      title: t.projects.cards.portfolioPwa.detailPage?.features[2]?.title || "Nowoczesny Stack",
-      description: t.projects.cards.portfolioPwa.detailPage?.features[2]?.description || "Najnowsze technologie"
-    },
-    {
-      icon: Shield,
-      title: t.projects.cards.portfolioPwa.detailPage?.features[3]?.title || "SEO Optimized",
-      description: t.projects.cards.portfolioPwa.detailPage?.features[3]?.description || "Optymalizacja SEO"
+      icon: Globe,
+      title: t.projects.cards.coiffeur.detailPage?.features[5]?.title || "Optymalizacja SEO",
+      description: t.projects.cards.coiffeur.detailPage?.features[5]?.description || "Optymalizacja SEO"
     }
   ];
 
@@ -63,7 +75,7 @@ export default function PortfolioPWAPage() {
           custom={0}
         >
           <Link 
-            href="/#projekty" 
+            href={lp("/#projekty")} 
             className="inline-flex items-center gap-2 text-mint hover:text-mint/80 transition-colors mb-8"
           >
             <ArrowLeft size={20} />
@@ -80,13 +92,13 @@ export default function PortfolioPWAPage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="/andrzej_mich_v1.png"
-                alt="Portfolio PWA"
+                src="/coiffeur.png"
+                alt="Coiffeur Salon"
                 fill
                 className="object-cover"
                 priority
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-blue-900/40 to-transparent" />
+              <div className="absolute inset-0 bg-gradient-to-t from-purple-900/40 to-transparent" />
             </div>
           </motion.div>
 
@@ -101,13 +113,13 @@ export default function PortfolioPWAPage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              {t.projects.cards.portfolioPwa.title}
+              {t.projects.cards.coiffeur.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              {t.projects.cards.portfolioPwa.detailPage?.fullDescription || t.projects.cards.portfolioPwa.description}
+              {t.projects.cards.coiffeur.detailPage?.fullDescription || t.projects.cards.coiffeur.description}
             </p>
             <a
-              href="https://andrzejmich-bcbee.web.app/"
+              href="https://fryzjer--fryzjer-341ff.europe-west4.hosted.app/"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
@@ -126,7 +138,7 @@ export default function PortfolioPWAPage() {
           className="mb-16"
         >
           <h2 className="font-heading font-bold text-3xl mb-8">{t.projects.keyFeatures}</h2>
-          <div className="grid md:grid-cols-2 gap-6">
+          <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
             {features.map((feature, i) => (
               <motion.div
                 key={feature.title}
@@ -150,7 +162,7 @@ export default function PortfolioPWAPage() {
           variants={fadeUp}
           initial="hidden"
           animate="visible"
-          custom={8}
+          custom={10}
         >
           <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.techStack}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
@@ -168,13 +180,13 @@ export default function PortfolioPWAPage() {
           variants={fadeUp}
           initial="hidden"
           animate="visible"
-          custom={9}
+          custom={11}
           className="mt-16"
         >
           <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              {t.projects.cards.portfolioPwa.detailPage?.aboutProject?.map((paragraph, index) => (
+              {t.projects.cards.coiffeur.detailPage?.aboutProject?.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>

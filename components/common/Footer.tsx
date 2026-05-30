@@ -4,6 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Linkedin, Facebook, Mail, Phone, MapPin } from "lucide-react";
+import { useLocalizedPath, isHomePage } from "@/lib/i18n/navigation";
 
 
 const socials = [
@@ -22,10 +23,11 @@ export function Footer() {
     { label: t.nav.contact, href: "#kontakt" },
   ];
 
+  const lp = useLocalizedPath();
+
   const handleNavClick = (href: string) => {
-    // Jeżeli jesteśmy na podstronach (np. regulamin), wymuszamy powrót do strony głównej przed scrollowaniem
-    if (window.location.pathname !== "/") {
-      window.location.href = `/${href}`;
+    if (!isHomePage(window.location.pathname)) {
+      window.location.href = lp(`/${href}`);
       return;
     }
     const el = document.querySelector(href);
@@ -38,7 +40,7 @@ export function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mb-12">
           {/* Kolumna 1: O mnie */}
           <div className="space-y-4">
-            <Link href="/" className="inline-flex">
+            <Link href={lp("/")} className="inline-flex">
               <Image
                 src="/logo_andrzej_mich.svg"
                 alt="Andrzej Mich"
@@ -111,10 +113,10 @@ export function Footer() {
         <div className="pt-8 border-t border-border flex flex-col sm:flex-row items-center justify-between gap-4 text-muted text-xs">
           <p>© {new Date().getFullYear()} Andrzej Mich. {t.footer.rights}</p>
           <div className="flex items-center gap-4">
-            <Link href="/polityka-prywatnosci" className="hover:text-mint transition-colors">
+            <Link href={lp("/polityka-prywatnosci")} className="hover:text-mint transition-colors">
               {t.footer.privacy}
             </Link>
-            <Link href="/regulamin" className="hover:text-mint transition-colors">
+            <Link href={lp("/regulamin")} className="hover:text-mint transition-colors">
               {t.footer.terms}
             </Link>
           </div>

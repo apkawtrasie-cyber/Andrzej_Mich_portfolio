@@ -79,7 +79,7 @@ export function About() {
           >
             {!imgError ? (
               <Image
-                src="/portrait-v2.png"
+                src="/portrait-v2.jpg"
                 alt="Andrzej Mich – portret"
                 fill
                 className="object-cover object-top"

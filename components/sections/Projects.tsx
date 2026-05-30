@@ -7,6 +7,7 @@ import { Badge } from "@/components/ui/badge";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { ExternalLink, ArrowRight } from "lucide-react";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
 
 
 const fadeUp = {
@@ -21,6 +22,7 @@ const fadeUp = {
 export function Projects() {
   const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
+  const lp = useLocalizedPath();
 
   const projects = [
     {
@@ -149,7 +151,7 @@ export function Projects() {
           className="flex justify-center"
         >
           <Link
-            href="/projekty"
+            href={lp("/projekty")}
             className="inline-flex items-center gap-2 px-8 py-4 bg-surface hover:bg-mint/10 border border-border hover:border-mint/30 rounded-xl text-foreground font-heading font-medium transition-all duration-300 group"
           >
             {t.projects.seeMore || "Zobacz więcej projektów"}

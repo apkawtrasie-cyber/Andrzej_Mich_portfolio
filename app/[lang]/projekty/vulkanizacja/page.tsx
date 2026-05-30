@@ -5,6 +5,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { Badge } from "@/components/ui/badge";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
 import { ArrowLeft, ExternalLink, Calendar, Shield, Layers, Users, Smartphone, Zap } from "lucide-react";
 
 const fadeUp = {
@@ -28,37 +29,38 @@ const technologies = [
 
 export default function SanaBalancePage() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
   
   const features = [
     {
       icon: Calendar,
-      title: t.projects.cards.sanabalance.detailPage?.features[0]?.title || "Zaawansowany System Rezerwacji",
-      description: t.projects.cards.sanabalance.detailPage?.features[0]?.description || "System rezerwacji"
+      title: t.projects.cards.vulkanizacja.detailPage?.features[0]?.title || "Zaawansowany System Rezerwacji",
+      description: t.projects.cards.vulkanizacja.detailPage?.features[0]?.description || "System rezerwacji"
     },
     {
       icon: Shield,
-      title: t.projects.cards.sanabalance.detailPage?.features[1]?.title || "Panel Administracyjny",
-      description: t.projects.cards.sanabalance.detailPage?.features[1]?.description || "Panel admin"
+      title: t.projects.cards.vulkanizacja.detailPage?.features[1]?.title || "Panel Administracyjny",
+      description: t.projects.cards.vulkanizacja.detailPage?.features[1]?.description || "Panel admin"
     },
     {
       icon: Layers,
-      title: t.projects.cards.sanabalance.detailPage?.features[2]?.title || "Architektura Monorepo",
-      description: t.projects.cards.sanabalance.detailPage?.features[2]?.description || "Turborepo"
+      title: t.projects.cards.vulkanizacja.detailPage?.features[2]?.title || "Architektura Monorepo",
+      description: t.projects.cards.vulkanizacja.detailPage?.features[2]?.description || "Turborepo"
     },
     {
       icon: Users,
-      title: t.projects.cards.sanabalance.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
-      description: t.projects.cards.sanabalance.detailPage?.features[3]?.description || "System autentykacji"
+      title: t.projects.cards.vulkanizacja.detailPage?.features[3]?.title || "Zarządzanie Użytkownikami",
+      description: t.projects.cards.vulkanizacja.detailPage?.features[3]?.description || "System autentykacji"
     },
     {
       icon: Smartphone,
-      title: t.projects.cards.sanabalance.detailPage?.features[4]?.title || "Responsywny Design",
-      description: t.projects.cards.sanabalance.detailPage?.features[4]?.description || "Design system"
+      title: t.projects.cards.vulkanizacja.detailPage?.features[4]?.title || "Responsywny Design",
+      description: t.projects.cards.vulkanizacja.detailPage?.features[4]?.description || "Design system"
     },
     {
       icon: Zap,
-      title: t.projects.cards.sanabalance.detailPage?.features[5]?.title || "Wysoka Wydajność",
-      description: t.projects.cards.sanabalance.detailPage?.features[5]?.description || "Optymalizacja"
+      title: t.projects.cards.vulkanizacja.detailPage?.features[5]?.title || "Wysoka Wydajność",
+      description: t.projects.cards.vulkanizacja.detailPage?.features[5]?.description || "Optymalizacja"
     }
   ];
 
@@ -72,7 +74,7 @@ export default function SanaBalancePage() {
           custom={0}
         >
           <Link 
-            href="/#projekty" 
+            href={lp("/#projekty")} 
             className="inline-flex items-center gap-2 text-mint hover:text-mint/80 transition-colors mb-8"
           >
             <ArrowLeft size={20} />
@@ -89,7 +91,7 @@ export default function SanaBalancePage() {
           >
             <div className="relative h-[400px] rounded-2xl overflow-hidden border border-border">
               <Image
-                src="/sanbalance.ch.png"
+                src="/vulkanizacja.png"
                 alt="SanaBalance Platform"
                 fill
                 className="object-cover"
@@ -110,13 +112,13 @@ export default function SanaBalancePage() {
               {t.projects.label}
             </p>
             <h1 className="font-heading font-bold text-4xl sm:text-5xl mb-4">
-              {t.projects.cards.sanabalance.title}
+              {t.projects.cards.vulkanizacja.title}
             </h1>
             <p className="text-muted text-lg leading-relaxed mb-6">
-              {t.projects.cards.sanabalance.detailPage?.fullDescription || t.projects.cards.sanabalance.description}
+              {t.projects.cards.vulkanizacja.detailPage?.fullDescription || t.projects.cards.vulkanizacja.description}
             </p>
             <a
-              href="https://sanabalance.ch"
+              href="https://vulkanizacja.andrzejmich.ch"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-mint text-background px-6 py-3 rounded-lg font-semibold hover:bg-mint/90 transition-colors w-fit"
@@ -183,7 +185,7 @@ export default function SanaBalancePage() {
           <h2 className="font-heading font-bold text-3xl mb-6">{t.projects.aboutProject}</h2>
           <div className="bg-surface border border-border rounded-xl p-8">
             <div className="space-y-4 text-muted leading-relaxed">
-              {t.projects.cards.sanabalance.detailPage?.aboutProject?.map((paragraph, index) => (
+              {t.projects.cards.vulkanizacja.detailPage?.aboutProject?.map((paragraph, index) => (
                 <p key={index}>{paragraph}</p>
               ))}
             </div>
