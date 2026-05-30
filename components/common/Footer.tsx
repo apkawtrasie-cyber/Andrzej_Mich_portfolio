@@ -3,11 +3,10 @@
 import Link from "next/link";
 import Image from "next/image";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Github, Linkedin, Facebook, Mail, Phone, MapPin } from "lucide-react";
+import { Linkedin, Facebook, Mail, Phone, MapPin } from "lucide-react";
 
 
 const socials = [
-  { icon: Github, href: "https://github.com/apkawtrasie-cyber", label: "GitHub" },
   { icon: Linkedin, href: "https://www.linkedin.com/in/andrzej-mich-549b60184/", label: "LinkedIn" },
   { icon: Facebook, href: "https://www.facebook.com/profile.php?id=61584211565810", label: "Facebook" },
 ];
