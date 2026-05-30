@@ -101,6 +101,12 @@ export default function RootLayout({
     "@context": "https://schema.org",
     "@type": "Product",
     "name": "Webdesign & App-Entwicklung Freelance",
+    "aggregateRating": {
+      "@type": "AggregateRating",
+      "ratingValue": "5",
+      "bestRating": "5",
+      "reviewCount": "2"
+    },
     "review": [
       {
         "@type": "Review",
@@ -115,6 +121,20 @@ export default function RootLayout({
           "url": "https://sanabalance.ch"
         },
         "reviewBody": "Professionelles Webdesign und super Betreuung! Unsere Wünsche wurden perfekt umgesetzt, die Google-Indexierung lief reibungslos und die Website sieht auf allen Geräten top aus. Sehr zu empfehlen!"
+      },
+      {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Santec Group GmbH",
+          "url": "https://santecgroup.ch"
+        },
+        "reviewBody": "Top Service von A bis Z! Wir brauchten dringend einen modernen Webauftritt für die Santec Group und die Umsetzung erfolgte unglaublich schnell. Die neue Homepage sieht nicht nur super aus, sondern ist auch technisch perfekt optimiert (inkl. der neuen Google-Indexierung). Vielen Dank für die schnelle und professionelle Umsetzung!"
       }
     ]
   };

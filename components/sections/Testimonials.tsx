@@ -1,9 +1,12 @@
 "use client";
 
-import { motion } from "framer-motion";
+import { motion, AnimatePresence } from "framer-motion";
+import { useEffect, useState } from "react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Star } from "lucide-react";
+import { Star, X } from "lucide-react";
+
+const MAX_QUOTE_LENGTH = 180;
 
 type Testimonial = {
   quote: string;
@@ -22,9 +25,10 @@ const testimonials: Testimonial[] = [
   },
   {
     quote:
-      "Niesamowita precyzja. Andrzej nie tylko koduje, ale doradza w kwestiach UI/UX, co znacząco wpłynęło na konwersję w naszym nowym serwisie.",
-    name: "Anna Nowak",
-    role: "Product Manager, RetailFlow",
+      "Top Service von A bis Z! Wir brauchten dringend einen modernen Webauftritt für die Santec Group und die Umsetzung erfolgte unglaublich schnell. Die neue Homepage sieht nicht nur super aus, sondern ist auch technisch perfekt optimiert (inkl. der neuen Google-Indexierung). Vielen Dank für die schnelle und professionelle Umsetzung!",
+    name: "Santec Group GmbH",
+    role: "santecgroup.ch",
+    link: "https://santecgroup.ch",
   },
   {
     quote:
@@ -46,6 +50,24 @@ const fadeUp = {
 export function Testimonials() {
   const { t } = useLanguage();
   const { ref, isInView } = useScrollAnimation();
+  const [activeIndex, setActiveIndex] = useState<number | null>(null);
+
+  useEffect(() => {
+    if (activeIndex === null) return;
+    const original = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    const onKey = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setActiveIndex(null);
+    };
+    window.addEventListener("keydown", onKey);
+    return () => {
+      document.body.style.overflow = original;
+      window.removeEventListener("keydown", onKey);
+    };
+  }, [activeIndex]);
+
+  const expandLabel = t.testimonials.readMore || "Rozwiń";
+  const closeLabel = t.testimonials.close || "Zamknij";
 
   return (
     <section id="opinie" ref={ref} className="py-24 lg:py-32 relative overflow-hidden">
@@ -94,9 +116,22 @@ export function Testimonials() {
                 ))}
               </div>
 
-              <p className="text-muted text-sm leading-relaxed italic flex-1 mb-6">
-                &ldquo;{t.quote}&rdquo;
-              </p>
+              <div className="flex-1 mb-6">
+                <p className="text-muted text-sm leading-relaxed italic">
+                  &ldquo;{t.quote.length > MAX_QUOTE_LENGTH
+                    ? `${t.quote.slice(0, MAX_QUOTE_LENGTH).trimEnd()}…`
+                    : t.quote}&rdquo;
+                </p>
+                {t.quote.length > MAX_QUOTE_LENGTH && (
+                  <button
+                    type="button"
+                    onClick={() => setActiveIndex(i)}
+                    className="mt-3 text-mint text-xs font-heading font-semibold uppercase tracking-wider hover:underline"
+                  >
+                    {expandLabel}
+                  </button>
+                )}
+              </div>
 
               <div className="flex items-center gap-3">
                 <div className="w-10 h-10 rounded-full bg-surface-3 flex items-center justify-center flex-shrink-0">
@@ -128,6 +163,76 @@ export function Testimonials() {
           ))}
         </div>
       </div>
+
+      <AnimatePresence>
+        {activeIndex !== null && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="fixed inset-0 z-50 flex items-center justify-center p-4 bg-black/70 backdrop-blur-sm"
+            onClick={() => setActiveIndex(null)}
+          >
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95, y: 20 }}
+              animate={{ opacity: 1, scale: 1, y: 0 }}
+              exit={{ opacity: 0, scale: 0.95, y: 20 }}
+              transition={{ duration: 0.25, ease: "easeOut" }}
+              role="dialog"
+              aria-modal="true"
+              onClick={(e) => e.stopPropagation()}
+              className="relative bg-surface border border-border rounded-2xl p-8 max-w-2xl w-full max-h-[85vh] overflow-y-auto"
+            >
+              <button
+                type="button"
+                onClick={() => setActiveIndex(null)}
+                aria-label={closeLabel}
+                className="absolute top-4 right-4 w-9 h-9 rounded-full bg-surface-3 hover:bg-surface-3/80 flex items-center justify-center text-muted hover:text-foreground transition-colors"
+              >
+                <X size={18} />
+              </button>
+
+              <div className="flex gap-1 mb-5">
+                {Array.from({ length: 5 }).map((_, si) => (
+                  <Star key={si} size={18} className="text-mint fill-mint" />
+                ))}
+              </div>
+
+              <p className="text-foreground text-base leading-relaxed italic mb-6">
+                &ldquo;{testimonials[activeIndex].quote}&rdquo;
+              </p>
+
+              <div className="flex items-center gap-3 pt-4 border-t border-border">
+                <div className="w-11 h-11 rounded-full bg-surface-3 flex items-center justify-center flex-shrink-0">
+                  <span className="text-mint font-heading font-bold text-base">
+                    {testimonials[activeIndex].name.charAt(0)}
+                  </span>
+                </div>
+                <div>
+                  <p className="text-foreground font-heading font-semibold text-base">
+                    {testimonials[activeIndex].name}
+                  </p>
+                  {testimonials[activeIndex].link ? (
+                    <a
+                      href={testimonials[activeIndex].link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-mint text-xs font-heading font-medium uppercase tracking-wider hover:underline"
+                    >
+                      {testimonials[activeIndex].role}
+                    </a>
+                  ) : (
+                    <p className="text-mint text-xs font-heading font-medium uppercase tracking-wider">
+                      {testimonials[activeIndex].role}
+                    </p>
+                  )}
+                </div>
+              </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </section>
   );
 }

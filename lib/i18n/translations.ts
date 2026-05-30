@@ -293,6 +293,8 @@ export const translations = {
       label: 'Referencje',
       title: 'Głosy zaufania.',
       description: 'Opinie zadowolonych klientów, z którymi miałem przyjemność współpracować.',
+      readMore: 'Rozwiń',
+      close: 'Zamknij',
     },
     contact: {
       label: 'Kontakt',
@@ -668,6 +670,8 @@ export const translations = {
       label: 'Referenzen',
       title: 'Stimmen des Vertrauens.',
       description: 'Meinungen zufriedener Kunden, mit denen ich zusammenarbeiten durfte.',
+      readMore: 'Mehr lesen',
+      close: 'Schließen',
     },
     contact: {
       label: 'Kontakt',
@@ -1043,6 +1047,8 @@ export const translations = {
       label: 'References',
       title: 'Voices of trust.',
       description: 'Opinions of satisfied clients I had the pleasure to work with.',
+      readMore: 'Read more',
+      close: 'Close',
     },
     contact: {
       label: 'Contact',
@@ -1418,6 +1424,8 @@ export const translations = {
       label: 'Referenze',
       title: 'Voci di fiducia.',
       description: 'Opinioni di clienti soddisfatti con cui ho avuto il piacere di lavorare.',
+      readMore: 'Leggi di più',
+      close: 'Chiudi',
     },
     contact: {
       label: 'Contatto',
@@ -1793,6 +1801,8 @@ export const translations = {
       label: 'Références',
       title: 'Voix de confiance.',
       description: 'Avis de clients satisfaits avec qui j\'ai eu le plaisir de travailler.',
+      readMore: 'Lire la suite',
+      close: 'Fermer',
     },
     contact: {
       label: 'Contact',
