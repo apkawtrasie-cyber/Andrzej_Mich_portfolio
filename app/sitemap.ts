@@ -15,14 +15,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
     "roomsti",
   ];
 
-  const sectionAnchors = [
-    "o-mnie",
-    "projekty",
-    "umiejetnosci",
-    "opinie",
-    "kontakt",
-  ];
-
   return [
     // Strona główna
     {
@@ -31,13 +23,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly",
       priority: 1.0,
     },
-    // Sekcje na stronie głównej (kotwice)
-    ...sectionAnchors.map((anchor) => ({
-      url: `${baseUrl}/#${anchor}`,
-      lastModified,
-      changeFrequency: "weekly" as const,
-      priority: 0.7,
-    })),
     // Strona z listą projektów
     {
       url: `${baseUrl}/projekty`,
