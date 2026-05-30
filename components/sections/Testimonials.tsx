@@ -5,12 +5,20 @@ import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
 import { Star } from "lucide-react";
 
-const testimonials = [
+type Testimonial = {
+  quote: string;
+  name: string;
+  role: string;
+  link?: string;
+};
+
+const testimonials: Testimonial[] = [
   {
     quote:
-      "Współpraca z Andrzejem to czysta przyjemność. Zrozumiał nasze potrzeby biznesowe i przełożył je na aplikację, która przerosła nasze oczekiwania.",
-    name: "Marek Kowalski",
-    role: "CEO, TechStream",
+      "Professionelles Webdesign und super Betreuung! Unsere Wünsche wurden perfekt umgesetzt, die Google-Indexierung lief reibungslos und die Website sieht auf allen Geräten top aus. Sehr zu empfehlen!",
+    name: "SanaBalance",
+    role: "sanabalance.ch",
+    link: "https://sanabalance.ch",
   },
   {
     quote:
@@ -100,9 +108,20 @@ export function Testimonials() {
                   <p className="text-foreground font-heading font-semibold text-sm">
                     {t.name}
                   </p>
-                  <p className="text-mint text-xs font-heading font-medium uppercase tracking-wider">
-                    {t.role}
-                  </p>
+                  {t.link ? (
+                    <a
+                      href={t.link}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-mint text-xs font-heading font-medium uppercase tracking-wider hover:underline"
+                    >
+                      {t.role}
+                    </a>
+                  ) : (
+                    <p className="text-mint text-xs font-heading font-medium uppercase tracking-wider">
+                      {t.role}
+                    </p>
+                  )}
                 </div>
               </div>
             </motion.div>
