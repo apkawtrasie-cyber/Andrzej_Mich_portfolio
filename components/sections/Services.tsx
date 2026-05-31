@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import { Badge } from "@/components/ui/badge";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Globe, Smartphone, MonitorSmartphone, TabletSmartphone } from "lucide-react";
+import { Globe, Smartphone, MonitorSmartphone, TabletSmartphone, MapPin, FileText } from "lucide-react";
 
 
 const fadeUp = {
@@ -47,6 +47,20 @@ export function Services() {
       title: t.skills.services.native.title,
       desc: t.skills.services.native.description,
       tags: ["ANDROID STUDIO", "SWIFT"],
+      large: false,
+    },
+    {
+      icon: MapPin,
+      title: t.skills.services.googleBusiness.title,
+      desc: t.skills.services.googleBusiness.description,
+      tags: ["GOOGLE MAPS", "LOCAL SEO"],
+      large: false,
+    },
+    {
+      icon: FileText,
+      title: t.skills.services.content.title,
+      desc: t.skills.services.content.description,
+      tags: ["BLOG", "SEO CONTENT"],
       large: false,
     },
   ];

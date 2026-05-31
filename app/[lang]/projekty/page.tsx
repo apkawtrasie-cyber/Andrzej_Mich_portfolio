@@ -34,6 +34,14 @@ export default function AllProjectsPage() {
 
   const projects: Project[] = [
     {
+      title: t.projects.cards.santecGroup.title,
+      desc: t.projects.cards.santecGroup.description,
+      image: "/web-andrzej-mich-santec-group.webp",
+      tags: ["Next.js", "TypeScript", "SEO", "i18n"],
+      color: "from-red-900/40",
+      link: "/projekty/santec-group",
+    },
+    {
       title: t.projects.cards.portfolioPwa.title,
       desc: t.projects.cards.portfolioPwa.description,
       image: "/andrzej_mich_v1.png",

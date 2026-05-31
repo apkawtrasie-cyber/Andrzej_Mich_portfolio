@@ -75,6 +75,14 @@ export const translations = {
           title: 'Aplikacje Natywne',
           description: 'Najwyższa wydajność i pełne wykorzystanie możliwości sprzętowych urządzenia. Android (Kotlin) & iOS (Swift).',
         },
+        googleBusiness: {
+          title: 'Wizytówka Google',
+          description: 'Profesjonalne zakładanie i optymalizacja Profilu Firmy w Google Maps. Zwiększ widoczność lokalną i zdobywaj klientów z wyszukiwania.',
+        },
+        content: {
+          title: 'Treści i Blogi',
+          description: 'Pisanie artykułów blogowych i treści SEO. Buduj autorytet w branży i ściągaj ruch organiczny z wyszukiwarek.',
+        },
       },
     },
     projects: {
@@ -91,6 +99,27 @@ export const translations = {
       allProjectsTitle: 'Wszystkie Projekty',
       allProjectsDescription: 'Poznaj pełne portfolio moich realizacji i projektów.',
       cards: {
+        santecGroup: {
+          title: 'Santec Group – Sanierung & Gebäudetechnik',
+          description: 'Profesjonalny serwis korporacyjny dla szwajcarskiej firmy z branży sanacji i techniki budynkowej. Next.js, maksymalna optymalizacja SEO i błyskawiczna aktualizacja treści.',
+          detailPage: {
+            fullDescription: 'Profesjonalny serwis korporacyjny dla Santec Group GmbH – szwajcarskiej firmy specjalizującej się w sanacji azbestu, materiałów niebezpiecznych oraz technice budynkowej. Strona zbudowana w Next.js z pełną optymalizacją SEO, błyskawicznym ładowaniem i 4 wersjami językowymi (DE/FR/IT/EN).',
+            features: [
+              { title: 'Next.js 16 & TypeScript', description: 'Najnowszy stack technologiczny zapewniający maksymalną wydajność, bezpieczeństwo typów i łatwe utrzymanie kodu' },
+              { title: 'Optymalizacja SEO', description: 'Pełna optymalizacja techniczna: hreflang, sitemap.xml, structured data, semantyczny HTML – wysokie pozycje w Google' },
+              { title: 'Błyskawiczne Aktualizacje', description: 'Architektura umożliwiająca aktualizację treści w kilka sekund – zmiany na produkcji w czasie rzeczywistym' },
+              { title: 'Wielojęzyczność', description: '4 języki (DE, FR, IT, EN) z dedykowanymi URL-ami i pełnym hreflang dla SEO międzynarodowego' },
+              { title: 'Responsywny Design', description: 'Pixel-perfect na wszystkich urządzeniach: desktop, tablet, mobile – z naciskiem na UX' },
+              { title: 'Performance 100/100', description: 'Lighthouse score 100/100 – Core Web Vitals, lazy loading obrazów, optymalizacja fontów i CSS' }
+            ],
+            aboutProject: [
+              'Santec Group to profesjonalna strona korporacyjna dla szwajcarskiej firmy z branży sanacji azbestu i techniki budynkowej. Projekt wymagał stworzenia nowoczesnego, godnego zaufania serwisu, który prezentuje firmę jako lidera w swojej branży.',
+              'Strona została zbudowana w Next.js 16 z wykorzystaniem App Router i Server Components, co zapewnia błyskawiczne ładowanie i doskonałe SEO. TypeScript gwarantuje bezpieczeństwo typów, a Tailwind CSS pozwala na szybkie i spójne stylowanie.',
+              'Pełna optymalizacja SEO obejmuje: hreflang dla 4 języków, dynamiczną sitemap.xml, structured data (JSON-LD), semantyczny HTML, optymalizację Core Web Vitals oraz zaawansowane meta tagi. Architektura umożliwia błyskawiczne aktualizacje treści.',
+              'Strona uzyskuje 100/100 punktów w Lighthouse i zapewnia natychmiastowe ładowanie dzięki optymalizacji obrazów (WebP), lazy loading i wykorzystaniu Vercel Edge Network. Pełna responsywność i pixel-perfect design na wszystkich urządzeniach.'
+            ]
+          }
+        },
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Nowoczesna aplikacja Progressive Web App z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami.',
@@ -470,6 +499,14 @@ export const translations = {
           title: 'Native Apps',
           description: 'Höchste Leistung und volle Nutzung der Hardware-Möglichkeiten des Geräts. Android (Kotlin) & iOS (Swift).',
         },
+        googleBusiness: {
+          title: 'Google Unternehmensprofil',
+          description: 'Professionelle Einrichtung und Optimierung Ihres Google-Unternehmensprofils in Google Maps. Steigern Sie Ihre lokale Sichtbarkeit und gewinnen Sie Kunden aus der Suche.',
+        },
+        content: {
+          title: 'Inhalte & Blogs',
+          description: 'Schreiben von Blogartikeln und SEO-Inhalten. Bauen Sie Branchenautorität auf und ziehen Sie organischen Traffic aus Suchmaschinen an.',
+        },
       },
     },
     projects: {
@@ -486,6 +523,27 @@ export const translations = {
       allProjectsTitle: 'Alle Projekte',
       allProjectsDescription: 'Entdecken Sie mein vollständiges Portfolio an Realisierungen und Projekten.',
       cards: {
+        santecGroup: {
+          title: 'Santec Group – Sanierung & Gebäudetechnik',
+          description: 'Professionelle Unternehmenswebsite für ein Schweizer Unternehmen im Bereich Sanierung und Gebäudetechnik. Next.js, maximale SEO-Optimierung und blitzschnelle Content-Updates.',
+          detailPage: {
+            fullDescription: 'Professionelle Unternehmenswebsite für die Santec Group GmbH – ein Schweizer Unternehmen spezialisiert auf Asbest- und Schadstoffsanierung sowie Gebäudetechnik. Mit Next.js entwickelt, vollständig SEO-optimiert, blitzschnell ladend und in 4 Sprachen (DE/FR/IT/EN) verfügbar.',
+            features: [
+              { title: 'Next.js 16 & TypeScript', description: 'Modernster Tech-Stack für maximale Leistung, Typsicherheit und einfache Wartung' },
+              { title: 'SEO-Optimierung', description: 'Vollständige technische Optimierung: hreflang, sitemap.xml, Structured Data, semantisches HTML – Top-Platzierungen bei Google' },
+              { title: 'Blitzschnelle Updates', description: 'Architektur für Content-Updates in Sekunden – Änderungen sind sofort live' },
+              { title: 'Mehrsprachigkeit', description: '4 Sprachen (DE, FR, IT, EN) mit dedizierten URLs und vollständigem hreflang für internationales SEO' },
+              { title: 'Responsive Design', description: 'Pixel-Perfect auf allen Geräten: Desktop, Tablet, Mobile – mit Fokus auf UX' },
+              { title: 'Performance 100/100', description: 'Lighthouse-Score 100/100 – Core Web Vitals, Lazy Loading von Bildern, Schrift- und CSS-Optimierung' }
+            ],
+            aboutProject: [
+              'Santec Group ist eine professionelle Unternehmenswebsite für ein Schweizer Unternehmen im Bereich Asbestsanierung und Gebäudetechnik. Das Projekt erforderte eine moderne, vertrauenswürdige Präsenz, die das Unternehmen als Branchenführer präsentiert.',
+              'Die Website wurde mit Next.js 16 unter Verwendung von App Router und Server Components erstellt, was blitzschnelles Laden und hervorragendes SEO gewährleistet. TypeScript garantiert Typsicherheit, während Tailwind CSS schnelles und konsistentes Styling ermöglicht.',
+              'Die vollständige SEO-Optimierung umfasst: hreflang für 4 Sprachen, dynamische sitemap.xml, Structured Data (JSON-LD), semantisches HTML, Core Web Vitals-Optimierung und erweiterte Meta-Tags. Die Architektur ermöglicht blitzschnelle Content-Updates.',
+              'Die Website erreicht 100/100 Punkte in Lighthouse und bietet sofortiges Laden dank Bildoptimierung (WebP), Lazy Loading und Nutzung des Vercel Edge Network. Vollständig responsive mit Pixel-Perfect-Design auf allen Geräten.'
+            ]
+          }
+        },
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Moderne Progressive Web App mit vollständiger Offline-Unterstützung, responsivem Design und fortgeschrittenen Animationen.',
@@ -847,6 +905,14 @@ export const translations = {
           title: 'Native Apps',
           description: 'Highest performance and full utilization of device hardware capabilities. Android (Kotlin) & iOS (Swift).',
         },
+        googleBusiness: {
+          title: 'Google Business Profile',
+          description: 'Professional setup and optimization of your Google Business Profile in Google Maps. Boost local visibility and acquire customers from search.',
+        },
+        content: {
+          title: 'Content & Blogs',
+          description: 'Writing blog articles and SEO content. Build industry authority and attract organic traffic from search engines.',
+        },
       },
     },
     projects: {
@@ -863,6 +929,27 @@ export const translations = {
       allProjectsTitle: 'All Projects',
       allProjectsDescription: 'Explore the full portfolio of my realizations and projects.',
       cards: {
+        santecGroup: {
+          title: 'Santec Group – Renovation & Building Technology',
+          description: 'Professional corporate website for a Swiss company in the renovation and building technology sector. Built with Next.js, maximum SEO optimization and lightning-fast content updates.',
+          detailPage: {
+            fullDescription: 'Professional corporate website for Santec Group GmbH – a Swiss company specializing in asbestos and hazardous material remediation and building technology. Built with Next.js, fully SEO-optimized, lightning fast, and available in 4 languages (DE/FR/IT/EN).',
+            features: [
+              { title: 'Next.js 16 & TypeScript', description: 'Latest tech stack ensuring maximum performance, type safety and easy maintenance' },
+              { title: 'SEO Optimization', description: 'Complete technical optimization: hreflang, sitemap.xml, structured data, semantic HTML – top Google rankings' },
+              { title: 'Lightning-Fast Updates', description: 'Architecture enabling content updates in seconds – changes go live in real time' },
+              { title: 'Multilingual', description: '4 languages (DE, FR, IT, EN) with dedicated URLs and full hreflang for international SEO' },
+              { title: 'Responsive Design', description: 'Pixel-perfect on all devices: desktop, tablet, mobile – with focus on UX' },
+              { title: 'Performance 100/100', description: 'Lighthouse score 100/100 – Core Web Vitals, image lazy loading, font and CSS optimization' }
+            ],
+            aboutProject: [
+              'Santec Group is a professional corporate website for a Swiss company in the asbestos remediation and building technology industry. The project required a modern, trustworthy presence that positions the company as an industry leader.',
+              'The site was built with Next.js 16 using App Router and Server Components, ensuring blazing-fast load times and excellent SEO. TypeScript guarantees type safety, while Tailwind CSS enables rapid and consistent styling.',
+              'Full SEO optimization includes: hreflang for 4 languages, dynamic sitemap.xml, structured data (JSON-LD), semantic HTML, Core Web Vitals optimization and advanced meta tags. The architecture enables lightning-fast content updates.',
+              'The site achieves 100/100 in Lighthouse and provides instant loading thanks to image optimization (WebP), lazy loading and Vercel Edge Network. Fully responsive with pixel-perfect design across all devices.'
+            ]
+          }
+        },
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Modern Progressive Web App with full offline support, responsive design and advanced animations.',
@@ -1224,6 +1311,14 @@ export const translations = {
           title: 'App Native',
           description: 'Massime prestazioni e pieno utilizzo delle capacità hardware del dispositivo. Android (Kotlin) & iOS (Swift).',
         },
+        googleBusiness: {
+          title: 'Profilo Google Business',
+          description: 'Configurazione professionale e ottimizzazione del tuo Profilo Google Business in Google Maps. Aumenta la visibilità locale e acquisisci clienti dalla ricerca.',
+        },
+        content: {
+          title: 'Contenuti e Blog',
+          description: 'Scrittura di articoli di blog e contenuti SEO. Costruisci autorità nel settore e attira traffico organico dai motori di ricerca.',
+        },
       },
     },
     projects: {
@@ -1240,6 +1335,27 @@ export const translations = {
       allProjectsTitle: 'Tutti i Progetti',
       allProjectsDescription: 'Esplora il portafoglio completo delle mie realizzazioni e progetti.',
       cards: {
+        santecGroup: {
+          title: 'Santec Group – Ristrutturazione & Tecnica Edilizia',
+          description: 'Sito aziendale professionale per un\'azienda svizzera nel settore della ristrutturazione e tecnica edilizia. Costruito con Next.js, massima ottimizzazione SEO e aggiornamenti dei contenuti fulminei.',
+          detailPage: {
+            fullDescription: 'Sito aziendale professionale per Santec Group GmbH – azienda svizzera specializzata nella bonifica di amianto e materiali pericolosi e nella tecnica edilizia. Costruito con Next.js, completamente ottimizzato per SEO, ultra-veloce e disponibile in 4 lingue (DE/FR/IT/EN).',
+            features: [
+              { title: 'Next.js 16 & TypeScript', description: 'Tech stack più recente che garantisce massime prestazioni, sicurezza dei tipi e facile manutenzione' },
+              { title: 'Ottimizzazione SEO', description: 'Ottimizzazione tecnica completa: hreflang, sitemap.xml, structured data, HTML semantico – posizioni top su Google' },
+              { title: 'Aggiornamenti Fulminei', description: 'Architettura che consente aggiornamenti dei contenuti in secondi – le modifiche vanno in produzione in tempo reale' },
+              { title: 'Multilingua', description: '4 lingue (DE, FR, IT, EN) con URL dedicati e hreflang completo per SEO internazionale' },
+              { title: 'Design Responsive', description: 'Pixel-perfect su tutti i dispositivi: desktop, tablet, mobile – con focus sulla UX' },
+              { title: 'Performance 100/100', description: 'Punteggio Lighthouse 100/100 – Core Web Vitals, lazy loading immagini, ottimizzazione font e CSS' }
+            ],
+            aboutProject: [
+              'Santec Group è un sito aziendale professionale per un\'azienda svizzera nel settore della bonifica dell\'amianto e tecnica edilizia. Il progetto richiedeva una presenza moderna e affidabile che posiziona l\'azienda come leader del settore.',
+              'Il sito è stato costruito con Next.js 16 utilizzando App Router e Server Components, garantendo tempi di caricamento ultra-veloci e SEO eccellente. TypeScript garantisce la sicurezza dei tipi, mentre Tailwind CSS consente uno stile rapido e coerente.',
+              'L\'ottimizzazione SEO completa include: hreflang per 4 lingue, sitemap.xml dinamica, structured data (JSON-LD), HTML semantico, ottimizzazione Core Web Vitals e meta tag avanzati. L\'architettura consente aggiornamenti dei contenuti fulminei.',
+              'Il sito raggiunge 100/100 in Lighthouse e fornisce un caricamento istantaneo grazie all\'ottimizzazione delle immagini (WebP), lazy loading e Vercel Edge Network. Completamente responsive con design pixel-perfect su tutti i dispositivi.'
+            ]
+          }
+        },
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Applicazione Progressive Web App moderna con supporto offline completo, design responsive e animazioni avanzate.',
@@ -1601,6 +1717,14 @@ export const translations = {
           title: 'Applications Natives',
           description: 'Performances maximales et utilisation complète des capacités matérielles de l\'appareil. Android (Kotlin) & iOS (Swift).',
         },
+        googleBusiness: {
+          title: 'Profil Google Business',
+          description: 'Configuration et optimisation professionnelles de votre Profil Google Business dans Google Maps. Augmentez votre visibilité locale et attirez des clients depuis la recherche.',
+        },
+        content: {
+          title: 'Contenu et Blogs',
+          description: 'Rédaction d\'articles de blog et de contenus SEO. Construisez votre autorité dans le secteur et attirez du trafic organique depuis les moteurs de recherche.',
+        },
       },
     },
     projects: {
@@ -1617,6 +1741,27 @@ export const translations = {
       allProjectsTitle: 'Tous les Projets',
       allProjectsDescription: 'Découvrez le portfolio complet de mes réalisations et projets.',
       cards: {
+        santecGroup: {
+          title: 'Santec Group – Rénovation & Technique du Bâtiment',
+          description: 'Site web d\'entreprise professionnel pour une société suisse dans le secteur de la rénovation et de la technique du bâtiment. Construit avec Next.js, optimisation SEO maximale et mises à jour de contenu ultra-rapides.',
+          detailPage: {
+            fullDescription: 'Site web d\'entreprise professionnel pour Santec Group GmbH – une société suisse spécialisée dans la désamiantage, l\'élimination de matériaux dangereux et la technique du bâtiment. Construit avec Next.js, entièrement optimisé SEO, ultra-rapide et disponible en 4 langues (DE/FR/IT/EN).',
+            features: [
+              { title: 'Next.js 16 & TypeScript', description: 'Stack technologique le plus récent garantissant des performances maximales, la sécurité des types et une maintenance aisée' },
+              { title: 'Optimisation SEO', description: 'Optimisation technique complète : hreflang, sitemap.xml, données structurées, HTML sémantique – positions de tête sur Google' },
+              { title: 'Mises à Jour Ultra-Rapides', description: 'Architecture permettant des mises à jour de contenu en secondes – les modifications sont en ligne en temps réel' },
+              { title: 'Multilingue', description: '4 langues (DE, FR, IT, EN) avec URLs dédiées et hreflang complet pour le SEO international' },
+              { title: 'Design Responsive', description: 'Pixel-perfect sur tous les appareils : desktop, tablette, mobile – avec focus sur l\'UX' },
+              { title: 'Performance 100/100', description: 'Score Lighthouse 100/100 – Core Web Vitals, lazy loading des images, optimisation des polices et CSS' }
+            ],
+            aboutProject: [
+              'Santec Group est un site web d\'entreprise professionnel pour une société suisse dans le secteur du désamiantage et de la technique du bâtiment. Le projet nécessitait une présence moderne et fiable qui positionne l\'entreprise comme leader du secteur.',
+              'Le site a été construit avec Next.js 16 en utilisant App Router et Server Components, garantissant des temps de chargement ultra-rapides et un excellent SEO. TypeScript garantit la sécurité des types, tandis que Tailwind CSS permet un stylage rapide et cohérent.',
+              'L\'optimisation SEO complète comprend : hreflang pour 4 langues, sitemap.xml dynamique, données structurées (JSON-LD), HTML sémantique, optimisation Core Web Vitals et balises meta avancées. L\'architecture permet des mises à jour de contenu ultra-rapides.',
+              'Le site atteint 100/100 sur Lighthouse et offre un chargement instantané grâce à l\'optimisation des images (WebP), au lazy loading et au Vercel Edge Network. Entièrement responsive avec un design pixel-perfect sur tous les appareils.'
+            ]
+          }
+        },
         portfolioPwa: {
           title: 'Portfolio PWA',
           description: 'Application Progressive Web App moderne avec support hors ligne complet, design responsive et animations avancées.',

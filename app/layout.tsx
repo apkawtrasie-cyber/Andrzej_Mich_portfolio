@@ -65,9 +65,9 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "https://andrzejmich.ch/portrait-v2.jpg",
-        width: 1200,
-        height: 630,
+        url: "https://andrzejmich.ch/portrait-v2.webp",
+        width: 1080,
+        height: 1500,
         alt: "Andrzej Mich – Full-Stack & Mobile Developer",
       },
     ],
@@ -76,7 +76,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Andrzej Mich – Full-Stack & Mobile Developer",
     description: "Nowoczesne rozwiązania dla Twojego biznesu. Projektuję i wdrażam aplikacje webowe oraz mobilne.",
-    images: ["https://andrzejmich.ch/portrait-v2.jpg"],
+    images: ["https://andrzejmich.ch/portrait-v2.webp"],
   },
   robots: {
     index: true,
@@ -138,12 +138,82 @@ export default async function RootLayout({
     ]
   };
 
+  // Person schema – ważne dla Google: wyświetlanie zdjęcia autora obok linków w SERP
+  const personSchema = {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "@id": "https://andrzejmich.ch/#person",
+    "name": "Andrzej Mich",
+    "givenName": "Andrzej",
+    "familyName": "Mich",
+    "url": "https://andrzejmich.ch",
+    "image": {
+      "@type": "ImageObject",
+      "url": "https://andrzejmich.ch/portrait-v2.webp",
+      "width": 1080,
+      "height": 1500,
+      "caption": "Andrzej Mich – Full-Stack Developer & Webdesigner"
+    },
+    "jobTitle": "Full-Stack Developer & Webdesigner",
+    "description": "Full-Stack Developer specjalizujący się w Next.js, React, TypeScript. Tworzę nowoczesne, szybkie i zoptymalizowane pod SEO strony internetowe oraz aplikacje webowe.",
+    "knowsAbout": ["Next.js", "React", "TypeScript", "Web Development", "SEO", "Tailwind CSS", "Node.js", "Supabase"],
+    "sameAs": [
+      "https://www.linkedin.com/in/andrzej-mich-549b60184/",
+      "https://www.facebook.com/profile.php?id=61584211565810"
+    ],
+    "worksFor": {
+      "@type": "Organization",
+      "name": "Andrzej Mich",
+      "url": "https://andrzejmich.ch"
+    }
+  };
+
+  // WebSite schema – pomaga Google rozumieć stronę i zwiększa szansę na sitelinks
+  const websiteSchema = {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://andrzejmich.ch/#website",
+    "url": "https://andrzejmich.ch",
+    "name": "Andrzej Mich – Full-Stack Developer Portfolio",
+    "description": "Portfolio Andrzeja Micha – Full-Stack Developer specjalizujący się w Next.js, React i TypeScript",
+    "publisher": { "@id": "https://andrzejmich.ch/#person" },
+    "inLanguage": ["pl", "de", "en", "it", "fr"]
+  };
+
+  // ProfessionalService schema z autorem – kompleksowe dane dla Google
+  const professionalServiceSchema = {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "@id": "https://andrzejmich.ch/#service",
+    "name": "Andrzej Mich – Webdesign & App-Entwicklung",
+    "image": "https://andrzejmich.ch/portrait-v2.webp",
+    "url": "https://andrzejmich.ch",
+    "founder": { "@id": "https://andrzejmich.ch/#person" },
+    "areaServed": ["CH", "PL", "DE", "AT"],
+    "priceRange": "$$"
+  };
+
   const headersList = await headers();
   const lang = headersList.get('x-lang') || 'pl';
 
   return (
     <html lang={lang} className={`${inter.variable} ${spaceGrotesk.variable}`} suppressHydrationWarning>
       <head suppressHydrationWarning>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
+          suppressHydrationWarning
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+          suppressHydrationWarning
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(professionalServiceSchema) }}
+          suppressHydrationWarning
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(reviewSchema) }}

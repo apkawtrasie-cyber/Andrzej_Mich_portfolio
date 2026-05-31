@@ -19,6 +19,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const routes: Route[] = [
     { path: "", changeFrequency: "weekly", priority: 1.0 },
     { path: "projekty", changeFrequency: "weekly", priority: 0.9 },
+    { path: "projekty/santec-group", changeFrequency: "monthly", priority: 0.85 },
     { path: "projekty/coiffeur", changeFrequency: "monthly", priority: 0.8 },
     { path: "projekty/sanabalance", changeFrequency: "monthly", priority: 0.8 },
     { path: "projekty/vulkanizacja", changeFrequency: "monthly", priority: 0.8 },
