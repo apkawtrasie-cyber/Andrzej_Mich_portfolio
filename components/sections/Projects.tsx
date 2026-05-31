@@ -104,7 +104,7 @@ export function Projects() {
 
         <div className="grid md:grid-cols-2 gap-6 mb-12">
           {projects.map((project, i) => (
-            <Link key={project.title} href={project.link}>
+            <Link key={project.title} href={lp(project.link)}>
               <motion.div
                 custom={i + 3}
                 variants={fadeUp}

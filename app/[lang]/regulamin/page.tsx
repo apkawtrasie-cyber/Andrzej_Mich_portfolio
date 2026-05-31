@@ -6,6 +6,7 @@ import { ArrowLeft } from "lucide-react";
 import { Navbar } from "@/components/common/Navbar";
 import { Footer } from "@/components/common/Footer";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { useLocalizedPath } from "@/lib/i18n/navigation";
 
 const contentVariants = {
   hidden: { opacity: 0, y: 20 },
@@ -18,6 +19,7 @@ const contentVariants = {
 
 export default function TermsAndConditions() {
   const { t } = useLanguage();
+  const lp = useLocalizedPath();
   
   return (
     <>
@@ -25,7 +27,7 @@ export default function TermsAndConditions() {
       <main className="min-h-screen pt-32 pb-24 px-4 sm:px-6 lg:px-8">
         <div className="max-w-4xl mx-auto">
           <Link
-            href="/"
+            href={lp("/")}
             className="inline-flex items-center gap-2 text-muted hover:text-mint transition-colors mb-12"
           >
             <ArrowLeft size={20} />
