@@ -43,7 +43,7 @@ export function Footer() {
             <Link href={lp("/")} className="inline-flex">
               <Image
                 src="/logo_andrzej_mich.svg"
-                alt="Andrzej Mich"
+                alt="Andrzej Mich – Full-Stack Developer Portfolio"
                 width={160}
                 height={40}
               />

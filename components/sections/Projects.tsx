@@ -115,7 +115,7 @@ export function Projects() {
               <div className="relative h-52 overflow-hidden">
                 <Image
                   src={project.image}
-                  alt={project.title}
+                  alt={`Realizacja Andrzej Mich – ${project.title}`}
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy"

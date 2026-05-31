@@ -80,7 +80,7 @@ export function About() {
             {!imgError ? (
               <Image
                 src="/portrait-v2.webp"
-                alt="Andrzej Mich – portret"
+                alt="Andrzej Mich – Full-Stack Developer & Webdesigner z Szwajcarii, specjalista Next.js, React i TypeScript"
                 fill
                 className="object-cover object-top"
                 loading="lazy"
