@@ -324,6 +324,7 @@ export const translations = {
       description: 'Opinie zadowolonych klientów, z którymi miałem przyjemność współpracować.',
       readMore: 'Rozwiń',
       close: 'Zamknij',
+      visitWebsite: 'Odwiedź stronę',
     },
     contact: {
       label: 'Kontakt',
@@ -730,6 +731,7 @@ export const translations = {
       description: 'Meinungen zufriedener Kunden, mit denen ich zusammenarbeiten durfte.',
       readMore: 'Mehr lesen',
       close: 'Schließen',
+      visitWebsite: 'Website besuchen',
     },
     contact: {
       label: 'Kontakt',
@@ -1136,6 +1138,7 @@ export const translations = {
       description: 'Opinions of satisfied clients I had the pleasure to work with.',
       readMore: 'Read more',
       close: 'Close',
+      visitWebsite: 'Visit website',
     },
     contact: {
       label: 'Contact',
@@ -1542,6 +1545,7 @@ export const translations = {
       description: 'Opinioni di clienti soddisfatti con cui ho avuto il piacere di lavorare.',
       readMore: 'Leggi di più',
       close: 'Chiudi',
+      visitWebsite: 'Visita il sito',
     },
     contact: {
       label: 'Contatto',
@@ -1948,6 +1952,7 @@ export const translations = {
       description: 'Avis de clients satisfaits avec qui j\'ai eu le plaisir de travailler.',
       readMore: 'Lire la suite',
       close: 'Fermer',
+      visitWebsite: 'Visiter le site',
     },
     contact: {
       label: 'Contact',

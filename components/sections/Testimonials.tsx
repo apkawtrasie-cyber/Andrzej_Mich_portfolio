@@ -4,7 +4,7 @@ import { motion, AnimatePresence } from "framer-motion";
 import { useEffect, useState } from "react";
 import { useScrollAnimation } from "@/hooks/useScrollAnimation";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Star, X } from "lucide-react";
+import { Star, X, ExternalLink } from "lucide-react";
 
 const MAX_QUOTE_LENGTH = 180;
 
@@ -68,6 +68,7 @@ export function Testimonials() {
 
   const expandLabel = t.testimonials.readMore || "Rozwiń";
   const closeLabel = t.testimonials.close || "Zamknij";
+  const visitLabel = t.testimonials.visitWebsite || "Odwiedź stronę";
 
   return (
     <section id="opinie" ref={ref} className="py-24 lg:py-32 relative overflow-hidden">
@@ -133,31 +134,34 @@ export function Testimonials() {
                 )}
               </div>
 
-              <div className="flex items-center gap-3">
-                <div className="w-10 h-10 rounded-full bg-surface-3 flex items-center justify-center flex-shrink-0">
-                  <span className="text-mint font-heading font-bold text-sm">
-                    {t.name.charAt(0)}
-                  </span>
-                </div>
-                <div>
-                  <p className="text-foreground font-heading font-semibold text-sm">
-                    {t.name}
-                  </p>
-                  {t.link ? (
-                    <a
-                      href={t.link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-mint text-xs font-heading font-medium uppercase tracking-wider hover:underline"
-                    >
-                      {t.role}
-                    </a>
-                  ) : (
+              <div className="flex items-start justify-between gap-3">
+                <div className="flex items-center gap-3">
+                  <div className="w-10 h-10 rounded-full bg-surface-3 flex items-center justify-center flex-shrink-0">
+                    <span className="text-mint font-heading font-bold text-sm">
+                      {t.name.charAt(0)}
+                    </span>
+                  </div>
+                  <div>
+                    <p className="text-foreground font-heading font-semibold text-sm">
+                      {t.name}
+                    </p>
                     <p className="text-mint text-xs font-heading font-medium uppercase tracking-wider">
                       {t.role}
                     </p>
-                  )}
+                  </div>
                 </div>
+                {t.link && (
+                  <a
+                    href={t.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${visitLabel} ${t.name}`}
+                    className="flex-shrink-0 inline-flex items-center gap-1.5 bg-mint/10 hover:bg-mint text-mint hover:text-background text-xs font-heading font-semibold px-3 py-1.5 rounded-lg border border-mint/30 hover:border-mint transition-all duration-200"
+                  >
+                    <ExternalLink size={12} />
+                    <span>{visitLabel}</span>
+                  </a>
+                )}
               </div>
             </motion.div>
           ))}
@@ -203,31 +207,34 @@ export function Testimonials() {
                 &ldquo;{testimonials[activeIndex].quote}&rdquo;
               </p>
 
-              <div className="flex items-center gap-3 pt-4 border-t border-border">
-                <div className="w-11 h-11 rounded-full bg-surface-3 flex items-center justify-center flex-shrink-0">
-                  <span className="text-mint font-heading font-bold text-base">
-                    {testimonials[activeIndex].name.charAt(0)}
-                  </span>
-                </div>
-                <div>
-                  <p className="text-foreground font-heading font-semibold text-base">
-                    {testimonials[activeIndex].name}
-                  </p>
-                  {testimonials[activeIndex].link ? (
-                    <a
-                      href={testimonials[activeIndex].link}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="text-mint text-xs font-heading font-medium uppercase tracking-wider hover:underline"
-                    >
-                      {testimonials[activeIndex].role}
-                    </a>
-                  ) : (
+              <div className="flex items-center justify-between gap-4 pt-4 border-t border-border">
+                <div className="flex items-center gap-3">
+                  <div className="w-11 h-11 rounded-full bg-surface-3 flex items-center justify-center flex-shrink-0">
+                    <span className="text-mint font-heading font-bold text-base">
+                      {testimonials[activeIndex].name.charAt(0)}
+                    </span>
+                  </div>
+                  <div>
+                    <p className="text-foreground font-heading font-semibold text-base">
+                      {testimonials[activeIndex].name}
+                    </p>
                     <p className="text-mint text-xs font-heading font-medium uppercase tracking-wider">
                       {testimonials[activeIndex].role}
                     </p>
-                  )}
+                  </div>
                 </div>
+                {testimonials[activeIndex].link && (
+                  <a
+                    href={testimonials[activeIndex].link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label={`${visitLabel} ${testimonials[activeIndex].name}`}
+                    className="inline-flex items-center gap-2 bg-mint text-background text-sm font-heading font-semibold px-4 py-2 rounded-lg hover:bg-mint/90 transition-colors"
+                  >
+                    <ExternalLink size={14} />
+                    <span>{visitLabel}</span>
+                  </a>
+                )}
               </div>
             </motion.div>
           </motion.div>
