@@ -78,7 +78,7 @@ export function Navbar() {
         }`}
       >
         <div className="container-x flex items-center justify-between gap-6">
-          <Logo href={lp("/")} onClick={() => setIsMenuOpen(false)} />
+          <Logo href={lp("/")} onClick={() => setIsMenuOpen(false)} priority />
 
           <nav aria-label="Main" className="hidden lg:block">
             <ul className="flex items-center gap-1">
