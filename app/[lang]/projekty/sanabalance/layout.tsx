@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "SanaBalance.ch – Platforma Masażu Terapeutycznego",
   description:
     "Kompleksowa platforma rezerwacyjna dla praktyki masażu terapeutycznego z architekturą monorepo, panelem administracyjnym i systemem kalendarza. Buchungsplattform für therapeutische Massage mit Monorepo-Architektur.",
@@ -48,6 +49,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/sanabalance",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/sanabalance") };
+}
 
 export default function SanaBalanceLayout({
   children,

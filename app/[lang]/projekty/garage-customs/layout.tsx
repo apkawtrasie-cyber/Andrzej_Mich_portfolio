@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Garage Customs | Andrzej Mich",
   description:
     "Nowoczesna i dynamiczna strona internetowa dla warsztatu samochodowego. Płynne animacje, pełna responsywność i zoptymalizowany interfejs.",
@@ -45,6 +46,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/garage-customs",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/garage-customs") };
+}
 
 export default function GarageCustomsLayout({
   children,

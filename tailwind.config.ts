@@ -10,33 +10,43 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        background: "#0A0B10",
-        surface: "#0D1220",
-        "surface-2": "#111827",
-        "surface-3": "#1a2235",
-        mint: "#7DFFC4",
-        "mint-dim": "#5DE0A8",
-        foreground: "#FFFFFF",
-        muted: "#8892A4",
-        border: "#1E2D40",
+        // Jasny motyw "papier + zieleń" (nowy design)
+        background: "#F3F0E8",
+        surface: "#FFFFFF",
+        "surface-2": "#EDE9DE",
+        "surface-3": "#E4DFD1",
+        mint: "#0F7A40",
+        "mint-dim": "#0B6234",
+        "mint-bright": "#5CF0B0",
+        foreground: "#0E1411",
+        muted: "#5A625C",
+        border: "#DDD8CA",
+        ink: "#0F1513",
+        "ink-2": "#18211D",
       },
       fontFamily: {
-        heading: ["var(--font-space-grotesk)", "sans-serif"],
-        body: ["var(--font-inter)", "sans-serif"],
-      },
-      animation: {
-        "accordion-down": "accordion-down 0.2s ease-out",
-        "accordion-up": "accordion-up 0.2s ease-out",
+        heading: ["var(--font-display)", "system-ui", "sans-serif"],
+        body: ["var(--font-body)", "system-ui", "sans-serif"],
+        mono: ["var(--font-mono)", "ui-monospace", "monospace"],
       },
       keyframes: {
-        "accordion-down": {
-          from: { height: "0" },
-          to: { height: "var(--radix-accordion-content-height)" },
+        marquee: {
+          from: { transform: "translateX(0)" },
+          to: { transform: "translateX(-50%)" },
         },
-        "accordion-up": {
-          from: { height: "var(--radix-accordion-content-height)" },
-          to: { height: "0" },
+        "pulse-ring": {
+          "0%": { transform: "scale(1)", opacity: "0.6" },
+          "100%": { transform: "scale(2.6)", opacity: "0" },
         },
+        float: {
+          "0%,100%": { transform: "translateY(0)" },
+          "50%": { transform: "translateY(-8px)" },
+        },
+      },
+      animation: {
+        marquee: "marquee 30s linear infinite",
+        "pulse-ring": "pulse-ring 2s ease-out infinite",
+        float: "float 6s ease-in-out infinite",
       },
     },
   },

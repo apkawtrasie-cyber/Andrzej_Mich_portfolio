@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Pasieka Złoty Nektar | Andrzej Mich",
   description:
     "Nowoczesna, w pełni responsywna strona Landing Page dla rodzinnej pasieki. Premium design z płynnymi animacjami i maksymalną optymalizacją wydajności.",
@@ -45,6 +46,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/pasieka-zloty-nektar",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/pasieka-zloty-nektar") };
+}
 
 export default function PasiekaZlotyNektarLayout({
   children,

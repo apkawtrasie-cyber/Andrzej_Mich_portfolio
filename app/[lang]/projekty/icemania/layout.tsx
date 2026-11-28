@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Icemania | Andrzej Mich",
   description:
     "Nowoczesna, wielojęzyczna aplikacja webowa dla lodziarni rzemieślniczej. Pełne menu, zamówienia online i zaawansowane animacje GSAP.",
@@ -45,6 +46,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/icemania",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/icemania") };
+}
 
 export default function IcemaniaLayout({
   children,

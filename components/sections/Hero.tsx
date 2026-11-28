@@ -1,189 +1,167 @@
 "use client";
 
-import { motion } from "framer-motion";
+import Image from "next/image";
+import { motion, useScroll, useTransform } from "framer-motion";
+import { useRef } from "react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Progress } from "@/components/ui/progress";
-import { ArrowRight, ChevronDown } from "lucide-react";
-import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { Counter } from "@/components/common/Counter";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { home } from "@/lib/i18n/home";
 
+const clients = ["Santec Group", "SanaBalance", "DataVision", "Vogue Hair Studio"];
 
-const fadeUp = {
-  hidden: { opacity: 0, y: 32 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.6, delay: i * 0.12, ease: "easeOut" },
-  }),
+const word = {
+  hidden: { opacity: 0, y: "60%", filter: "blur(6px)" },
+  visible: { opacity: 1, y: "0%", filter: "blur(0px)" },
 };
 
+function Words({ text, className = "", startAt = 0 }: { text: string; className?: string; startAt?: number }) {
+  return (
+    <>
+      {text.split(" ").map((w, i) => (
+        <span key={`${w}-${i}`} className="inline-block overflow-hidden align-bottom pb-[0.08em]">
+          <motion.span
+            className={`inline-block ${className}`}
+            variants={word}
+            transition={{ duration: 0.7, delay: startAt + i * 0.06, ease: [0.22, 1, 0.36, 1] }}
+          >
+            {w}&nbsp;
+          </motion.span>
+        </span>
+      ))}
+    </>
+  );
+}
+
 export function Hero() {
-  const { t } = useLanguage();
-  const { ref, isInView } = useScrollAnimation(0.05);
+  const { language } = useLanguage();
+  const h = home[language];
+  const ref = useRef<HTMLElement>(null);
+  const { scrollYProgress } = useScroll({ target: ref, offset: ["start start", "end start"] });
+  const imgY = useTransform(scrollYProgress, [0, 1], [0, 60]);
+  const gridY = useTransform(scrollYProgress, [0, 1], [0, -40]);
 
-  const techBars = [
-    { label: t.hero.techBars.webApps, value: 92 },
-    { label: t.hero.techBars.mobileNative, value: 85 },
-    { label: t.hero.techBars.uiuxDesign, value: 78 },
-    { label: t.hero.techBars.backendApi, value: 70 },
-  ];
+  const preWords = h.hero.pre.split(" ").length;
 
-  const handleScrollDown = () => {
-    const el = document.querySelector("#o-mnie");
-    if (el) el.scrollIntoView({ behavior: "smooth" });
-  };
+  const go = (sel: string) => document.querySelector(sel)?.scrollIntoView({ behavior: "smooth" });
 
   return (
-    <section
-      ref={ref}
-      className="relative min-h-screen flex items-center pt-16 overflow-hidden"
-    >
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-mint/5 rounded-full blur-3xl" />
-        <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-mint/3 rounded-full blur-3xl" />
+    <>
+      <section ref={ref} className="relative overflow-hidden pb-14 pt-28 sm:pt-32 lg:pb-20 lg:pt-36">
+        <motion.div aria-hidden style={{ y: gridY }} className="bg-grid pointer-events-none absolute inset-0" />
         <div
-          className="absolute inset-0 opacity-[0.03]"
-          style={{
-            backgroundImage:
-              "radial-gradient(circle, #7DFFC4 1px, transparent 1px)",
-            backgroundSize: "48px 48px",
-          }}
+          aria-hidden
+          className="pointer-events-none absolute -left-24 top-1/3 h-72 w-72 animate-float rounded-full bg-mint-bright/25 blur-3xl"
         />
-      </div>
 
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 w-full">
-        <div className="grid lg:grid-cols-2 gap-16 items-center">
-          <div>
+        <div className="container-x relative grid items-center gap-12 lg:grid-cols-[1.35fr_1fr] lg:gap-16">
+          <motion.div initial="hidden" animate="visible" transition={{ staggerChildren: 0.05 }}>
             <motion.p
-              custom={0}
-              variants={fadeUp}
-              initial="hidden"
-              animate={isInView ? "visible" : "hidden"}
-              className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-4"
+              variants={{ hidden: { opacity: 0 }, visible: { opacity: 1 } }}
+              className="eyebrow mb-6 flex items-center gap-2"
             >
-              {t.hero.badge}
+              <span className="h-px w-6 bg-mint" />
+              {h.hero.eyebrow}
             </motion.p>
 
-            <h1 className="font-heading font-bold text-5xl sm:text-6xl lg:text-7xl leading-[1.05] mb-6 animate-in fade-in slide-in-from-bottom-8 duration-700 delay-150 fill-mode-both">
-              {t.hero.heading1}
-              <br />
-              {t.hero.heading2}{" "}
-              <span className="text-mint">{t.hero.heading3}</span>
-              <br />
-              {t.hero.heading4}
+            <h1 className="font-heading text-[clamp(2.4rem,6.4vw,4.6rem)] font-semibold leading-[1.02] tracking-[-0.035em]">
+              <Words text={h.hero.pre} />
+              <Words text={h.hero.accent} className="text-mint" startAt={preWords * 0.06} />
+              <Words text={h.hero.post} startAt={(preWords + 1) * 0.06} />
             </h1>
 
             <motion.p
-              custom={2}
-              variants={fadeUp}
-              initial="hidden"
-              animate={isInView ? "visible" : "hidden"}
-              className="text-muted text-lg leading-relaxed max-w-lg mb-10"
+              variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0 } }}
+              transition={{ duration: 0.6, delay: 0.5 }}
+              className="mt-7 max-w-xl text-[15px] leading-relaxed text-muted sm:text-base"
             >
-              {t.hero.description}
+              {h.hero.description}
             </motion.p>
 
             <motion.div
-              custom={3}
-              variants={fadeUp}
-              initial="hidden"
-              animate={isInView ? "visible" : "hidden"}
-              className="flex flex-col sm:flex-row gap-4"
+              variants={{ hidden: { opacity: 0, y: 16 }, visible: { opacity: 1, y: 0 } }}
+              transition={{ duration: 0.6, delay: 0.62 }}
+              className="mt-9 flex flex-col gap-3 sm:flex-row"
             >
-              <Button
-                size="lg"
-                onClick={() => {
-                  document
-                    .querySelector("#projekty")
-                    ?.scrollIntoView({ behavior: "smooth" });
-                }}
-                className="font-heading font-semibold group"
-              >
-                {t.hero.cta}
-                <ArrowRight
-                  size={18}
-                  className="group-hover:translate-x-1 transition-transform"
-                />
+              <Button size="lg" onClick={() => go("#kontakt")} className="group">
+                {h.hero.ctaPrimary}
+                <ArrowRight size={16} className="transition-transform group-hover:translate-x-1" />
               </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                onClick={() => {
-                  document
-                    .querySelector("#o-mnie")
-                    ?.scrollIntoView({ behavior: "smooth" });
-                }}
-                className="font-heading font-semibold"
-              >
-                {t.hero.ctaContact}
+              <Button size="lg" variant="outline" onClick={() => go("#projekty")}>
+                {h.hero.ctaSecondary}
               </Button>
             </motion.div>
-          </div>
+          </motion.div>
 
           <motion.div
-            custom={4}
-            variants={fadeUp}
-            initial="hidden"
-            animate={isInView ? "visible" : "hidden"}
-            className="flex justify-center lg:justify-end"
+            initial={{ opacity: 0, scale: 0.94, y: 24 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.9, delay: 0.25, ease: [0.22, 1, 0.36, 1] }}
+            className="relative mx-auto w-full max-w-[400px] lg:max-w-none"
           >
-            <div className="bg-surface border border-border rounded-2xl p-8 w-full max-w-sm shadow-2xl">
-              <div className="flex items-start justify-between mb-8">
-                <div>
-                  <p className="text-muted text-xs uppercase tracking-widest font-heading mb-1">
-                    {t.hero.stats.experience}
-                  </p>
-                  <div className="flex items-baseline gap-1">
-                    <span className="text-mint font-heading font-bold text-5xl">
-                      10
-                    </span>
-                  </div>
-                </div>
-                <div className="w-12 h-12 rounded-xl bg-mint/10 flex items-center justify-center">
-                  <svg
-                    width="24"
-                    height="24"
-                    viewBox="0 0 24 24"
-                    fill="none"
-                    stroke="#7DFFC4"
-                    strokeWidth="2"
-                    strokeLinecap="round"
-                    strokeLinejoin="round"
-                  >
-                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
-                    <path d="M2 17l10 5 10-5" />
-                    <path d="M2 12l10 5 10-5" />
-                  </svg>
-                </div>
-              </div>
+            <motion.div
+              style={{ y: imgY }}
+              className="relative aspect-[4/4.6] overflow-hidden rounded-[28px] border border-border bg-surface-2 shadow-[0_30px_60px_-30px_rgba(14,20,17,0.35)]"
+            >
+              <Image
+                src="/portrait-v2.webp"
+                alt={h.hero.portraitAlt}
+                fill
+                priority
+                sizes="(max-width: 1024px) 400px, 440px"
+                className="object-cover object-top"
+              />
+            </motion.div>
 
-              <div className="space-y-5">
-                {techBars.map((bar, i) => (
-                  <div key={bar.label}>
-                    <div className="flex justify-between items-center mb-2">
-                      <span className="text-foreground text-sm font-heading font-medium">
-                        {bar.label}
-                      </span>
-                      <span className="text-mint text-sm font-heading font-bold">
-                        {bar.value}%
-                      </span>
-                    </div>
-                    <Progress value={isInView ? bar.value : 0} aria-label={bar.label} />
-                  </div>
-                ))}
+            <motion.div
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ delay: 1, duration: 0.6 }}
+              className="absolute -bottom-4 left-4 flex items-center gap-3 rounded-2xl border border-border bg-surface/95 px-4 py-3 shadow-lg backdrop-blur sm:left-[-18px]"
+            >
+              <span className="relative flex h-2.5 w-2.5">
+                <span className="absolute inset-0 animate-pulse-ring rounded-full bg-mint" />
+                <span className="relative h-2.5 w-2.5 rounded-full bg-mint" />
+              </span>
+              <div>
+                <p className="text-[13px] font-semibold leading-tight">{h.hero.badgeTitle}</p>
+                <p className="text-[11px] text-muted">{h.hero.badgeSub}</p>
               </div>
-            </div>
+            </motion.div>
           </motion.div>
         </div>
-      </div>
+      </section>
 
-      <button
-        onClick={handleScrollDown}
-        className="absolute bottom-8 left-1/2 -translate-x-1/2 text-muted hover:text-mint transition-colors animate-bounce"
-        aria-label="Scroll down"
-      >
-        <ChevronDown size={28} />
-      </button>
-    </section>
+      {/* Pasek zaufania */}
+      <section aria-label="Stats" className="border-y border-border bg-surface">
+        <div className="container-x grid items-center gap-8 py-8 md:grid-cols-[auto_auto_1fr] md:gap-14">
+          <div className="flex items-baseline gap-3">
+            <span className="font-heading text-4xl font-semibold tracking-tight">
+              <Counter to={10} />
+            </span>
+            <span className="max-w-[9rem] text-[12px] leading-snug text-muted">{h.stats.years}</span>
+          </div>
+          <div className="flex items-baseline gap-3">
+            <span className="font-heading text-4xl font-semibold tracking-tight">
+              <Counter to={24} suffix="h" />
+            </span>
+            <span className="max-w-[9rem] text-[12px] leading-snug text-muted">{h.stats.response}</span>
+          </div>
+          <div className="min-w-0 md:justify-self-end">
+            <p className="eyebrow mb-2 !text-muted">{h.stats.trusted}</p>
+            <div className="relative overflow-hidden [mask-image:linear-gradient(to_right,transparent,#000_8%,#000_92%,transparent)]">
+              <ul className="flex w-max animate-marquee gap-10 font-heading text-[15px] font-medium">
+                {[...clients, ...clients, ...clients, ...clients].map((c, i) => (
+                  <li key={`${c}-${i}`} aria-hidden={i >= clients.length} className="whitespace-nowrap">
+                    {c}
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+    </>
   );
 }

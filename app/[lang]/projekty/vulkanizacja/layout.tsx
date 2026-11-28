@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Vulkanizacja Precision | Andrzej Mich",
   description:
     "Profesjonalny serwis ogumienia dla wymagających. Nowoczesna wizytówka z zaawansowanym systemem rezerwacji online.",
@@ -44,6 +45,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/vulkanizacja",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/vulkanizacja") };
+}
 
 export default function VulkanizacjaLayout({
   children,

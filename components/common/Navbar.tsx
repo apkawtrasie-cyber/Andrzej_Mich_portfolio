@@ -2,55 +2,65 @@
 
 import { useState, useEffect } from "react";
 import Link from "next/link";
-import Image from "next/image";
-import { Button } from "@/components/ui/button";
+import { AnimatePresence, motion } from "framer-motion";
 import { Menu, X } from "lucide-react";
-import { cn } from "@/components/lib/utils";
 import { useLanguage } from "@/contexts/LanguageContext";
+import { home } from "@/lib/i18n/home";
 import { LanguageSwitcher } from "@/components/common/LanguageSwitcher";
+import { Logo } from "@/components/common/Logo";
 import { useLocalizedPath, isHomePage } from "@/lib/i18n/navigation";
 
-
 export function Navbar() {
-  const { t } = useLanguage();
+  const { t, language } = useLanguage();
+  const h = home[language];
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [active, setActive] = useState<string>("");
 
   const navLinks = [
+    { label: h.projects.label, href: "#projekty" },
+    { label: h.services.label, href: "#umiejetnosci" },
+    { label: h.navProcess, href: "#proces" },
     { label: t.nav.about, href: "#o-mnie" },
-    { label: t.nav.projects, href: "#projekty" },
-    { label: t.nav.skills, href: "#umiejetnosci" },
     { label: t.nav.testimonials, href: "#opinie" },
-    { label: t.nav.contact, href: "#kontakt" },
   ];
 
   useEffect(() => {
-    const handleScroll = () => setIsScrolled(window.scrollY > 20);
-    window.addEventListener("scroll", handleScroll, { passive: true });
-    return () => window.removeEventListener("scroll", handleScroll);
+    const onScroll = () => setIsScrolled(window.scrollY > 12);
+    onScroll();
+    window.addEventListener("scroll", onScroll, { passive: true });
+    return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Prevent body scroll when mobile menu is open
+  // Podświetlanie aktywnej sekcji
   useEffect(() => {
-    if (isMenuOpen) {
-      document.body.style.overflow = 'hidden';
-    } else {
-      document.body.style.overflow = 'unset';
-    }
+    if (!isHomePage(window.location.pathname)) return;
+    const ids = [...navLinks.map((l) => l.href), "#kontakt"];
+    const els = ids.map((id) => document.querySelector(id)).filter(Boolean) as Element[];
+    const io = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((e) => e.isIntersecting && setActive(`#${e.target.id}`));
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    els.forEach((el) => io.observe(el));
+    return () => io.disconnect();
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [language]);
+
+  useEffect(() => {
+    document.body.style.overflow = isMenuOpen ? "hidden" : "";
     return () => {
-      document.body.style.overflow = 'unset';
+      document.body.style.overflow = "";
     };
   }, [isMenuOpen]);
 
   const lp = useLocalizedPath();
 
   const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
-    if (!isHomePage(window.location.pathname)) {
-      return; // Domyślne działanie linku zadziała (przekierowanie na stronę główną z kotwicą)
-    }
-    
-    e.preventDefault();
     setIsMenuOpen(false);
+    if (!isHomePage(window.location.pathname)) return;
+    e.preventDefault();
     const el = document.querySelector(href);
     if (el) {
       const top = el.getBoundingClientRect().top + window.scrollY - 80;
@@ -61,123 +71,113 @@ export function Navbar() {
   return (
     <>
       <header
-        className={`fixed top-0 inset-x-0 z-50 transition-all duration-300 ${
+        className={`fixed inset-x-0 top-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-background/80 backdrop-blur-md border-b border-border py-4"
-            : "bg-transparent py-6"
+            ? "border-b border-border/80 bg-background/85 py-3 backdrop-blur-md"
+            : "bg-transparent py-5"
         }`}
       >
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="flex items-center justify-between">
-            {/* Logo */}
-            <Link
-              href={lp("/")}
-              className="flex items-center"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              <Image
-                src="/logo_andrzej_mich.svg"
-                alt="Andrzej Mich – Full-Stack Developer Portfolio"
-                width={160}
-                height={40}
-                priority
-              />
-            </Link>
+        <div className="container-x flex items-center justify-between gap-6">
+          <Logo href={lp("/")} onClick={() => setIsMenuOpen(false)} />
 
-            {/* Desktop Nav */}
-            <nav className="hidden lg:flex items-center gap-4">
-              <ul className="flex items-center gap-6">
-                {navLinks.map((link) => (
-                  <li key={link.href}>
-                    <Link
-                      href={lp(`/${link.href}`)}
-                      onClick={(e) => handleNavClick(e, link.href)}
-                      className="text-sm font-heading font-medium text-muted hover:text-foreground transition-colors"
-                    >
-                      {link.label}
-                    </Link>
-                  </li>
-                ))}
-              </ul>
-              <LanguageSwitcher />
-              <Link
-                href={lp("/#kontakt")}
-                onClick={(e) => handleNavClick(e, "#kontakt")}
-                className="bg-mint text-background px-5 py-2.5 rounded-lg text-sm font-heading font-semibold hover:bg-mint/90 transition-colors"
-              >
-                {t.contact.label}
-              </Link>
-            </nav>
+          <nav aria-label="Main" className="hidden lg:block">
+            <ul className="flex items-center gap-1">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <Link
+                    href={lp(`/${link.href}`)}
+                    onClick={(e) => handleNavClick(e, link.href)}
+                    className={`relative rounded-full px-3.5 py-2 text-[13px] font-medium transition-colors ${
+                      active === link.href ? "text-foreground" : "text-muted hover:text-foreground"
+                    }`}
+                  >
+                    {link.label}
+                    {active === link.href && (
+                      <motion.span
+                        layoutId="nav-dot"
+                        className="absolute inset-x-3.5 -bottom-0.5 h-[2px] rounded-full bg-mint"
+                      />
+                    )}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </nav>
 
-            {/* Mobile Menu Toggle and Language Switcher */}
-            <div className="lg:hidden flex items-center gap-3">
-              <LanguageSwitcher />
-              <button
-                className="text-foreground"
-                onClick={() => setIsMenuOpen(!isMenuOpen)}
-                aria-label="Toggle menu"
-              >
-                {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
-              </button>
-            </div>
-          </div>
-        </div>
-      </header>
-
-      {/* Mobile Nav - OUTSIDE header to avoid stacking context issues */}
-      {isMenuOpen && (
-        <div
-          className="fixed inset-0 lg:hidden z-[100] flex flex-col"
-          style={{ backgroundColor: '#0d0d0d' }}
-        >
-          {/* Header row inside menu */}
-          <div className="flex-shrink-0 border-b border-white/10 px-4 py-4 flex items-center justify-between">
-            <Link
-              href={lp("/")}
-              className="flex items-center"
-              onClick={() => setIsMenuOpen(false)}
-            >
-              <Image
-                src="/logo_andrzej_mich.svg"
-                alt="Andrzej Mich – Full-Stack Developer Portfolio"
-                width={160}
-                height={40}
-                priority
-              />
-            </Link>
-            <div className="flex items-center gap-3">
-              <LanguageSwitcher />
-              <button
-                className="text-white"
-                onClick={() => setIsMenuOpen(false)}
-                aria-label="Close menu"
-              >
-                <X size={24} />
-              </button>
-            </div>
-          </div>
-          {/* Menu links */}
-          <div className="flex-1 flex flex-col items-center justify-center gap-6">
-            {navLinks.map((link) => (
-              <Link
-                key={link.href}
-                href={lp(`/${link.href}`)}
-                onClick={(e) => handleNavClick(e, link.href)}
-                className="text-2xl font-heading font-medium text-white hover:text-mint transition-colors"
-              >
-                {link.label}
-              </Link>
-            ))}
+          <div className="hidden items-center gap-3 lg:flex">
+            <LanguageSwitcher />
             <Link
               href={lp("/#kontakt")}
               onClick={(e) => handleNavClick(e, "#kontakt")}
-              className="mt-2 inline-block bg-mint text-background px-8 py-3 rounded-lg text-lg font-heading font-semibold hover:bg-mint/90 transition-colors"
+              className="rounded-full bg-foreground px-5 py-2.5 text-[13px] font-semibold text-background transition-all hover:bg-ink-2 hover:shadow-lg hover:shadow-black/10 active:scale-[0.97]"
             >
               {t.contact.label}
             </Link>
           </div>
+
+          <button
+            type="button"
+            className="grid h-10 w-10 place-items-center rounded-full border border-border bg-surface lg:hidden"
+            onClick={() => setIsMenuOpen((v) => !v)}
+            aria-label={isMenuOpen ? "Close menu" : "Open menu"}
+            aria-expanded={isMenuOpen}
+          >
+            {isMenuOpen ? <X size={20} /> : <Menu size={20} />}
+          </button>
         </div>
-      )}
+      </header>
+
+      <AnimatePresence>
+        {isMenuOpen && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.2 }}
+            className="fixed inset-0 z-[100] flex flex-col bg-ink text-white lg:hidden"
+          >
+            <div className="container-x flex items-center justify-between py-5">
+              <Logo href={lp("/")} onClick={() => setIsMenuOpen(false)} light />
+              <button
+                type="button"
+                onClick={() => setIsMenuOpen(false)}
+                aria-label="Close menu"
+                className="grid h-10 w-10 place-items-center rounded-full border border-white/15"
+              >
+                <X size={20} />
+              </button>
+            </div>
+            <nav aria-label="Mobile" className="container-x flex flex-1 flex-col justify-center gap-1">
+              {navLinks.map((link, i) => (
+                <motion.div
+                  key={link.href}
+                  initial={{ opacity: 0, x: -16 }}
+                  animate={{ opacity: 1, x: 0 }}
+                  transition={{ delay: 0.05 + i * 0.05 }}
+                >
+                  <Link
+                    href={lp(`/${link.href}`)}
+                    onClick={(e) => handleNavClick(e, link.href)}
+                    className="block border-b border-white/10 py-4 font-heading text-3xl font-semibold tracking-tight transition-colors hover:text-mint-bright"
+                  >
+                    {link.label}
+                  </Link>
+                </motion.div>
+              ))}
+              <div className="mt-8 flex items-center justify-between gap-4">
+                <LanguageSwitcher className="!border-white/20 !bg-white/5 [&_button]:!text-white/70 [&_button[aria-pressed=true]]:!bg-mint-bright [&_button[aria-pressed=true]]:!text-ink" />
+                <Link
+                  href={lp("/#kontakt")}
+                  onClick={(e) => handleNavClick(e, "#kontakt")}
+                  className="rounded-full bg-mint-bright px-6 py-3 text-sm font-semibold text-ink"
+                >
+                  {t.contact.label}
+                </Link>
+              </div>
+            </nav>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </>
   );
 }

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Portfolio PWA – Next.js Progressive Web App",
   description:
     "Nowoczesna aplikacja PWA zbudowana w Next.js z pełnym wsparciem offline, responsywnym designem i zaawansowanymi animacjami. Moderne PWA-App mit Next.js, Offline-Support und responsivem Design.",
@@ -46,6 +47,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/portfolio-pwa",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/portfolio-pwa") };
+}
 
 export default function PortfolioPWALayout({
   children,

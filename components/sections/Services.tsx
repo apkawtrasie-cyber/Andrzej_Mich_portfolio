@@ -1,135 +1,82 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Badge } from "@/components/ui/badge";
-import { useScrollAnimation } from "@/hooks/useScrollAnimation";
+import { Globe, MapPin, PenLine, Smartphone, Layers, Cpu } from "lucide-react";
 import { useLanguage } from "@/contexts/LanguageContext";
-import { Globe, Smartphone, MonitorSmartphone, TabletSmartphone, MapPin, FileText } from "lucide-react";
-
-
-const fadeUp = {
-  hidden: { opacity: 0, y: 28 },
-  visible: (i: number) => ({
-    opacity: 1,
-    y: 0,
-    transition: { duration: 0.55, delay: i * 0.1, ease: "easeOut" },
-  }),
-};
+import { home } from "@/lib/i18n/home";
+import { Reveal } from "@/components/common/Reveal";
+import { SectionHead } from "./SectionHead";
 
 export function Services() {
-  const { t } = useLanguage();
-  const { ref, isInView } = useScrollAnimation();
+  const { t, language } = useLanguage();
+  const h = home[language];
+  const s = t.skills.services;
 
-  const services = [
+  const groups = [
     {
       icon: Globe,
-      title: t.skills.services.websites.title,
-      desc: t.skills.services.websites.description,
-      tags: ["NEXT.JS", "TAILWIND"],
-      large: true,
+      title: h.services.visibility.title,
+      sub: h.services.visibility.sub,
+      items: [
+        { icon: Globe, title: s.websites.title, desc: s.websites.description, tag: "Next.js" },
+        { icon: MapPin, title: s.googleBusiness.title, desc: s.googleBusiness.description, tag: "Maps" },
+        { icon: PenLine, title: s.content.title, desc: s.content.description, tag: "SEO" },
+      ],
     },
     {
       icon: Smartphone,
-      title: t.skills.services.pwa.title,
-      desc: t.skills.services.pwa.description,
-      tags: ["PWA", "SERVICE WORKER"],
-      large: false,
-    },
-    {
-      icon: MonitorSmartphone,
-      title: t.skills.services.hybrid.title,
-      desc: t.skills.services.hybrid.description,
-      tags: ["FLUTTER", "REACT NATIVE"],
-      large: false,
-    },
-    {
-      icon: TabletSmartphone,
-      title: t.skills.services.native.title,
-      desc: t.skills.services.native.description,
-      tags: ["ANDROID STUDIO", "SWIFT"],
-      large: false,
-    },
-    {
-      icon: MapPin,
-      title: t.skills.services.googleBusiness.title,
-      desc: t.skills.services.googleBusiness.description,
-      tags: ["GOOGLE MAPS", "LOCAL SEO"],
-      large: false,
-    },
-    {
-      icon: FileText,
-      title: t.skills.services.content.title,
-      desc: t.skills.services.content.description,
-      tags: ["BLOG", "SEO CONTENT"],
-      large: false,
+      title: h.services.apps.title,
+      sub: h.services.apps.sub,
+      items: [
+        { icon: Layers, title: s.pwa.title, desc: s.pwa.description, tag: "PWA" },
+        { icon: Smartphone, title: s.hybrid.title, desc: s.hybrid.description, tag: "Flutter · RN" },
+        { icon: Cpu, title: s.native.title, desc: s.native.description, tag: "Kotlin · Swift" },
+      ],
     },
   ];
 
   return (
-    <section id="umiejetnosci" ref={ref} className="py-24 lg:py-32 bg-surface/30 relative overflow-hidden">
-      <div className="absolute inset-0 pointer-events-none">
-        <div className="absolute top-1/2 left-1/2 w-[1000px] h-[1000px] bg-mint/5 rounded-full blur-[200px] -translate-x-1/2 -translate-y-1/2" />
-      </div>
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
-        <motion.p
-          custom={0}
-          variants={fadeUp}
-          initial="hidden"
-          animate={isInView ? "visible" : "hidden"}
-          className="text-mint text-sm font-heading font-semibold tracking-widest uppercase mb-2"
-        >
-          {t.skills.label}
-        </motion.p>
-        <motion.h2
-          custom={1}
-          variants={fadeUp}
-          initial="hidden"
-          animate={isInView ? "visible" : "hidden"}
-          className="font-heading font-bold text-4xl sm:text-5xl mb-4"
-        >
-          {t.skills.title}
-        </motion.h2>
-        <motion.p
-          custom={2}
-          variants={fadeUp}
-          initial="hidden"
-          animate={isInView ? "visible" : "hidden"}
-          className="text-muted text-lg max-w-2xl mb-16"
-        >
-          {t.skills.description}
-        </motion.p>
+    <section id="umiejetnosci" className="py-20 lg:py-28">
+      <div className="container-x">
+        <SectionHead n="02" label={h.services.label} title={h.services.title} />
 
-        <div className="grid md:grid-cols-2 gap-4">
-          {services.map((service, i) => {
-            const Icon = service.icon;
-            return (
-              <motion.div
-                key={service.title}
-                custom={i + 3}
-                variants={fadeUp}
-                initial="hidden"
-                animate={isInView ? "visible" : "hidden"}
-                className="bg-surface border border-border rounded-2xl p-8 hover:border-mint/30 transition-all duration-300 group"
-              >
-                <div className="w-12 h-12 rounded-xl bg-mint/10 flex items-center justify-center mb-5 group-hover:bg-mint/20 transition-colors">
-                  <Icon size={24} className="text-mint" />
+        <div className="grid gap-5 lg:grid-cols-2">
+          {groups.map((g, gi) => (
+            <Reveal key={g.title} delay={gi * 0.12}>
+              <div className="h-full rounded-3xl border border-border bg-surface p-7 sm:p-9">
+                <div className="mb-8 flex items-center gap-4">
+                  <span className="grid h-12 w-12 place-items-center rounded-xl bg-foreground text-background">
+                    <g.icon size={20} />
+                  </span>
+                  <div>
+                    <h3 className="text-xl font-semibold tracking-tight">{g.title}</h3>
+                    <p className="text-[13px] text-muted">{g.sub}</p>
+                  </div>
                 </div>
-                <h3 className="font-heading font-bold text-xl text-foreground mb-3">
-                  {service.title}
-                </h3>
-                <p className="text-muted text-sm leading-relaxed mb-5">
-                  {service.desc}
-                </p>
-                <div className="flex flex-wrap gap-2">
-                  {service.tags.map((tag) => (
-                    <Badge key={tag} variant="secondary" className="text-xs font-heading font-semibold tracking-wider">
-                      {tag}
-                    </Badge>
+                <ul className="divide-y divide-border">
+                  {g.items.map((it) => (
+                    <motion.li
+                      key={it.title}
+                      whileHover={{ x: 6 }}
+                      transition={{ type: "spring", stiffness: 400, damping: 28 }}
+                      className="group flex items-start justify-between gap-4 py-4 first:pt-0 last:pb-0"
+                    >
+                      <div>
+                        <h4 className="mb-1 flex items-center gap-2 text-[15px] font-semibold tracking-tight">
+                          <it.icon size={15} className="text-mint" aria-hidden />
+                          {it.title}
+                        </h4>
+                        <p className="text-[13px] leading-relaxed text-muted">{it.desc}</p>
+                      </div>
+                      <span className="mt-0.5 shrink-0 rounded-full bg-background px-2.5 py-1 font-mono text-[10px] text-muted transition-colors group-hover:bg-mint group-hover:text-white">
+                        {it.tag}
+                      </span>
+                    </motion.li>
                   ))}
-                </div>
-              </motion.div>
-            );
-          })}
+                </ul>
+              </div>
+            </Reveal>
+          ))}
         </div>
       </div>
     </section>

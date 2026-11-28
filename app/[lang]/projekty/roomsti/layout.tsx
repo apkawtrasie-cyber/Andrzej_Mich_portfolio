@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Roomsti – Platforma Wynajmu Pokoi",
   description:
     "Zaawansowana platforma do wynajmu pokoi i mieszkań z systemem rezerwacji online i zarządzaniem ogłoszeniami. Fortschrittliche Zimmer- und Wohnungsvermietungsplattform mit Online-Buchungssystem.",
@@ -48,6 +49,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/roomsti",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/roomsti") };
+}
 
 export default function RomstiLayout({
   children,

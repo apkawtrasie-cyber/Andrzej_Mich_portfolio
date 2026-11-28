@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Santec Group – Sanierung & Gebäudetechnik | Andrzej Mich",
   description:
     "Profesjonalny serwis korporacyjny dla szwajcarskiej firmy Santec Group GmbH – sanacja azbestu, materiałów niebezpiecznych i technika budynkowa. Next.js, pełna optymalizacja SEO, 4 wersje językowe.",
@@ -48,6 +49,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/santec-group",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/santec-group") };
+}
 
 export default function SantecGroupLayout({
   children,

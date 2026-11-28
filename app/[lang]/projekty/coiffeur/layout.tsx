@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
+import { pageAlternates } from "@/lib/seo";
 
-export const metadata: Metadata = {
+const baseMetadata: Metadata = {
   title: "Coiffeur – Strona Salonu Fryzjerskiego",
   description:
     "Elegancka strona internetowa dla salonu fryzjerskiego z zaawansowanym systemem rezerwacji opartym na Supabase. Elegante Website für einen Friseursalon mit fortschrittlichem Buchungssystem.",
@@ -47,6 +48,15 @@ export const metadata: Metadata = {
     canonical: "/projekty/coiffeur",
   },
 };
+
+export async function generateMetadata({
+  params,
+}: {
+  params: Promise<{ lang: string }>;
+}): Promise<Metadata> {
+  const { lang } = await params;
+  return { ...baseMetadata, alternates: pageAlternates(lang, "projekty/coiffeur") };
+}
 
 export default function CoiffeurLayout({
   children,
